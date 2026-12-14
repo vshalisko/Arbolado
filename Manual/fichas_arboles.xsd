@@ -10,6 +10,7 @@
     <xs:restriction base="xs:string">
       <xs:enumeration value="Especie frecuente"/>
       <xs:enumeration value="Especie escasa"/>
+      <xs:enumeration value="Especie muy escasa"/>
     </xs:restriction>
   </xs:simpleType>
 
@@ -24,7 +25,7 @@
       <xs:enumeration value="EW (extinta en estado silvestre)"/>
       <xs:enumeration value="EX (extinta)"/>
       <xs:enumeration value="DD (datos insuficientes)"/>
-      <xs:enumeration value="NE (no evaluado)"/>
+      <xs:enumeration value="NE (no evaluada)"/>
     </xs:restriction>
   </xs:simpleType>
 
@@ -156,7 +157,7 @@
     <xs:sequence>
       <xs:element name="familia" type="DatoCaracteristicaStringType"/>
       <xs:element name="sinonimos" type="DatoCaracteristicaMixedType" minOccurs="0"/>
-      <xs:element name="otros_nombres_comunes" type="DatoCaracteristicaMixedType"/>
+      <xs:element name="nombres_comunes" type="DatoCaracteristicaMixedType"/>
       <xs:element name="origen" type="DatoCaracteristicaStringType"/>
       <xs:element name="lista_roja_uicn">
         <xs:complexType>

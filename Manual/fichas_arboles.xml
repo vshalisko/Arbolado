@@ -17,7 +17,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">acacia de Bailey (es), mimosa plateada (es), Cootamundra wattle (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">acacia de Bailey (es), mimosa plateada (es), Cootamundra wattle (en)</nombres_comunes>
       <origen etiqueta_original="Origen">sureste de Australia</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -68,7 +68,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Sapindaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">algodoncillo (es), maple (es, en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">algodoncillo (es), maple (es, en)</nombres_comunes>
       <origen etiqueta_original="Origen">México (Jalisco)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">CR (en peligro crítico)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -119,7 +119,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Sapindaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">Acezintle (es), boxelder maple (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">Acezintle (es), boxelder maple (en)</nombres_comunes>
       <origen etiqueta_original="Origen">América del Norte (EE.UU., México, Canadá)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
@@ -170,9 +170,9 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Caesalpinioideae)</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">lazcar (es), cedro de la India (es), pink cedar (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">lazcar (es), cedro de la India (es), pink cedar (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Suréste de Ásia (India, Bangladesh, Myanmar, sur de China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">25–30 m</altura>
       <hojas etiqueta_original="Hojas">bipinnadas, con 3-4 pares de foliolos de primer órden, 5-6 foliolos elípticos de segunda órden, rojizas cuando estan jovenes, alternas, caducas</hojas>
@@ -221,7 +221,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">siris (es), acacia de olor (es), Indian siris (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">siris (es), acacia de olor (es), Indian siris (en)</nombres_comunes>
       <origen etiqueta_original="Origen">sur de Asia (India, Pakistán)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCSH</presencia_en_cus_metropolitanos>
@@ -272,7 +272,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Annonaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">graviola (es), soursop (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">graviola (es), soursop (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCS</presencia_en_cus_metropolitanos>
@@ -323,7 +323,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Araucariaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">pino de Norfolk (es), Norfolk Island pine (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">pino de Norfolk (es), Norfolk Island pine (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Isla Norfolk (Pacífico Sur)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">VU (vulnerable)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos excepto CUCSH y CUTonala</presencia_en_cus_metropolitanos>
@@ -374,7 +374,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Meliaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">nim (es), Indian lilac</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">nim (es), Indian lilac</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (India y Birmania)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCEI</presencia_en_cus_metropolitanos>
@@ -425,9 +425,9 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Poaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">bambú gigante (es), bambú asiatico (es), common bamboo (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">bambú gigante (es), bambú asiatico (es), common bamboo (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sureste de Ásia</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">4-20  m</altura>
       <hojas etiqueta_original="Hojas">simples, lineales a lanceoladas, con nervaduras paralelas, sobre las ramas laterales, alternas, caducas</hojas>
@@ -476,7 +476,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Caesalpinioideae)</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">orquídea arbórea (es), orchid tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">orquídea arbórea (es), orchid tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (India, China, sudeste asiático)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
@@ -527,7 +527,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Asparagaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">sollate (es), palma monja (es), stripy ponytail (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">sollate (es), palma monja (es), stripy ponytail (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México (Oaxaca, Veracruz)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">CR (en peligro crítico)</lista_roja_uicn>
       <nom_059_semarnat_2010 etiqueta_original="NOM-059-SEMARNAT-2010">A (amenazada endémica)</nom_059_semarnat_2010>
@@ -579,7 +579,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Papaveraceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">palo amarillo (es), mano de león (es), saúco (es), tree poppy (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palo amarillo (es), mano de león (es), saúco (es), tree poppy (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México a Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
@@ -630,9 +630,9 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Nyctaginaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">bugambilia (es), papelillo (es), bougainvillea (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">bugambilia (es), papelillo (es), bougainvillea (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica (Brasil, Perú, Argentina)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCSH, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">de 2–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas, margen entero, alternas, perennes</hojas>
@@ -681,7 +681,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Burseraceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">copal (es), palo mulato (es), elephant tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">copal (es), palo mulato (es), elephant tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y EE. UU.</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -732,7 +732,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Malpighiaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">nance (es), changunga (es), craboo (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">nance (es), changunga (es), craboo (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEI</presencia_en_cus_metropolitanos>
@@ -783,7 +783,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">flor de pájaro (es), flamboyán enano (es), dwarf poinciana (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">flor de pájaro (es), flamboyán enano (es), dwarf poinciana (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, América Central y Las Antillas</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH</presencia_en_cus_metropolitanos>
@@ -836,9 +836,9 @@
       <familia etiqueta_original="Familia">Myrtaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Melaleuca viminalis</i> (Sol. ex Gaertn.) Byrnes</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">árbol cepillo (es), cepillo rojo (es), weeping bottlebrush (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">árbol cepillo (es), cepillo rojo (es), weeping bottlebrush (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Australia oriental</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–8 m</altura>
       <hojas etiqueta_original="Hojas">lanceoladas o lineales, alternas, perennes</hojas>
@@ -887,7 +887,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Caricaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">papayo (es), papaya tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">papayo (es), papaya tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">DD (datos insuficientes)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -938,7 +938,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Arecaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">palma mariposa (es), fishtail palm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palma mariposa (es), fishtail palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">sueeste de Asia (Malasia)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
@@ -991,7 +991,7 @@
       <familia etiqueta_original="Familia">Apocynaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Cascabela peruviana</i> (Pers.) Raf., <i>Thevetia peruviana</i> (Pers.) K.Schum.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">codo de fraile (es), trompetilla (es), yellow oleander (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">codo de fraile (es), trompetilla (es), yellow oleander (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -1044,7 +1044,7 @@
       <familia etiqueta_original="Familia">Apocynaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Thevetia thevetioides</i> (Kunth) K. Schum.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">codo de fraile (es), trompetilla amarilla (es), giant thevetia (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">codo de fraile (es), trompetilla amarilla (es), giant thevetia (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NT (casi amenazada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -1095,7 +1095,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Rutaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">zapote dormilón (es), matasano (es), white sapote (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">zapote dormilón (es), matasano (es), white sapote (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y América Central</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS</presencia_en_cus_metropolitanos>
@@ -1146,7 +1146,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Caesalpinioideae)</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">caña fístula (es), golden shower tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">caña fístula (es), golden shower tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (India, Sri Lanka, sureste asiático)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -1197,7 +1197,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Casuarinaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">casuarina (es, en), pino australiano (es), ironwood (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">casuarina (es, en), pino australiano (es), ironwood (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudeste asiático, Australia, Oceanía</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
@@ -1248,7 +1248,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Meliaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">cedro amargo (es), Spanish cedar (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">cedro amargo (es), Spanish cedar (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica, Las Antillas, Norte de Sudamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">VU (vulnerable)</lista_roja_uicn>
       <nom_059_semarnat_2010 etiqueta_original="NOM-059-SEMARNAT-2010">Pr (sujeta a protección especial no endémica)</nom_059_semarnat_2010>
@@ -1300,7 +1300,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Malvaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">ceiba espinosa (es), cuauchinote (es), ceiba (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">ceiba espinosa (es), cuauchinote (es), ceiba (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -1351,7 +1351,7 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Malvaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">pochote (es), kapok (es, en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">pochote (es), kapok (es, en)</nombres_comunes>
       <origen etiqueta_original="Origen">América tropical y África occidental</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCS</presencia_en_cus_metropolitanos>
@@ -1404,7 +1404,7 @@
       <familia etiqueta_original="Familia">Malvaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Chorisia speciosa</i> A. St.-Hil., A. Juss. &amp; Cambess.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">palo borracho (es), árbol botella (es), floss silk tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palo borracho (es), árbol botella (es), floss silk tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">América del Sur</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUTonala</presencia_en_cus_metropolitanos>
@@ -1457,7 +1457,7 @@
       <familia etiqueta_original="Familia">Cactaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Cereus peruvianus</i> (L.) Mill.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">lefaria (es), reyna de la noche (es), cactus manzana peruano (es), apple cactus (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">lefaria (es), reyna de la noche (es), cactus manzana peruano (es), apple cactus (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Colombia, Venezuela, Antillas</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
@@ -1508,9 +1508,9 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Solanaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">dama de noche (es), jazmín de noche (es), night-blooming jessamine (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">dama de noche (es), jazmín de noche (es), night-blooming jessamine (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
-      <lista_roja_uicn etiqueta_original="Estatus en la Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–4 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas a lanceoladas, margen entero, alternas, perennes</hojas>
@@ -1559,9 +1559,9 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Rutaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">naranjo amargo (es), Seville orange (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">naranjo amargo (es), Seville orange (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">4–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, elípticas, con ala en el pecíolo, alternas, perennes</hojas>
@@ -1612,13 +1612,12 @@
       <familia etiqueta_original="Familia">Rutaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Citrus limonum</i> Risso</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">limón amargo (es), limonero (es), lemon (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">limón amargo (es), limonero (es), lemon (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (India)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–6 m</altura>
-      <hojas etiqueta_original="Hojas">simples, lanceoladas o
-elípticas, de peciolo corto, alternas, perennes</hojas>
+      <hojas etiqueta_original="Hojas">simples, lanceoladas o elípticas, de peciolo corto, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores blancas, aromáticas, solitarias o en grupos; fruto tipo hesperidio (limón)</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
@@ -1664,9 +1663,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Rutaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">mandarino (es), mandarin (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">mandarino (es), mandarin (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Suréste de Asia (China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas a oblonas, de peciolo corto, aromáticas, alternas, perennes</hojas>
@@ -1717,7 +1716,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Euphorbiaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Cnidoscolus chayamansa</i> McVaugh; <i>Jatropha aconitifolia</i> Mill.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">mala mujer (es), Mayan spinach tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">mala mujer (es), Mayan spinach tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA</presencia_en_cus_metropolitanos>
@@ -1768,7 +1767,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Rubiaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">cafeto (es), arabica coffee tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">cafeto (es), arabica coffee tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África (Etiopía, Sudan, Kenia)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
@@ -1821,7 +1820,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Myrtaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Eucalyptus citriodora</i> Hook.; <i>Eucalyptus variegata</i> F.Muell.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">eucalipto (es), lemon-scented gum (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">eucalipto (es), lemon-scented gum (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Australia</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH</presencia_en_cus_metropolitanos>
@@ -1872,7 +1871,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Cupressaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">ciprés italiano (es), Mediterranean cypress (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">ciprés italiano (es), Mediterranean cypress (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Eurasia (Grecia)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -1923,7 +1922,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Cyacadaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">helecho japonés (es), palma de sagú (es), Japanese fern palm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">helecho japonés (es), palma de sagú (es), Japanese fern palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia oriental (Japón)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -1974,7 +1973,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Caesalpinioideae)</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">flamboyán (es), flame tree (es)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">flamboyán (es), flame tree (es)</nombres_comunes>
       <origen etiqueta_original="Origen">Madagascar</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos excepto CUCSH</presencia_en_cus_metropolitanos>
@@ -2027,7 +2026,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Asparagaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Dracaena marginata</i> Lam.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">Drácena (es),  Maribella (es), narrow leaf dracaena (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">Drácena (es),  Maribella (es), narrow leaf dracaena (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Madagascar</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH</presencia_en_cus_metropolitanos>
@@ -2080,7 +2079,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Asparagaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Cordyline fragrans</i> (L.) Planch.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">Drácena (es), palo de agua (es), tronco de Brasil (es), cornstalk dracaena (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">Drácena (es), palo de agua (es), tronco de Brasil (es), cornstalk dracaena (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África tropical</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH, CUCEI</presencia_en_cus_metropolitanos>
@@ -2131,7 +2130,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Verbenaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">duranta (es), veranera (es), golden dewdrop (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">duranta (es), veranera (es), golden dewdrop (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
@@ -2182,7 +2181,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Arecaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">palma del triángulo (es), triangle palm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palma del triángulo (es), triangle palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Madagascar</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">VU (vulnerable)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
@@ -2235,7 +2234,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Arecaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Chrysalidocarpus lutescens</i> H. Wendl.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">palma areca (es), golden cane palm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palma areca (es), golden cane palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Madagascar</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NT (casi amenazada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
@@ -2286,7 +2285,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Boraginaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">pingüico (es), palo prieto (es), ciruelillo (es), beek (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">pingüico (es), palo prieto (es), ciruelillo (es), beek (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica, Las Antillas</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEI, CUCSH, CUCS</presencia_en_cus_metropolitanos>
@@ -2337,7 +2336,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">guanacaste (es, en), elephant-ear tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">guanacaste (es, en), elephant-ear tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centraomérica y norte de Sudamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS</presencia_en_cus_metropolitanos>
@@ -2390,7 +2389,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Fabaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Erythrina coralloides</i> DC.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">palo de pájaro (es), coral mexicano (es), naked coral tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palo de pájaro (es), coral mexicano (es), naked coral tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, EE.UU. (Arizona)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -2443,7 +2442,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Fabaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Micropteryx crista-galli</i> (L.) Walp.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">ceibo (es), gallito (es), pico de gallo (es), cockspur coral tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">ceibo (es), gallito (es), pico de gallo (es), cockspur coral tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica (Brasil a Argentina)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEI</presencia_en_cus_metropolitanos>
@@ -2494,7 +2493,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Myrtaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">eucalipto rojo (es), river red gum (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">eucalipto rojo (es), river red gum (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Australia</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos excepto CUCSH y CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -2547,7 +2546,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Myrtaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Eugenia michelii</i> Lam.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">pitanga (es), capulí (es), Surinam cherry (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">pitanga (es), capulí (es), Surinam cherry (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica (Brasil, Uruguay, Argentina, Paraguay)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -2598,7 +2597,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Euphorbiaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">trompillo sudamericano (es), arbusto sangre de Cristo (es), sangre de libano (es), smoketree spurge (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">trompillo sudamericano (es), arbusto sangre de Cristo (es), sangre de libano (es), smoketree spurge (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
@@ -2649,7 +2648,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Euphorbiaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">flor de Navidad (es), Christmas flower (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">flor de Navidad (es), Christmas flower (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Guatemala</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS</presencia_en_cus_metropolitanos>
@@ -2702,7 +2701,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Euphorbiaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Tirucalia tirucalli</i> (L.) P.V.Heath</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">árbol de dedos (es), cactus lápiz (es), arbusto de leche (es), finger tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">árbol de dedos (es), cactus lápiz (es), arbusto de leche (es), finger tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África tropical y Madagascar</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -2755,7 +2754,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Euphorbiaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Euphorbia hermentiana</i> Lem.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">árbol de costilla (es), African milk tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">árbol de costilla (es), African milk tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África central (Gabón a Malawi)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">DD (datos insuficientes)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA, CUCBA</presencia_en_cus_metropolitanos>
@@ -2806,7 +2805,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">varaduz (es), kidneywood (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">varaduz (es), kidneywood (en)</nombres_comunes>
       <origen etiqueta_original="Procedencia geográfica">México, EE. UU. (Arizona)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCSH</presencia_en_cus_metropolitanos>
@@ -2859,7 +2858,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Myrtaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Acca sellowiana</i> (O. Berg) Burret</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">feijoa (es), guayaba serrana (es), pineapple guava (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">feijoa (es), guayaba serrana (es), pineapple guava (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica (Brasil, Uruguay, Argentina)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
@@ -2910,7 +2909,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Moraceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">laurel de la India (es), weeping fig (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">laurel de la India (es), weeping fig (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical, desde India hasta Australia</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos excepto CUTonala</presencia_en_cus_metropolitanos>
@@ -2961,7 +2960,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Moraceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">higuera común (es), higo (es), fig tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">higuera común (es), higo (es), fig tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia sudoccidental y región mediterránea</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -3012,7 +3011,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Moraceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">árbol del caucho (es), rubber fig (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">árbol del caucho (es), rubber fig (en)</nombres_comunes>
       <origen etiqueta_original="Origen">noreste de India, Nepal, Indonesia</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEI</presencia_en_cus_metropolitanos>
@@ -3065,7 +3064,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Moraceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Ficus pandurata</i> Hance</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">higuera lira (es), pandurata (es), fiddle-leaf fig (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">higuera lira (es), pandurata (es), fiddle-leaf fig (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África tropical occidental</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH, CUCS</presencia_en_cus_metropolitanos>
@@ -3118,7 +3117,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Moraceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Ficus retusa</i> L.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">higuera india (es), ficus nítida (es), Indian laurel fig</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">higuera india (es), ficus nítida (es), Indian laurel fig</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical y subtropical (de India a Malasia y el Pacífico)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos excepto CUTonala</presencia_en_cus_metropolitanos>
@@ -3171,7 +3170,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Moraceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Ficus padifolia</i> Kunth</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">camichín (es), amate blanco (es), strangler fig (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">camichín (es), amate blanco (es), strangler fig (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCSH</presencia_en_cus_metropolitanos>
@@ -3222,7 +3221,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Moraceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">amate amarillo (es), tescalame (es), rock fig (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">amate amarillo (es), tescalame (es), rock fig (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -3273,7 +3272,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Oleaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">fresno mexicano (es), tropical ash (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">fresno mexicano (es), tropical ash (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos excepto CUTonala</presencia_en_cus_metropolitanos>
@@ -3324,7 +3323,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Proteaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">roble australiano (es), silky oak (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">roble australiano (es), silky oak (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Australia oriental (Queensland y Nueva Gales del Sur)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -3377,7 +3376,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Malvaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Theobroma tomentosum</i> (Kunth) (Kunth) M.Gómez</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">cualote (es), olmo de las Indias (es), West Indian elm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">cualote (es), olmo de las Indias (es), West Indian elm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH, CUCS</presencia_en_cus_metropolitanos>
@@ -3430,7 +3429,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Araliaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Brassaia actinophylla</i> Endl., <i>Schefflera actinophylla</i> (Endl.) Harms</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">árbol pulpo (es), Australian umbrella tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">árbol pulpo (es), Australian umbrella tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Australia, Nueva Guinea, Java</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
@@ -3483,9 +3482,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Araliaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Schefflera arboricola</i> (Hayata) Merr.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">aralia (es), cheflera enana (es), umbrella plant (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">aralia (es), cheflera enana (es), umbrella plant (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Ásia (Taiwán y sur de China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–5 m</altura>
       <hojas etiqueta_original="Hojas">palmaticompuestas, con 5–9 folíolos brillantes, alternas, perennes</hojas>
@@ -3536,7 +3535,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Cupressaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Cupressus lusitanica</i> Mill., <i>Cupressus lindleyi</i> Klotzsch ex Endl.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">cedro blanco (es), Mexican cypress (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">cedro blanco (es), Mexican cypress (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, sur de EE.UU. y América Central</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -3587,9 +3586,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Malvaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">rosa de China (es), tulipan (es), Chinese hibiscus (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">rosa de China (es), tulipan (es), Chinese hibiscus (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–3 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas, con margen dentado, alternas, perennes</hojas>
@@ -3638,7 +3637,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Euphorbiaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">haba (es), árbol del diablo (es), sandbox tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">haba (es), árbol del diablo (es), sandbox tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -3689,7 +3688,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Bignoniaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">jacarandá azul (es), tarco (es), blue jacaranda (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">jacarandá azul (es), tarco (es), blue jacaranda (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica (Argentina, Bolivia, Brasil y Paraguay)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">VU (vulnerable)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
@@ -3742,9 +3741,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Sapindaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Koelreuteria elegans</i> (Endl.) subsp. <i>formosana</i> (Hayata) F.G. Mey.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">alfombrilla china (es), flamegold (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">alfombrilla china (es), flamegold (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (sureste de China, Taiwan)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">7–18 m</altura>
       <hojas etiqueta_original="Hojas">compuestas bipinnadas, folíolos oblongos a ovado-oblongos, con margen entero o ligeramente aserrado en la mitad inferior, ápice largamente acuminado a caudado, alternas, perennes</hojas>
@@ -3793,7 +3792,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Lythraceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">lila de las Indias (es), crape myrtle (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">lila de las Indias (es), crape myrtle (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia oriental (China, Japon, India)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -3844,7 +3843,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">guaje colorado (es), white leadtree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">guaje colorado (es), white leadtree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
@@ -3895,9 +3894,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Oleaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">aligustre brillante (es), árbol de cera (es), glossy privet (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">aligustre brillante (es), árbol de cera (es), glossy privet (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Suréste de Asia (China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">8–15 m</altura>
       <hojas etiqueta_original="Hojas">simples, elipticas, brillantes y coriáceas, opuestas, perennes</hojas>
@@ -3946,7 +3945,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Altingiaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">liquidámbar americana (es), sweetgum (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">liquidámbar americana (es), sweetgum (en)</nombres_comunes>
       <origen etiqueta_original="Origen">sureste de EE.UU., México, Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -3999,7 +3998,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Lysiloma platycarpa</i> Britt. &amp; Rose</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">tepeguaje (es, en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">tepeguaje (es, en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -4050,7 +4049,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Proteaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">nogal de macadamia (es), macadamia nut tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">nogal de macadamia (es), macadamia nut tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">este de Australia (Queensland)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -4101,7 +4100,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Magnoliaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">magnolia del sur (es), magnolio (es), southern magnolia (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">magnolia del sur (es), magnolio (es), southern magnolia (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Norteamérica (sureste de EE. UU.)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCSH</presencia_en_cus_metropolitanos>
@@ -4152,7 +4151,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Magnoliaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">magnolia de Jalisco (es), almacasusco (es, en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">magnolia de Jalisco (es), almacasusco (es, en)</nombres_comunes>
       <origen etiqueta_original="Origen">México (Jalisco y Zacatecas)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -4203,9 +4202,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Anacardiaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">melocotón de los trópicos (es), common Indian mango (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">melocotón de los trópicos (es), common Indian mango (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (India, Birmania)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos excepto CUCSH y CUTonala</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–25 m</altura>
       <hojas etiqueta_original="Hojas">simples, lanceoladas, con margen entero, alternas, perennes</hojas>
@@ -4254,10 +4253,10 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Meliaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">lila de China (es), chinaberry (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">lila de China (es), chinaberry (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia meridional y sudoriental, noreste de Australia</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS, GUTonala, CUGuadalajara</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS, CUTonala, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">6–15 m</altura>
       <hojas etiqueta_original="Hojas">compuestas bipinnadas a tripinnadas, foliolos con margen aserrado, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias paniculadas, flores lilas aromáticas; fruto drupa globosa amarilla</estructuras_reproductivas>
@@ -4307,7 +4306,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Moringaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Guilandina moringa</i> L.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">árbol de la vida (es), drumstick tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">árbol de la vida (es), drumstick tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Ásia (Norte de la India)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -4360,9 +4359,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Musaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Musa × sapientum</i> L.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">banano (es), guineo (es), banana (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">banano (es), guineo (es), banana (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical, desde India hasta Nueva Guinea</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–7 m</altura>
       <hojas etiqueta_original="Hojas">simples, gigantes hasta 3 m de largo, margen entero, con peciolo largo, alternas, hojas individuales persisten algunos meses</hojas>
@@ -4413,7 +4412,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Prosopis laevigata</i> (Humb. &amp; Bonpl. ex Willd.) M.C.Johnst.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">mezquite dulce (es), smooth mesquite (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">mezquite dulce (es), smooth mesquite (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUTonala</presencia_en_cus_metropolitanos>
@@ -4464,7 +4463,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Apocynaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">laurel de flor (es), adelfa (es), oleander (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">laurel de flor (es), adelfa (es), oleander (en)</nombres_comunes>
       <origen etiqueta_original="Origen">región mediterránea y Asia sudoccidental</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
@@ -4515,7 +4514,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Solanaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">tabaco amarillo (es), gigantón (es), tree tobacco (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">tabaco amarillo (es), gigantón (es), tree tobacco (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica (Argentina, Bolivia, Chile, Paraguay, Peru, Uruguay)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH</presencia_en_cus_metropolitanos>
@@ -4566,7 +4565,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Cactaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">nopal de Castilla (es), tuna (es), Indian fig opuntia (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">nopal de Castilla (es), tuna (es), Indian fig opuntia (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">DD (datos insuficientes)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -4617,7 +4616,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Apocynaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">pachipodio (es), Madagascar palm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">pachipodio (es), Madagascar palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Madagascar</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
@@ -4668,9 +4667,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Pandanaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">palma tornillo (es), palma de cinta (es), common screwpine (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palma tornillo (es), palma de cinta (es), common screwpine (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Madagascar y Mauricio</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluada</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1-5 m</altura>
       <hojas etiqueta_original="Hojas">simples, lineal-lanceoladas, hasta 1.5 m de largo, dispuestas en espiral densa (tres filas helicoidales), perennes</hojas>
@@ -4719,7 +4718,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Lauraceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">aguacatero (es), avocado (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">aguacatero (es), avocado (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
@@ -4770,7 +4769,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Arecaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">palmera de las Canarias (es), Canary Island date palm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palmera de las Canarias (es), Canary Island date palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Islas Canarias</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NT (casi amenazada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -4821,9 +4820,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Arecaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">palma datilera pigmea (es), pygmy date palm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palma datilera pigmea (es), pygmy date palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudeste de Asia (Laos, Vietnam, sur de China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–3 m</altura>
       <hojas etiqueta_original="Hojas">pinnadas, arqueadas, con foliolos delgados, pinnadas, alternas, perennes</hojas>
@@ -4874,7 +4873,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Pinaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Pinus michoacana</i> Martínez</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">pino escobetón (es), Michoacan pine (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">pino escobetón (es), Michoacan pine (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México (Eje Neovolcánico y Sierra Madre del Sur)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -4927,7 +4926,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Pinaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Pinus douglasiana</i> Martínez</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">pino blanco (es), Douglas pine (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">pino blanco (es), Douglas pine (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Occidente de México (Jalisco, Michoacán, Nayarit)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -4978,10 +4977,10 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Pinaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">piñón de Martínez (es), pino azul (es), maxipiñón (en), Martinez pinyon (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">piñón de Martínez (es), pino azul (es), maxipiñón (en), Martinez pinyon (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Endémico de México (Zacatecas y Durango)</origen>
-      <nom_059_semarnat_2010 etiqueta_original="NOM-059-SEMARNAT-2010">P (en peligro de extinción endémica)</nom_059_semarnat_2010>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
+      <nom_059_semarnat_2010 etiqueta_original="NOM-059-SEMARNAT-2010">P (en peligro de extinción endémica)</nom_059_semarnat_2010>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">5–15 m</altura>
       <hojas etiqueta_original="Hojas">aciculares en fascículos de 5 (raro 3 o 4), de 7–11(–13) cm de largo, color verde-glauco o azuloso, perennes</hojas>
@@ -5030,7 +5029,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Pinaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">pino prieto (es), Mexican yellow pine (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">pino prieto (es), Mexican yellow pine (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y América Central</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -5081,7 +5080,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">huamúchil (es), monkeypod (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">huamúchil (es), monkeypod (en)</nombres_comunes>
       <origen etiqueta_original="Origen">América tropical (México y América Central)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
@@ -5134,9 +5133,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Pittosporaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Euonymus tobira</i> Thunb.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">clavo (es), azahar de la China (es), Japanese pittosporum (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">clavo (es), azahar de la China (es), Japanese pittosporum (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia oriental (Japón, Corea, Taiwán e islas Nansei-shoto)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCS, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, obovadas a obovado-lanceoladas, coriáceas, con margen entero y ligeramente revoluto, agrupadas hacia el extremo de las ramas, alternas</hojas>
@@ -5187,7 +5186,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Platanaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Platanus occidentalis</i> var. <i>mexicana</i> (Moric.) Jankó</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">álamo del río (es), sicomoro mexicano (es)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">álamo del río (es), sicomoro mexicano (es)</nombres_comunes>
       <origen etiqueta_original="Origen">México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -5238,9 +5237,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Cupressaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">árbol de la vida chino (es), Chinese arborvitae (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">árbol de la vida chino (es), Chinese arborvitae (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia oriental (China, Corea)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NT (casi amenazado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NT (casi amenazada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">5–10 m en cultivo, ocasionalmente hasta 15 m</altura>
       <hojas etiqueta_original="Hojas">escuamiformes, dispuestas en ramas aplanadas, perennes</hojas>
@@ -5289,10 +5288,10 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Apocynaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">palo de oído (es), frangipani (es, en), temple tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palo de oído (es), frangipani (es, en), temple tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y América Central</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS, CUGadalajara</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–10 m, ocasionalmente hasta 20 m</altura>
       <hojas etiqueta_original="Hojas">simples, elípticas o lanceoladas, con margen entero, nervaduras prominentes, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en forma de paniculas, flores con 5 pétalos de disposición helicoidal de colora blanca, amarilla o rosa, fruto un par de folículos</estructuras_reproductivas>
@@ -5340,9 +5339,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Rosaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">cerezo negro (es), black cherry (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">cerezo negro (es), black cherry (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, EE. UU. y Centroamérica</origen>
-      <lista_roja_uicn etiqueta_original="Estatus en la Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">8–20 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovado-lanceoladas, margen finamente aserrado, glabras por el haz, alternas, caducas</hojas>
@@ -5391,7 +5390,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Malvaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">clavellina rosa (es), coquito (es), shaving brush tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">clavellina rosa (es), coquito (es), shaving brush tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA</presencia_en_cus_metropolitanos>
@@ -5442,9 +5441,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Myrtaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">guayaba fresa (es), guayabita (es), strawberry guava (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">guayaba fresa (es), guayabita (es), strawberry guava (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica tropical (Brasil)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–10 m</altura>
       <hojas etiqueta_original="Hojas">simples, ligeramente obovadas, con margen entero, coriáceas, opuestas, perennes</hojas>
@@ -5493,7 +5492,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Myrtaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">guayabo (es), guava (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">guayabo (es), guava (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos excepto CUTonala</presencia_en_cus_metropolitanos>
@@ -5546,7 +5545,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Myrtaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Psidium sartorianum</i> (O.Berg) Nied.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">arrayán (es), little guava (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">arrayán (es), little guava (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS</presencia_en_cus_metropolitanos>
@@ -5597,7 +5596,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Lythraceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">granado (es), pomegranate (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">granado (es), pomegranate (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Eurasia meridional (Irán, Turquía, norte de India)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
@@ -5650,7 +5649,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Fagaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Quercus virginiana</i> var. <i>fusiformis</i> (Small) Sarg.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">encino de Texas (es), Texas live oak (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">encino de Texas (es), Texas live oak (en)</nombres_comunes>
       <origen etiqueta_original="Origen">noreste de México y sur de EE. UU.</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH</presencia_en_cus_metropolitanos>
@@ -5701,7 +5700,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fagaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">encino bornio (es), chicalaba (es), giant acorn oak (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">encino bornio (es), chicalaba (es), giant acorn oak (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -5754,9 +5753,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Rosaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Eriobotrya japonica</i> (Thunb.) Lindl., <i>Mespilus japonica</i> Thunb.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">níspero japonés (es), loquat (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">níspero japonés (es), loquat (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia oriental (China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">4–10 m</altura>
       <hojas etiqueta_original="Hojas">simples, elípticas a oblongas, de margen aserrado y superficie rugosa, alternas, perennes</hojas>
@@ -5805,7 +5804,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Euphorbiaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">ricino (es), higuera del diablo (es), castor oil plant (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">ricino (es), higuera del diablo (es), castor oil plant (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África tropical</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
@@ -5858,7 +5857,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Bignoniaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Tabebuia donnell-smithii</i> Rose</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">amapa (es), golden trumpet tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">amapa (es), golden trumpet tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH</presencia_en_cus_metropolitanos>
@@ -5909,10 +5908,10 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Arecaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">palma cubana (es), Cuban royal palm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palma cubana (es), Cuban royal palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Las Antillas, México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <nom_059_semarnat_2010 etiqueta_original="NOM-059-SEMARNAT-2010">Pr (sujera a protección especial, no endemica)</nom_059_semarnat_2010>
+      <nom_059_semarnat_2010 etiqueta_original="NOM-059-SEMARNAT-2010">Pr (sujeta a protección especial no endémica)</nom_059_semarnat_2010>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10-25 m</altura>
       <hojas etiqueta_original="Hojas">pinnadas, con foliolos colgantes, vaina foliar forma un capitel verde brillante, alternas, perennes</hojas>
@@ -5961,7 +5960,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Salicaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">Sauce blanco (es), Bonpland’s willow (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">Sauce blanco (es), Bonpland’s willow (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Guatemala</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCSH, CUTonala</presencia_en_cus_metropolitanos>
@@ -6012,7 +6011,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Anacardiaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">falso pimentero (es), molle (es), pink pepper (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">falso pimentero (es), molle (es), pink pepper (en)</nombres_comunes>
       <origen etiqueta_original="Origen">América del Sur (Andes centrales: Perú, Bolivia, norte de Chile y Argentina)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEI, CUCSH</presencia_en_cus_metropolitanos>
@@ -6063,9 +6062,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Anacardiaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">falsa pimienta rosa (es), Brazilian pepper tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">falsa pimienta rosa (es), Brazilian pepper tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">América del Sur (Brasil, Paraguay, Argentina)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluada</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">6–12 m</altura>
       <hojas etiqueta_original="Hojas">compuestas imparipinnadas, con foliolos ovalados, bordes enteros, alternas</hojas>
@@ -6116,7 +6115,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Simaroubaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Simarouba glauca</i> DC.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">simaruba (es), marupa (es), paradisetree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">simaruba (es), marupa (es), paradisetree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -6167,7 +6166,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Bignoniaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">galeana (es), african tulip tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">galeana (es), african tulip tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África tropical</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -6218,7 +6217,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Meliaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">caoba (es, en), cóbano (es)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">caoba (es, en), cóbano (es)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
@@ -6271,7 +6270,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Arecaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Arecastrum romanzoffianum</i> (Cham.) Becc.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">palma plumosa (es), coco plumoso (es), queen palm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palma plumosa (es), coco plumoso (es), queen palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica (Brasil, Argentina, Paraguay, Uruguay)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
@@ -6324,7 +6323,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Myrtaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Eugenia jambos</i> L.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">pomarrosa (es), rose apple (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">pomarrosa (es), rose apple (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia sudoriental (introducido y naturalizado en el Neotrópico)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA</presencia_en_cus_metropolitanos>
@@ -6377,9 +6376,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Myrtaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Eugenia paniculata</i> (Gaertn.) Britten</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">cerezo de cayena (es), ciruela australiana (es), magenta cherry (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">cerezo de cayena (es), ciruela australiana (es), magenta cherry (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Australia</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–10 m</altura>
       <hojas etiqueta_original="Hojas">simples, ligeramente obovadas, brillantes y coriáceas, opuestas, perennes</hojas>
@@ -6428,7 +6427,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Bignoniaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">palo de rosa (es), pink trumpet tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palo de rosa (es), pink trumpet tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica y norte de Sudamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
@@ -6481,7 +6480,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Apocynaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Tabernaemontana coronaria</i> (Jacq.) Willd.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Otros nombres comunes">jazmín de la India (es), Jazmín carnicero (es), crepe jasmine (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">jazmín de la India (es), Jazmín carnicero (es), crepe jasmine (en)</nombres_comunes>
       <origen etiqueta_original="Origen">sur y sureste de Asia (India, Nepal, Sri Lanka, China, Tailandia)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
@@ -6534,7 +6533,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Malvaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Hibiscus tiliaceus</i> L., <i>Hibiscus elatus</i> Sw.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">hibisco de playa (es), coast cottonwood (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">hibisco de playa (es), coast cottonwood (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Regiones tropicales costeras del Indo-Pacífico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
@@ -6585,7 +6584,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (Leguminosae)</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">tamarindo (es), tamarind (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">tamarindo (es), tamarind (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África tropical (introducido y naturalizado en el Neotrópico)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEI</presencia_en_cus_metropolitanos>
@@ -6636,7 +6635,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Cupressaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">sabino (es), Montezuma cypress (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">sabino (es), Montezuma cypress (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Guatemala, sur de EE.UU. (Texas)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
@@ -6689,7 +6688,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Bignoniaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Bignonia stans</i> L.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">retama (es), trompeta amarilla (es), yellow elder (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">retama (es), trompeta amarilla (es), yellow elder (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica, norte de Sudamérica y Las Antillas</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
@@ -6742,7 +6741,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Combretaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Bucida buceras</i> L., <i>Myrobalanus buceras</i> (L.) Kuntze, <i>Bucida ophiticola</i> Bisse</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">cacho de toro (es), geometry tree (en), bullet tree (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">cacho de toro (es), geometry tree (en), bullet tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica y Las Antillas</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
@@ -6795,7 +6794,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Acacia farnesiana</i> (L.) Willd.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">huisache (es), aromo (es), sweet acacia (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">huisache (es), aromo (es), sweet acacia (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCSH, CUCEI, CUTonala</presencia_en_cus_metropolitanos>
@@ -6848,7 +6847,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Acacia pennatula</i> (Schltdl. &amp; Cham.) Benth.</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">algarrobo (es),  fern-leaf acacia (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">algarrobo (es),  fern-leaf acacia (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica, norte de Sudamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH, CUTonala</presencia_en_cus_metropolitanos>
@@ -6899,7 +6898,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Arecaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">palma de California (es), fan palm (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">palma de California (es), fan palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">noroeste de México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -6952,7 +6951,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Namaceae</familia>
       <sinonimos etiqueta_original="Sinónimos">
         <i>Hydrolea urens</i> Ruiz &amp; Pav.; <i>Wigandia caracasana</i> Kunth</sinonimos>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">ortiga (es), tabaquillo (es), mala mujer (es), chichicaste (es), fiberglass plant (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">ortiga (es), tabaquillo (es), mala mujer (es), chichicaste (es), fiberglass plant (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico (México a Colombia, Venezuela y Perú)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
@@ -7003,7 +7002,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Asparagaceae</familia>
-      <otros_nombres_comunes etiqueta_original="Nombres comunes">yuca gigante (es), yuca gigante (es), yucca cane (en)</otros_nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">yuca gigante (es), yuca gigante (es), yucca cane (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Guatemala</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">DD (datos insuficientes)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCSH, CUGuadalajara</presencia_en_cus_metropolitanos>
@@ -7038,4 +7037,3 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </referencias>
   </ficha>
 </fichas_arboles>
-

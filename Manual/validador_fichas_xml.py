@@ -12,6 +12,7 @@ from lxml import etree
 FRECUENCIA_PERMITIDA = {
     "Especie frecuente",
     "Especie escasa",
+    "Especie muy escasa",
 }
 
 UICN_PERMITIDOS = {
@@ -23,7 +24,7 @@ UICN_PERMITIDOS = {
     "EW (extinta en estado silvestre)",
     "EX (extinta)",
     "DD (datos insuficientes)",
-    "NE (no evaluado)",
+    "NE (no evaluada)",
 }
 
 NOM059_PERMITIDOS = {
@@ -50,7 +51,7 @@ CUS_VALIDOS = {
 TAGS_DIVERGENTES = {
     "procedencia_geografica": "origen",
     "estatus_en_la_lista_roja_uicn": "lista_roja_uicn",
-    "nombres_comunes": "otros_nombres_comunes",
+    "otros_nombres_comunes": "nombres_comunes",
 }
 
 REGEX_TAG_ESCAPADO = re.compile(r"<(i|b|em|strong|sub|sup|br|span)\b[^>]*>|&lt;(/?)(i|b|em|strong|sub|sup|br)&gt;", re.IGNORECASE)
