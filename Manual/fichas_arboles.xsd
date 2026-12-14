@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <!-- =================================================================== -->
+  <!-- 1. DICCIONARIOS CONTROLADOS (TIPOS SIMPLES RESTRINGIDOS)            -->
+  <!-- =================================================================== -->
+
+  <!-- Lista cerrada para <frecuencia_abundancia> -->
+  <xs:simpleType name="FrecuenciaAbundanciaType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Especie frecuente"/>
+      <xs:enumeration value="Especie escasa"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Lista cerrada para <lista_roja_uicn> (formato estándar: Código (descripción)) -->
+  <xs:simpleType name="ListaRojaUICNType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="LC (preocupación menor)"/>
+      <xs:enumeration value="NT (casi amenazada)"/>
+      <xs:enumeration value="VU (vulnerable)"/>
+      <xs:enumeration value="EN (en peligro)"/>
+      <xs:enumeration value="CR (en peligro crítico)"/>
+      <xs:enumeration value="EW (extinta en estado silvestre)"/>
+      <xs:enumeration value="EX (extinta)"/>
+      <xs:enumeration value="DD (datos insuficientes)"/>
+      <xs:enumeration value="NE (no evaluado)"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Lista cerrada para <nom_059_semarnat_2010> -->
+  <xs:simpleType name="Nom059Type">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="P (en peligro de extinción endémica)"/>
+      <xs:enumeration value="P (en peligro de extinción no endémica)"/>
+      <xs:enumeration value="A (amenazada endémica)"/>
+      <xs:enumeration value="A (amenazada no endémica)"/>
+      <xs:enumeration value="Pr (sujeta a protección especial endémica)"/>
+      <xs:enumeration value="Pr (sujeta a protección especial no endémica)"/>
+      <xs:enumeration value="E (probablemente extinta en el medio silvestre endémica)"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Diccionario controlado para <presencia_en_cus_metropolitanos>
+       Centros Universitarios válidos: CUAAD, CUCBA, CUCEA, CUCEI, CUCS, CUCSH, CUGuadalajara, CUTonala
+       (Corrige erratas como GUTonala o mayúsculas en Todos) -->
+  <xs:simpleType name="PresenciaCUsType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="todos|todos excepto (CUAAD|CUCBA|CUCEA|CUCEI|CUCS|CUCSH|CUGuadalajara|CUTonala)((, | y )(CUAAD|CUCBA|CUCEA|CUCEI|CUCS|CUCSH|CUGuadalajara|CUTonala))*|(CUAAD|CUCBA|CUCEA|CUCEI|CUCS|CUCSH|CUGuadalajara|CUTonala)(, (CUAAD|CUCBA|CUCEA|CUCEI|CUCS|CUCSH|CUGuadalajara|CUTonala))*"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Nombres de archivo HTML válidos (sin espacios, extensión .html) -->
+  <xs:simpleType name="NombreArchivoHTMLType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[A-Za-z0-9_-]+\.html"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Rutas de imágenes válidas (Carpeta_especie/Prefijo_Elemento.jpg) -->
+  <xs:simpleType name="RutaImagenType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[A-Za-z0-9_-]+/[A-Za-z0-9_-]+\.jpg"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Cadena no vacía -->
+  <xs:simpleType name="NonEmptyString">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+      <xs:pattern value=".*\S.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- =================================================================== -->
+  <!-- 2. TIPOS COMPLEJOS PARA CONTENIDO MIXTO (TEXTO + <i>, <b>, etc.)    -->
+  <!-- =================================================================== -->
+
+  <xs:complexType name="MixedTextType" mixed="true">
+    <xs:choice minOccurs="0" maxOccurs="unbounded">
+      <xs:element name="i" type="MixedTextType"/>
+      <xs:element name="b" type="MixedTextType"/>
+      <xs:element name="em" type="MixedTextType"/>
+      <xs:element name="strong" type="MixedTextType"/>
+      <xs:element name="sub" type="xs:string"/>
+      <xs:element name="sup" type="xs:string"/>
+    </xs:choice>
+  </xs:complexType>
+
+  <xs:complexType name="DatoCaracteristicaMixedType" mixed="true">
+    <xs:complexContent>
+      <xs:extension base="MixedTextType">
+        <xs:attribute name="etiqueta_original" type="NonEmptyString" use="required"/>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+
+  <xs:complexType name="DatoCaracteristicaStringType">
+    <xs:simpleContent>
+      <xs:extension base="NonEmptyString">
+        <xs:attribute name="etiqueta_original" type="NonEmptyString" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- =================================================================== -->
+  <!-- 3. ESTRUCTURA PRINCIPAL DE <fichas_arboles> Y <ficha>               -->
+  <!-- =================================================================== -->
+
+  <xs:element name="fichas_arboles">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="ficha" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="metadata_archivo" type="MetadataArchivoType"/>
+              <xs:element name="etiquetas_superiores" type="EtiquetasSuperioresType"/>
+              <xs:element name="taxonomia" type="TaxonomiaType"/>
+              <xs:element name="datos_caracteristicas" type="DatosCaracteristicasType"/>
+              <xs:element name="notas" type="MixedTextType"/>
+              <xs:element name="imagenes" type="ImagenesType"/>
+              <xs:element name="referencias" type="ReferenciasType"/>
+            </xs:sequence>
+            <xs:attribute name="archivo" type="NombreArchivoHTMLType" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="total_fichas" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:complexType name="MetadataArchivoType">
+    <xs:sequence>
+      <xs:element name="nombre_archivo" type="NombreArchivoHTMLType"/>
+      <xs:element name="titulo_documento" type="NonEmptyString"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="EtiquetasSuperioresType">
+    <xs:sequence>
+      <xs:element name="frecuencia_abundancia" type="FrecuenciaAbundanciaType"/>
+      <xs:element name="tipo_hojas" type="NonEmptyString"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="TaxonomiaType">
+    <xs:sequence>
+      <xs:element name="nombre_comun" type="NonEmptyString"/>
+      <xs:element name="nombre_cientifico" type="NonEmptyString"/>
+      <xs:element name="autor_taxonomico" type="NonEmptyString"/>
+      <xs:element name="nombre_completo" type="NonEmptyString"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="DatosCaracteristicasType">
+    <xs:sequence>
+      <xs:element name="familia" type="DatoCaracteristicaStringType"/>
+      <xs:element name="sinonimos" type="DatoCaracteristicaMixedType" minOccurs="0"/>
+      <xs:element name="otros_nombres_comunes" type="DatoCaracteristicaMixedType"/>
+      <xs:element name="origen" type="DatoCaracteristicaStringType"/>
+      <xs:element name="lista_roja_uicn">
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="ListaRojaUICNType">
+              <xs:attribute name="etiqueta_original" type="xs:string" fixed="Lista Roja UICN" use="required"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="nom_059_semarnat_2010" minOccurs="0">
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="Nom059Type">
+              <xs:attribute name="etiqueta_original" type="xs:string" fixed="NOM-059-SEMARNAT-2010" use="required"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="presencia_en_cus_metropolitanos">
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="PresenciaCUsType">
+              <xs:attribute name="etiqueta_original" type="xs:string" fixed="Presencia en CUs metropolitanos" use="required"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="altura" type="DatoCaracteristicaStringType"/>
+      <xs:element name="hojas" type="DatoCaracteristicaStringType"/>
+      <xs:element name="estructuras_reproductivas" type="DatoCaracteristicaStringType"/>
+      <!-- Alternancia fenológica controlada: Angiospermas vs Gimnospermas -->
+      <xs:choice>
+        <xs:sequence>
+          <xs:element name="floracion" type="DatoCaracteristicaStringType"/>
+          <xs:element name="fructificacion" type="DatoCaracteristicaStringType"/>
+        </xs:sequence>
+        <xs:sequence>
+          <xs:element name="polinizacion" type="DatoCaracteristicaStringType"/>
+          <xs:element name="dispersion_de_semillas" type="DatoCaracteristicaStringType"/>
+        </xs:sequence>
+      </xs:choice>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="ImagenesType">
+    <xs:sequence>
+      <xs:element name="imagen" minOccurs="1" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="ruta" type="RutaImagenType"/>
+            <xs:element name="alt" type="NonEmptyString" minOccurs="0"/>
+            <xs:element name="pie_de_foto" type="MixedTextType"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="ReferenciasType">
+    <xs:sequence>
+      <xs:element name="referencia" type="MixedTextType" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+</xs:schema>
