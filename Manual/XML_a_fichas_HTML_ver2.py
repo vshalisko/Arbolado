@@ -3,9 +3,8 @@ import xml.etree.ElementTree as ET
 
 # Definición de campos correspondientes a la columna izquierda
 COL1_TAGS = {
-    'familia', 'grupo', 'sinonimos', 'otros_nombres_comunes', 'nombres_comunes',
-    'origen', 'procedencia_geografica', 'lista_roja_uicn',
-    'estatus_en_la_lista_roja_uicn', 'nom_059_semarnat_2010',
+    'familia', 'grupo', 'sinonimos', 'nombres_comunes',
+    'origen', 'lista_roja_uicn', 'nom_059_semarnat_2010',
     'presencia_en_cus_metropolitanos'
 }
 
