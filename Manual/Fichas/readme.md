@@ -1,1 +1,0 @@
-Edición de fichas
