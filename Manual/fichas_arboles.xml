@@ -70,7 +70,7 @@
       <familia etiqueta_original="Familia">Sapindaceae</familia>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">algodoncillo (es), maple (es, en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">México (Jalisco)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">CR (criticamente amenazada)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">CR (en peligro crítico)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">20–30 m</altura>
       <hojas etiqueta_original="Hojas">simples con cinco lobulos, acentuadamente acuminados, blancas en enves, opuestas, caducas</hojas>
@@ -200,8 +200,7 @@
       </imagen>
     </imagenes>
     <referencias>
-      <referencia>Burns, R., M. Mosquera y J. Whitmore. (1998). <i>Árboles útiles de la región tropical de América del Norte</i>. USDA,
-SEMARNAP, SAGAR, Washington, D.C.</referencia>
+      <referencia>Burns, R., M. Mosquera y J. Whitmore. (1998). <i>Árboles útiles de la región tropical de América del Norte</i>. USDA, SEMARNAP, SAGAR, Washington, D.C.</referencia>
       <referencia>Niembro, A. (1986). <i>Árboles y Arbustos Útiles de México</i>. Limusa. México D.F.</referencia>
     </referencias>
   </ficha>
@@ -428,7 +427,7 @@ SEMARNAP, SAGAR, Washington, D.C.</referencia>
       <familia etiqueta_original="Familia">Poaceae</familia>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">bambú gigante (es), bambú asiatico (es), common bamboo (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Sureste de Ásia</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluada</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">4-20  m</altura>
       <hojas etiqueta_original="Hojas">simples, lineales a lanceoladas, con nervaduras paralelas, sobre las ramas laterales, alternas, caducas</hojas>
@@ -633,7 +632,7 @@ SEMARNAP, SAGAR, Washington, D.C.</referencia>
       <familia etiqueta_original="Familia">Nyctaginaceae</familia>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">bugambilia (es), papelillo (es), bougainvillea (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica (Brasil, Perú, Argentina)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCSH, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">de 2–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas, margen entero, alternas, perennes</hojas>
@@ -839,7 +838,7 @@ SEMARNAP, SAGAR, Washington, D.C.</referencia>
         <i>Melaleuca viminalis</i> (Sol. ex Gaertn.) Byrnes</sinonimos>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">árbol cepillo (es), cepillo rojo (es), weeping bottlebrush (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Australia oriental</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–8 m</altura>
       <hojas etiqueta_original="Hojas">lanceoladas o lineales, alternas, perennes</hojas>
@@ -1075,14 +1074,13 @@ SEMARNAP, SAGAR, Washington, D.C.</referencia>
       </imagen>
     </imagenes>
     <referencias>
-      <referencia>Calderon de R., G., y Rzedowski, J. (2010). <i>Flora fanerogamica del Valle de México</i>. Instituto de Ecología, A.C., Xalapa.</referencia>
-      <referencia>Ramos Palacios, C.R. (2019). <i>Guía del arbolado y otras formas vegetales en situación de banqueta: Ciudad de San Luis Potosí</i>. Universidad Autónoma de San Luis Potosí, San Luis Potosí.
-      Alvarado-Cárdenas, L.O. et al. (2016). Systematics, distribution and conservation of &lt;i&gt;Cascabela&lt;/i&gt; (Apocynaceae: Rauvolfioideae: Plumerieae) in Mexico. &lt;i&gt;Plant Systematics and Ecology&lt;/i&gt;, 303, 337-369.</referencia>
+      <referencia>Ramos Palacios, C.R. (2019). <i>Guía del arbolado y otras formas vegetales en situación de banqueta: Ciudad de San Luis Potosí</i>. Universidad Autónoma de San Luis Potosí, San Luis Potosí.</referencia>
+      <referencia>Alvarado-Cárdenas, L.O. et al. (2016). Systematics, distribution and conservation of <i>Cascabela</i> (Apocynaceae: Rauvolfioideae: Plumerieae) in Mexico. <i>Plant Systematics and Ecology</i>, 303, 337-369.</referencia>
     </referencias>
   </ficha>
-  <ficha archivo="Casimiroa edulis.html">
+  <ficha archivo="Casimiroa_edulis.html">
     <metadata_archivo>
-      <nombre_archivo>Casimiroa edulis.html</nombre_archivo>
+      <nombre_archivo>Casimiroa_edulis.html</nombre_archivo>
       <titulo_documento>Casimiroa edulis</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
@@ -1383,7 +1381,7 @@ SEMARNAP, SAGAR, Washington, D.C.</referencia>
       </imagen>
     </imagenes>
     <referencias>
-      <referencia>Gibbs, P.E. &amp; Semir, J. (2003). A taxonomic revision of the genus Ceiba. <i>Anales de Jard. Bot. de Madríd</i>, 60(2), 259-300.</referencia>
+      <referencia>Gibbs, P.E. &amp; Semir, J. (2003). A taxonomic revision of the genus <i>Ceiba</i>. <i>Anales de Jard. Bot. de Madríd</i>, 60(2), 259-300.</referencia>
       <referencia>Pennington, T.D., y Sarukhán, J (2005). <i>Árboles tropicales de México: Manual para la identificación de las principales especies</i>. UNAM - Fondo de Cultura Económica, México, D.F.</referencia>
     </referencias>
   </ficha>
@@ -1447,7 +1445,7 @@ SEMARNAP, SAGAR, Washington, D.C.</referencia>
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
-      <tipo_hojas>Hojas resucidas a espinas</tipo_hojas>
+      <tipo_hojas>Hojas reducidas a espinas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Cereo</nombre_comun>
@@ -1512,7 +1510,7 @@ SEMARNAP, SAGAR, Washington, D.C.</referencia>
       <familia etiqueta_original="Familia">Solanaceae</familia>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">dama de noche (es), jazmín de noche (es), night-blooming jessamine (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
-      <estatus_en_la_lista_roja_uicn etiqueta_original="Estatus en la Lista Roja UICN">LC</estatus_en_la_lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Estatus en la Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–4 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas a lanceoladas, margen entero, alternas, perennes</hojas>
@@ -1563,7 +1561,7 @@ SEMARNAP, SAGAR, Washington, D.C.</referencia>
       <familia etiqueta_original="Familia">Rutaceae</familia>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">naranjo amargo (es), Seville orange (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">4–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, elípticas, con ala en el pecíolo, alternas, perennes</hojas>
@@ -1616,7 +1614,7 @@ SEMARNAP, SAGAR, Washington, D.C.</referencia>
         <i>Citrus limonum</i> Risso</sinonimos>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">limón amargo (es), limonero (es), lemon (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (India)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, lanceoladas o
@@ -1668,7 +1666,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Rutaceae</familia>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">mandarino (es), mandarin (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Suréste de Asia (China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas a oblonas, de peciolo corto, aromáticas, alternas, perennes</hojas>
@@ -1772,7 +1770,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Rubiaceae</familia>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">cafeto (es), arabica coffee tree (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">África (Etiopía, Sudan, Kenia)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (amenazada)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3-12 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas u oblongas, con borde ondulado, opuestas, perennes</hojas>
@@ -2063,9 +2061,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <referencia>Brickell, C. (Ed.) (2011). <i>Encyclopedia of plants and flowers</i>. DK Publishing, London.</referencia>
     </referencias>
   </ficha>
-  <ficha archivo="Dracena_fragrans.html">
+  <ficha archivo="Dracaena_fragrans.html">
     <metadata_archivo>
-      <nombre_archivo>Dracena_fragrans.html</nombre_archivo>
+      <nombre_archivo>Dracaena_fragrans.html</nombre_archivo>
       <titulo_documento>Dracaena fragrans</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
@@ -2095,19 +2093,19 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     <notas>Tallo sin ramificar o con ramificación escasa. Especie incluida en el apéndice II de CITES.</notas>
     <imagenes>
       <imagen>
-        <ruta>Dracena_fragrans/DF_Hoja.jpg</ruta>
+        <ruta>Dracaena_fragrans/DF_Hoja.jpg</ruta>
         <pie_de_foto>Hojas a veces con una franja central amarillo-verdosa</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Dracena_fragrans/DF_Corteza.jpg</ruta>
+        <ruta>Dracaena_fragrans/DF_Corteza.jpg</ruta>
         <pie_de_foto>El tallo leñoso de color canela</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Dracena_fragrans/DF_Aspecto.jpg</ruta>
+        <ruta>Dracaena_fragrans/DF_Aspecto.jpg</ruta>
         <pie_de_foto>Acomodo de hojas en la parte superior del tallo</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Dracena_fragrans/DF_Fruto.jpg</ruta>
+        <ruta>Dracaena_fragrans/DF_Fruto.jpg</ruta>
         <pie_de_foto>Frutos inmaduros</pie_de_foto>
       </imagen>
     </imagenes>
@@ -2136,7 +2134,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">duranta (es), veranera (es), golden dewdrop (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">Todos</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas, margen entero o ligeramente dentado, opuestas o en verticilos, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores en racimos colgantes, azules o violáceas, fruto forma de drupa amarilla o anaranjada</estructuras_reproductivas>
@@ -2318,8 +2316,8 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       </imagen>
     </imagenes>
     <referencias>
-      <referencia>González Elizondo, M. et al. (2008). Árboles y arbustos de los parques y jardines del norte-centro de México: Guia de identificación. Instituto Politécnico Nacional, México.</referencia>
-      <referencia>Miller, J. S. (1989). A Revision of the New World Species of Ehretia (Boraginaceae). <i>Annals of the Missouri Botanical Garden</i>, 76(4), 1050-1076.</referencia>
+      <referencia>González Elizondo, M. et al. (2008). <i>Árboles y arbustos de los parques y jardines del norte-centro de México: Guia de identificación</i>. Instituto Politécnico Nacional, México.</referencia>
+      <referencia>Miller, J. S. (1989). A Revision of the New World Species of <i>Ehretia</i> (Boraginaceae). <i>Annals of the Missouri Botanical Garden</i>, 76(4), 1050-1076.</referencia>
     </referencias>
   </ficha>
   <ficha archivo="Enterolobium_cyclocarpum.html">
@@ -2759,7 +2757,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <i>Euphorbia hermentiana</i> Lem.</sinonimos>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">árbol de costilla (es), African milk tree (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">África central (Gabón a Malawi)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">Datos deficientes</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">DD (datos insuficientes)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA, CUCBA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–3 m (hasta 4 m en cultivo)</altura>
       <hojas etiqueta_original="Hojas">simples, espatuladas a obovadas, de 0.5–3 cm de largo, caedizas, presentes cerca de los ápices en crecimiento; tallos suculentos, 3–4 angulados, con espinas apareadas en las crestas, perennes</hojas>
@@ -2770,19 +2768,19 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     <notas>Planta suculenta columnar ampliamente cultivada como ornamental. Produce látex lechoso irritante al cortar los tallos. No se conoce en estado silvestre y posiblemente es un híbrido de origen hortícola.</notas>
     <imagenes>
       <imagen>
-        <ruta>Euphorbia_trigona/ET_hoja.jpg</ruta>
+        <ruta>Euphorbia_trigona/ET_Hoja.jpg</ruta>
         <pie_de_foto>Hojas espatuladas caedizas en los ápices de los tallos</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Euphorbia_trigona/ET_corteza.jpg</ruta>
+        <ruta>Euphorbia_trigona/ET_Corteza.jpg</ruta>
         <pie_de_foto>Corteza grisacea en las partes adultas del tallo</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Euphorbia_trigona/ET_tallo.jpg</ruta>
+        <ruta>Euphorbia_trigona/ET_Tallo.jpg</ruta>
         <pie_de_foto>Aspecto del tallo</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Euphorbia_trigona/ET_tallo_acercamiento.jpg</ruta>
+        <ruta>Euphorbia_trigona/ET_Tallo_acercamiento.jpg</ruta>
         <pie_de_foto>Acercamiento del tallo con espinas sobre las costillas</pie_de_foto>
       </imagen>
     </imagenes>
@@ -2809,8 +2807,8 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">varaduz (es), kidneywood (en)</otros_nombres_comunes>
-      <procedencia_geografica etiqueta_original="Procedencia geográfica">México, EE. UU. (Arizona)</procedencia_geografica>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC</lista_roja_uicn>
+      <origen etiqueta_original="Procedencia geográfica">México, EE. UU. (Arizona)</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–8 m</altura>
       <hojas etiqueta_original="Hojas">compuestas pinnadas, con 10–25 pares de folíolos oblongos de tamaño pequeño, margen entero, alternas, caducas</hojas>
@@ -3198,7 +3196,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <pie_de_foto>Siconos</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Ficus_pertusa/FP_habito.jpg</ruta>
+        <ruta>Ficus_pertusa/FP_Habito.jpg</ruta>
         <pie_de_foto>Aspecto de follaje del arbol</pie_de_foto>
       </imagen>
     </imagenes>
@@ -3300,7 +3298,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <pie_de_foto>Fruto tipo sámara con una semilla</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Fraxinus_uhdei/FU_Fruit.jpg</ruta>
+        <ruta>Fraxinus_uhdei/FU_Fruto_acercamiento.jpg</ruta>
         <pie_de_foto>Acercamiento a frutos inmaduros</pie_de_foto>
       </imagen>
     </imagenes>
@@ -3487,7 +3485,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <i>Schefflera arboricola</i> (Hayata) Merr.</sinonimos>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">aralia (es), cheflera enana (es), umbrella plant (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Ásia (Taiwán y sur de China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–5 m</altura>
       <hojas etiqueta_original="Hojas">palmaticompuestas, con 5–9 folíolos brillantes, alternas, perennes</hojas>
@@ -3591,7 +3589,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Malvaceae</familia>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">rosa de China (es), tulipan (es), Chinese hibiscus (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–3 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas, con margen dentado, alternas, perennes</hojas>
@@ -3674,9 +3672,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <referencia>Pennington, T.D., y Sarukhán, J (2005). <i>Árboles tropicales de México: Manual para la identificación de las principales especies</i>. UNAM - Fondo de Cultura Económica, México, D.F.</referencia>
     </referencias>
   </ficha>
-  <ficha archivo="Jacaranda_mimosiifolia.html">
+  <ficha archivo="Jacaranda_mimosifolia.html">
     <metadata_archivo>
-      <nombre_archivo>Jacaranda_mimosiifolia.html</nombre_archivo>
+      <nombre_archivo>Jacaranda_mimosifolia.html</nombre_archivo>
       <titulo_documento>Jacaranda mimosifolia</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
@@ -3704,19 +3702,19 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     <notas>Especie muy utilizada en jardinería en zonas con clima subtropical y templado cálido por su floración vistosa.</notas>
     <imagenes>
       <imagen>
-        <ruta>Jacaranda_mimosifolia/JM_Hoja.JPG</ruta>
+        <ruta>Jacaranda_mimosifolia/JM_Hoja.jpg</ruta>
         <pie_de_foto>Hojas bipinnadas</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Jacaranda_mimosifolia/JM_Corteza.JPG</ruta>
+        <ruta>Jacaranda_mimosifolia/JM_Corteza.jpg</ruta>
         <pie_de_foto>Corteza rugosa grisácea</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Jacaranda_mimosifolia/JM_Flor.JPG</ruta>
+        <ruta>Jacaranda_mimosifolia/JM_Flor.jpg</ruta>
         <pie_de_foto>Flores tubulares</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Jacaranda_mimosifolia/JM_Fruto.JPG</ruta>
+        <ruta>Jacaranda_mimosifolia/JM_Fruto.jpg</ruta>
         <pie_de_foto>Fruto cápsula leñosa</pie_de_foto>
       </imagen>
     </imagenes>
@@ -3746,7 +3744,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <i>Koelreuteria elegans</i> (Endl.) subsp. <i>formosana</i> (Hayata) F.G. Mey.</sinonimos>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">alfombrilla china (es), flamegold (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (sureste de China, Taiwan)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">7–18 m</altura>
       <hojas etiqueta_original="Hojas">compuestas bipinnadas, folíolos oblongos a ovado-oblongos, con margen entero o ligeramente aserrado en la mitad inferior, ápice largamente acuminado a caudado, alternas, perennes</hojas>
@@ -3877,7 +3875,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </imagenes>
     <referencias>
       <referencia>López Velázquez, R. et al. (2011). <i>Árboles de las barrancas de los ríos Santiago y Verde</i>. CEA Jalisco, Guadalajara.</referencia>
-      <referencia>Zárate Pedroche, S. (1994). Revisión del género Leucaena en México. <i>Anales del Instituto de Biología Universidad Nacional Autónoma de México Ser. Bot.</i>, 65(2), 83-162.</referencia>
+      <referencia>Zárate Pedroche, S. (1994). Revisión del género <i>Leucaena</i> en México. <i>Anales del Instituto de Biología Universidad Nacional Autónoma de México Ser. Bot.</i>, 65(2), 83-162.</referencia>
     </referencias>
   </ficha>
   <ficha archivo="Ligustrum_lucidum.html">
@@ -3899,7 +3897,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Oleaceae</familia>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">aligustre brillante (es), árbol de cera (es), glossy privet (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Suréste de Asia (China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">8–15 m</altura>
       <hojas etiqueta_original="Hojas">simples, elipticas, brillantes y coriáceas, opuestas, perennes</hojas>
@@ -3982,10 +3980,10 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <referencia>Pennington, T.D., y Sarukhán, J (2005). <i>Árboles tropicales de México: Manual para la identificación de las principales especies</i>. UNAM - Fondo de Cultura Económica, México, D.F.</referencia>
     </referencias>
   </ficha>
-  <ficha archivo="Lysiloma_acapulsence.html">
+  <ficha archivo="Lysiloma_acapulcense.html">
     <metadata_archivo>
-      <nombre_archivo>Lysiloma_acapulsence.html</nombre_archivo>
-      <titulo_documento>Lysiloma acapulsence</titulo_documento>
+      <nombre_archivo>Lysiloma_acapulcense.html</nombre_archivo>
+      <titulo_documento>Lysiloma acapulcense</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
@@ -4014,19 +4012,19 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     <notas>Árbol común en las selvas secas. Se usa para construcción en las zonas rurales.</notas>
     <imagenes>
       <imagen>
-        <ruta>Lysiloma_acapulsence/LA_Hoja.jpg</ruta>
+        <ruta>Lysiloma_acapulcense/LA_Hoja.jpg</ruta>
         <pie_de_foto>Hojas bipinnadas con foliolos pequeños</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Lysiloma_acapulsence/LA_Corteza.jpg</ruta>
+        <ruta>Lysiloma_acapulcense/LA_Corteza.jpg</ruta>
         <pie_de_foto>Corteza muy fisurada, moreno oscura</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Lysiloma_acapulsence/LA_Inflorescencia.jpg</ruta>
+        <ruta>Lysiloma_acapulcense/LA_Inflorescencia.jpg</ruta>
         <pie_de_foto>Espigas densas de flores diminutas pentámeras</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Lysiloma_acapulsence/LA_Fruto.jpg</ruta>
+        <ruta>Lysiloma_acapulcense/LA_Fruto.jpg</ruta>
         <pie_de_foto>Vainas aplanadas dehiscentes con margen persistente</pie_de_foto>
       </imagen>
     </imagenes>
@@ -4054,7 +4052,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Proteaceae</familia>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">nogal de macadamia (es), macadamia nut tree (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">este de Australia (Queensland)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (amenazada)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">5–12 m</altura>
       <hojas etiqueta_original="Hojas">simples, elípticas, con margen aserrado, en verticilos de tres, perennes</hojas>
@@ -4207,7 +4205,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Anacardiaceae</familia>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">melocotón de los trópicos (es), common Indian mango (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (India, Birmania)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos excepto CUCSH y CUTonala</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–25 m</altura>
       <hojas etiqueta_original="Hojas">simples, lanceoladas, con margen entero, alternas, perennes</hojas>
@@ -4364,7 +4362,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <i>Musa × sapientum</i> L.</sinonimos>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">banano (es), guineo (es), banana (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical, desde India hasta Nueva Guinea</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–7 m</altura>
       <hojas etiqueta_original="Hojas">simples, gigantes hasta 3 m de largo, margen entero, con peciolo largo, alternas, hojas individuales persisten algunos meses</hojas>
@@ -4469,7 +4467,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">laurel de flor (es), adelfa (es), oleander (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">región mediterránea y Asia sudoccidental</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">Todos</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–5 m</altura>
       <hojas etiqueta_original="Hojas">simples, lanceoladas, con margen entero, opuestas o en verticilos, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores vistosas, blancas, rosas o rojas, dispuestas en cimas terminales, frutos en folículos alargados</estructuras_reproductivas>
@@ -4825,7 +4823,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Arecaceae</familia>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">palma datilera pigmea (es), pygmy date palm (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Sudeste de Asia (Laos, Vietnam, sur de China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–3 m</altura>
       <hojas etiqueta_original="Hojas">pinnadas, arqueadas, con foliolos delgados, pinnadas, alternas, perennes</hojas>
@@ -4960,7 +4958,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </imagenes>
     <referencias>
       <referencia>Farjon, A. (2010). <i>A Handbook of the World's Conifers</i>. Brill Academic Publishers, Lieden-Boston.</referencia>
-      <referencia>Frankis, M. (2024). An overlooked name and new combinations in Pinus. <i>IDS Yearbook</i>, 2023, 42-45.</referencia>
+      <referencia>Frankis, M. (2024). An overlooked name and new combinations in <i>Pinus</i>. <i>IDS Yearbook</i>, 2023, 42-45.</referencia>
     </referencias>
   </ficha>
   <ficha archivo="Pinus_maximartinezii.html">
@@ -5002,11 +5000,11 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <pie_de_foto>Corteza gruesa, fisurada en placas cuadrangulares</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Pinus_maximartinezii/PM_estrobilo_femenino.jpg</ruta>
+        <ruta>Pinus_maximartinezii/PM_Estrobilo_femenino.jpg</ruta>
         <pie_de_foto>Conos de semillas masivos, ovoide-truncados</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Pinus_maximartinezii/PM_copa.jpg</ruta>
+        <ruta>Pinus_maximartinezii/PM_Copa.jpg</ruta>
         <pie_de_foto>Aspecto de la copa (fragmento)</pie_de_foto>
       </imagen>
     </imagenes>
@@ -5138,7 +5136,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <i>Euonymus tobira</i> Thunb.</sinonimos>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">clavo (es), azahar de la China (es), Japanese pittosporum (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Asia oriental (Japón, Corea, Taiwán e islas Nansei-shoto)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCS, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, obovadas a obovado-lanceoladas, coriáceas, con margen entero y ligeramente revoluto, agrupadas hacia el extremo de las ramas, alternas</hojas>
@@ -5261,7 +5259,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <pie_de_foto>Corteza fibrosa en estrechas tiras verticales</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Platycladus_orientalis/PO_Estrobilos_inmaduros.JPG</ruta>
+        <ruta>Platycladus_orientalis/PO_Estrobilos_inmaduros.jpg</ruta>
         <pie_de_foto>Accercamiento de conos de semilla inmaduros</pie_de_foto>
       </imagen>
       <imagen>
@@ -5344,7 +5342,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Rosaceae</familia>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">cerezo negro (es), black cherry (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">México, EE. UU. y Centroamérica</origen>
-      <estatus_en_la_lista_roja_uicn etiqueta_original="Estatus en la Lista Roja UICN">LC (preocupación menor)</estatus_en_la_lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Estatus en la Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">8–20 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovado-lanceoladas, margen finamente aserrado, glabras por el haz, alternas, caducas</hojas>
@@ -5446,7 +5444,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Myrtaceae</familia>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">guayaba fresa (es), guayabita (es), strawberry guava (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica tropical (Brasil)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–10 m</altura>
       <hojas etiqueta_original="Hojas">simples, ligeramente obovadas, con margen entero, coriáceas, opuestas, perennes</hojas>
@@ -5478,9 +5476,9 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <referencia>Landrum, L.R. (2022). The Genus <i>Psidium</i> (Myrtaceae) in Bolivia and Paraguay. <i>Canotia</i>, 18, 1-88.</referencia>
     </referencias>
   </ficha>
-  <ficha archivo="Psidium_gajava.html">
+  <ficha archivo="Psidium_guajava.html">
     <metadata_archivo>
-      <nombre_archivo>Psidium_gajava.html</nombre_archivo>
+      <nombre_archivo>Psidium_guajava.html</nombre_archivo>
       <titulo_documento>Psidium guajava</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
@@ -5705,7 +5703,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Fagaceae</familia>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">encino bornio (es), chicalaba (es), giant acorn oak (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (amenazada)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–25 m</altura>
       <hojas etiqueta_original="Hojas">simples, oblanceoladas o oblongas, con margen ondulado dentado-aserrado, subcoriáceas, alternas, caducas</hojas>
@@ -5733,8 +5731,8 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       </imagen>
     </imagenes>
     <referencias>
-      <referencia>García-de la Cruz, Y. et al. (2014). La bellota de Quercus insignis Martens &amp; Galeotti, 1843, la más grande del mundo. <i>Cuadernos de Biodiversidad</i>,  46: 1-8.</referencia>
-      <referencia>González Villareal, L.M. (1986). <i>Contribución al conocimiento del genero Quercus (Fagaceae) en el estado de Jalisco</i>. Instituto de Botánica, Universidad de Guadalajara.</referencia>
+      <referencia>García-de la Cruz, Y. et al. (2014). La bellota de <i>Quercus insignis</i> Martens &amp; Galeotti, 1843, la más grande del mundo. <i>Cuadernos de Biodiversidad</i>,  46: 1-8.</referencia>
+      <referencia>González Villareal, L.M. (1986). <i>Contribución al conocimiento del genero <i>Quercus</i> (Fagaceae) en el estado de Jalisco</i>. Instituto de Botánica, Universidad de Guadalajara.</referencia>
     </referencias>
   </ficha>
   <ficha archivo="Rhaphiolepis_bibas.html">
@@ -5758,7 +5756,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <i>Eriobotrya japonica</i> (Thunb.) Lindl., <i>Mespilus japonica</i> Thunb.</sinonimos>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">níspero japonés (es), loquat (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Asia oriental (China)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no evaluado</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">4–10 m</altura>
       <hojas etiqueta_original="Hojas">simples, elípticas a oblongas, de margen aserrado y superficie rugosa, alternas, perennes</hojas>
@@ -5810,7 +5808,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">ricino (es), higuera del diablo (es), castor oil plant (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">África tropical</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">Todos</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–10 m</altura>
       <hojas etiqueta_original="Hojas">palmatilobadas, borde irregularmente dentado-glanduloso, peciolo largo, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores unisexuales, sin perianto, estaminadas en la parte inferior de la panicula terminal, pistiladas en la parte superior; fruto capsula subglobosa lisa o espinosa</estructuras_reproductivas>
@@ -6222,7 +6220,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <familia etiqueta_original="Familia">Meliaceae</familia>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">caoba (es, en), cóbano (es)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (amenazada)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10-25 m</altura>
       <hojas etiqueta_original="Hojas">compuestas paripinnadas, folíolos ovados, margen entero, opuestas, caducas</hojas>
@@ -6381,7 +6379,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <i>Eugenia paniculata</i> (Gaertn.) Britten</sinonimos>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">cerezo de cayena (es), ciruela australiana (es), magenta cherry (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Australia</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">no enaluada</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluado)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–10 m</altura>
       <hojas etiqueta_original="Hojas">simples, ligeramente obovadas, brillantes y coriáceas, opuestas, perennes</hojas>
@@ -6485,7 +6483,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <i>Tabernaemontana coronaria</i> (Jacq.) Willd.</sinonimos>
       <otros_nombres_comunes etiqueta_original="Otros nombres comunes">jazmín de la India (es), Jazmín carnicero (es), crepe jasmine (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">sur y sureste de Asia (India, Nepal, Sri Lanka, China, Tailandia)</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–3 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas a elípticas, brillantes, opuestas, perennes</hojas>
@@ -6746,7 +6744,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
         <i>Bucida buceras</i> L., <i>Myrobalanus buceras</i> (L.) Kuntze, <i>Bucida ophiticola</i> Bisse</sinonimos>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">cacho de toro (es), geometry tree (en), bullet tree (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica y Las Antillas</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (amenazada)</lista_roja_uicn>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–25 m</altura>
       <hojas etiqueta_original="Hojas">simples, obovadas a elípticas, margen entero, subopuestas o en verticilos, perennes</hojas>
@@ -6775,7 +6773,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </imagenes>
     <referencias>
       <referencia>Esquivel, T. et al. (2020). <i>Árboles de Puerto Vallarta</i>. Universidad de Guadalajara, CUCosta, Puerto Vallarta.</referencia>
-      <referencia>Stace, C.A., y Alwan Al-Mayah, A.R.A. (2010). Terminalia and Buchenavia (Combretaceae). <i>Flora Neotropica Monograph</i>, 107, 164–307.</referencia>
+      <referencia>Stace, C.A., y Alwan Al-Mayah, A.R.A. (2010). <i>Terminalia</i> and <i>Buchenavia</i> (Combretaceae). <i>Flora Neotropica Monograph</i>, 107, 164–307.</referencia>
     </referencias>
   </ficha>
   <ficha archivo="Vachellia_farnesiana.html">
@@ -6957,7 +6955,7 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
       <otros_nombres_comunes etiqueta_original="Nombres comunes">ortiga (es), tabaquillo (es), mala mujer (es), chichicaste (es), fiberglass plant (en)</otros_nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico (México a Colombia, Venezuela y Perú)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">Todos</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, alternas, ovadas a casi circulares, hasta 50 cm de largo, margen dentado, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores sésiles en cimas escorpioides terminales, corola acampanada de color morado, violáceo o azul; fruto cápsula ovado-oblonga con numerosas semillas</estructuras_reproductivas>
@@ -7040,3 +7038,4 @@ elípticas, de peciolo corto, alternas, perennes</hojas>
     </referencias>
   </ficha>
 </fichas_arboles>
+
