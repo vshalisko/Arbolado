@@ -2,3 +2,6 @@
 ### Viacheslav Shalisko et al.
 ### Universidad de Guadalajara
 ### 2016-2026
+
+### Uso de validador
+python validador_fichas_xml.py fichas_arboles.xml --xsd fichas_arboles.xsd --out reporte_validacion_xml.md
