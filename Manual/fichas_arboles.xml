@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<fichas_arboles total_fichas="136">
+<fichas_arboles total_fichas="137">
   <ficha archivo="Acacia_baileyana.html">
     <metadata_archivo>
       <nombre_archivo>Acacia_baileyana.html</nombre_archivo>
@@ -2615,6 +2615,58 @@
     <referencias>
       <referencia>Courtright, G. (1988). <i>Tropicals</i>. Timber Press, Portland, Oregon.</referencia>
       <referencia>Ramos Palacios, C.R. (2019). <i>Guía del arbolado y otras formas vegetales en situación de banqueta: Ciudad de San Luis Potosí</i>. Universidad Autónoma de San Luis Potosí, San Luis Potosí.</referencia>
+    </referencias>
+  </ficha>
+    <ficha archivo="Euphorbia_ingens.html">
+    <metadata_archivo>
+      <nombre_archivo>Euphorbia_ingens.html</nombre_archivo>
+      <titulo_documento>Euphorbia ingens</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
+      <tipo_hojas>Hojas simples alternas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Candelabro</nombre_comun>
+      <nombre_cientifico>Euphorbia ingens</nombre_cientifico>
+      <autor_taxonomico>E.Mey. ex Boiss.</autor_taxonomico>
+      <nombre_completo>Euphorbia ingens E.Mey. ex Boiss.</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Euphorbiaceae</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Euphorbia similis</i> A.Berger; <i>Euphorbia reinhardtii</i> Volkens</sinonimos>
+      <nombres_comunes etiqueta_original="Nombres comunes">árbol candelabro (es), common tree euphorbia (en)</nombres_comunes>
+      <origen etiqueta_original="Origen">África austral y oriental (Sudáfrica, Mozambique, Zimbabue, Botsuana, Malaui, Tanzania, Kenia)</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">2–10 m</altura>
+      <hojas etiqueta_original="Hojas">simples, rudimentarias, tempranamente caducas; tallos suculentos con 4–5 costillas, con espinas pareadas cortas</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias ciatios verde-amarillentos o amarillos agrupados en los márgenes apicales de los segmentos; fruto cápsula globosa trilocular, roja a púrpura al madurar</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">otoño-invierno</floracion>
+      <fructificacion etiqueta_original="Fructificación">invierno-primavera</fructificacion>
+    </datos_caracteristicas>
+    <notas>Árbol suculento de porte candelabro, muy resistente a la sequía. Produce abundante látex blanco tóxico e irritante para la piel, mucosas y ojos. Cultivado como ornamental.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Euphorbia_ingens/EI_Hojas.jpg</ruta>
+        <pie_de_foto>Hojas rudimentarias en brotes jóvenes</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Euphorbia_ingens/EI_Corteza.jpg</ruta>
+        <pie_de_foto>Corteza verde-grisácea de los tallos costillados</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Euphorbia_ingens/EI_Inflorescencia.jpg</ruta>
+        <pie_de_foto>Ciatios en los bordes de los segmentos superiores</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Euphorbia_ingens/EI_Habito.jpg</ruta>
+        <pie_de_foto>Tallo ramificado en forma de candelabro</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>Llamas, K.A. (2003). <i>Tropical flowering plants: a guide to identification and cultivation</i>. Timber Press, Portland, Oregon.</referencia>
+      <referencia>Carter, S., y Leach, L.C. (2001). Euphorbiaceae. <i>Flora Zambesiaca</i>, 9(5), 397–398.</referencia>
     </referencias>
   </ficha>
   <ficha archivo="Euphorbia_pulcherrima.html">
