@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<fichas_arboles total_fichas="137">
+<fichas_arboles total_fichas="139">
   <ficha archivo="Acacia_baileyana.html">
     <metadata_archivo>
       <nombre_archivo>Acacia_baileyana.html</nombre_archivo>
@@ -610,7 +610,7 @@
     </imagenes>
     <referencias>
       <referencia>López Velázquez, R. et al. (2011). <i>Árboles de las barrancas de los ríos Santiago y Verde</i>. CEA Jalisco, Guadalajara.</referencia>
-      <referencia>GCalderón de Rzedowski (1991). Papaveraceae. <i>Flora del Bajío y de regiones adjacentes</i>, 1, 1-36.</referencia>
+      <referencia>Calderón de Rzedowski, G. (1991). Papaveraceae. <i>Flora del Bajío y de regiones adjacentes</i>, 1, 1-36.</referencia>
     </referencias>
   </ficha>
   <ficha archivo="Bougainvillea_spectabilis.html">
@@ -2061,7 +2061,7 @@
       <tipo_hojas>Hojas simples alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
-      <nombre_comun>Planta de maíz</nombre_comun>
+      <nombre_comun>Tronco de Brasil</nombre_comun>
       <nombre_cientifico>Dracaena fragrans</nombre_cientifico>
       <autor_taxonomico>(L.) Ker Gawl.</autor_taxonomico>
       <nombre_completo>Dracaena fragrans (L.) Ker Gawl.</nombre_completo>
@@ -2069,13 +2069,13 @@
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Asparagaceae</familia>
       <sinonimos etiqueta_original="Sinónimos"><i>Cordyline fragrans</i> (L.) Planch.</sinonimos>
-      <nombres_comunes etiqueta_original="Nombres comunes">Drácena (es), palo de agua (es), tronco de Brasil (es), cornstalk dracaena (en)</nombres_comunes>
+      <nombres_comunes etiqueta_original="Nombres comunes">Drácena (es), palo de agua (es), planta de maíz (es), cornstalk dracaena (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África tropical</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–6 m</altura>
       <hojas etiqueta_original="Hojas">simples lanceoladas, arqueadas, con nervaduras paralelas, alternas, perennes</hojas>
-      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias panícula colgante, flores pequeñas blancas o rosas, frutos bayas hasta 2 cm en diametro naranja-rojizas al madurar</estructuras_reproductivas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencia panícula compuesta por glomérulos, flores pequeñas blancas o rosas, frutos bayas hasta 2 cm en diametro naranja-rojizas al madurar</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">verano-otoño</floracion>
       <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
     </datos_caracteristicas>
@@ -2090,8 +2090,8 @@
         <pie_de_foto>El tallo leñoso de color canela</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Dracaena_fragrans/DF_Aspecto.jpg</ruta>
-        <pie_de_foto>Acomodo de hojas en la parte superior del tallo</pie_de_foto>
+        <ruta>Dracaena_fragrans/DF_Inflorescencia.jpg</ruta>
+        <pie_de_foto>Glomérulos  de flores de color crema</pie_de_foto>
       </imagen>
       <imagen>
         <ruta>Dracaena_fragrans/DF_Fruto.jpg</ruta>
@@ -3748,6 +3748,57 @@
     <referencias>
       <referencia>Courtright, G. (1988). <i>Tropicals</i>. Timber Press, Portland, Oregon.</referencia>
       <referencia>Gentry, A.H. (1992). Bignoniaceae: Part II (Tribe Tecomeae). <i>Flora Neotropica</i>, 25(2), 1-370.</referencia>
+    </referencias>
+  </ficha>
+  <ficha archivo="Kalanchoe_beharensis.html">
+    <metadata_archivo>
+      <nombre_archivo>Kalanchoe_beharensis.html</nombre_archivo>
+      <titulo_documento>Kalanchoe beharensis</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
+      <tipo_hojas>Hojas simples opuestas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Oreja de elefante</nombre_comun>
+      <nombre_cientifico>Kalanchoe beharensis</nombre_cientifico>
+      <autor_taxonomico>Drake</autor_taxonomico>
+      <nombre_completo>Kalanchoe beharensis Drake</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Crassulaceae</familia>
+      <nombres_comunes etiqueta_original="Nombres comunes">kalanchoe aterciopelado (es), elephant's ear kalanchoe (en)</nombres_comunes>
+      <origen etiqueta_original="Origen">Madagascar</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">VU (vulnerable)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">1–3 m</altura>
+      <hojas etiqueta_original="Hojas">grandes, triangulares a casi trilobuladas, margen entero o ligeramente ondulado, decusadas, opuestas, perennes</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencia paniculada terminal, con flores pequeñas, tubulares, de color amarillo verdoso a anaranjado pálido; fruto folículo</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">invierno-primavera</floracion>
+      <fructificacion etiqueta_original="Fructificación">primavera</fructificacion>
+    </datos_caracteristicas>
+    <notas>Planta suculenta arborea o arbustiva, de crecimiento lento. Ampliamente cultivada como ornamental.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Kalanchoe_beharensis/KB_Hoja.jpg</ruta>
+        <pie_de_foto>Hojas suculentas densamente tomentosas</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Kalanchoe_beharensis/KB_Corteza.jpg</ruta>
+        <pie_de_foto>Los tallos con las cicatrices de las hojas caídas</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Kalanchoe_beharensis/KB_Apice.jpg</ruta>
+        <pie_de_foto>Hojas jovenes en la parte apical del tallo</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Kalanchoe_beharensis/KB_Habito.jpg</ruta>
+        <pie_de_foto>Hábito</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>Llamas, K.A. (2003). <i>Tropical flowering plants: a guide to identification and cultivation</i>. Timber Press, Portland, Oregon.</referencia>
+      <referencia>Smith, G.F. (2023). Taxonomy and nomenclature of Kalanchoe beharensis (Crassulaceae subfam. Kalanchooideae), a variable, arborescent species from Madagascar, with reference to its horticultural derivatives. <i>Phytotaxa</i>, 612(1), 1–32.</referencia>
     </referencias>
   </ficha>
   <ficha archivo="Koelreuteria_elegans.html">
@@ -6161,6 +6212,57 @@
     <referencias>
       <referencia>Pennington, T.D., y Sarukhán, J (2005). <i>Árboles tropicales de México: Manual para la identificación de las principales especies</i>. UNAM - Fondo de Cultura Económica, México, D.F.</referencia>
       <referencia>Kershner, B. et al. (2008). <i>Field guide to trees of North America</i>. Sterling, New York-London.</referencia>
+    </referencias>
+  </ficha>
+  <ficha archivo="Solanum_erianthum.html">
+    <metadata_archivo>
+      <nombre_archivo>Solanum_erianthum.html</nombre_archivo>
+      <titulo_documento>Solanum erianthum</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
+      <tipo_hojas>Hojas simples alternas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Malavar</nombre_comun>
+      <nombre_cientifico>Solanum erianthum</nombre_cientifico>
+      <autor_taxonomico>D.Don</autor_taxonomico>
+      <nombre_completo>Solanum erianthum D.Don</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Solanaceae</familia>
+      <nombres_comunes etiqueta_original="Nombres comunes">berenjena macho (es), palo hediondo (es), potato tree (en)</nombres_comunes>
+      <origen etiqueta_original="Origen">México, Centroamérica, Las Antillas, sur de EE. UU. y norte de Sudamérica</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">2–8 m</altura>
+      <hojas etiqueta_original="Hojas">simples, ovadas a elípticas, de 10–25 cm de largo, margen entero o ligeramente ondulado, densamente tomentosas en ambas superficies con pelos estrellados, alternas, perennes</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en cimas terminales; flores blancas de 1–2 cm de diámetro con corola estrellada y anteras amarillas; fruto baya globosa, amarilla al madurar</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">todo el año</floracion>
+      <fructificacion etiqueta_original="Fructificación">todo el año</fructificacion>
+    </datos_caracteristicas>
+    <notas>Arbusto o árbol pequeño no espinoso de vegetación secundaria, con ramas y follaje densamente tomentosos. Sus frutos contienen alcaloides tóxicos.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Solanum_erianthum/SE_Hoja.jpg</ruta>
+        <pie_de_foto>Hojas simples tomentosas en ambas superficies</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Solanum_erianthum/SE_Corteza.jpg</ruta>
+        <pie_de_foto>Corteza gris o café en ramas maduras</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Solanum_erianthum/SE_Flor.jpg</ruta>
+        <pie_de_foto>Flores blancas con corola estrellada en cimas pedunculadas</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Solanum_erianthum/SE_Fruto.jpg</ruta>
+        <pie_de_foto>Frutos inmaduros</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>González Elizondo, M. et al. (2007). <i>Árboles y arbustos de los parques y jardines del norte-centro de México: Guía de identificación.</i> Instituto Politécnico Nacional, México.</referencia>
+      <referencia>Nee, M. (1993). Solanaceae II. <i>Flora de Veracruz</i>, 73, 1-158.</referencia>
     </referencias>
   </ficha>
   <ficha archivo="Spathodea_campanulata.html">
