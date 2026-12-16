@@ -9,6 +9,7 @@
   <xs:simpleType name="FrecuenciaAbundanciaType">
     <xs:restriction base="xs:string">
       <xs:enumeration value="Especie frecuente"/>
+      <xs:enumeration value="Especie muy frecuente"/>
       <xs:enumeration value="Especie escasa"/>
       <xs:enumeration value="Especie muy escasa"/>
     </xs:restriction>

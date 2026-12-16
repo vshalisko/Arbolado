@@ -180,7 +180,7 @@
       <floracion etiqueta_original="Floración">primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
     </datos_caracteristicas>
-    <notas>Árbol alcanza en naturaleza hasta 50 m de altura y diametro de tronco hasta 2 m. Ampliameten cultivado en sureste de Ásia. Presenta una resina gomosa y corteza interna de color rosa. El nombre común <i>lazcar</i> hace referencia al presidente Lazaro Cárdenas quien impulso en México las plantaciones forestales de esta especie.</notas>
+    <notas>Árbol alcanza en naturaleza hasta 50 m de altura. Ampliameten cultivado en sureste de Ásia. Presenta una resina gomosa. El nombre común <i>lazcar</i> hace referencia al presidente Lazaro Cárdenas quien impulso en México las plantaciones forestales de esta especie.</notas>
     <imagenes>
       <imagen>
         <ruta>Acrocarpus_fraxinifolius/AF_Hoja.jpg</ruta>
@@ -1183,7 +1183,7 @@
       <titulo_documento>Casuarina equisetifolia</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas escamiformes</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -1256,7 +1256,7 @@
       <floracion etiqueta_original="Floración">primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
     </datos_caracteristicas>
-    <notas>Árbol maderable de gran valor económico, ornamental. Incluida en el Apéndice II de CITES.</notas>
+    <notas>Árbol maderable de gran valor económico, ornamental. Especie incluida en el Apéndice II de CITES.</notas>
     <imagenes>
       <imagen>
         <ruta>Cedrela_odorata/CO_Hojas.jpg</ruta>
@@ -1455,14 +1455,14 @@
       <nombres_comunes etiqueta_original="Nombres comunes">lefaria (es), reyna de la noche (es), cactus manzana peruano (es), apple cactus (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Colombia, Venezuela, Antillas</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">5–10 m</altura>
       <hojas etiqueta_original="Hojas">reducidas a espinas, de largo desigual, agrupadas en areolas esparcidas en 2-3 cm, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores solitarias grandes de color blanco, con largo 20-30 cm, con numerosos tépalos y estambres; fruto baya carnosa grande roja o púrpura al madurar</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">otoño</floracion>
       <fructificacion etiqueta_original="Fructificación">invierno</fructificacion>
     </datos_caracteristicas>
-    <notas>Tallo suculento cilíndrico con 6-9 costillas rectas o ligeramente onduladas, ramificado y articulado. Flores abren en la noche. Ampliamente cultivado en los tropicos como planta ornamental.</notas>
+    <notas>Tallo suculento cilíndrico con 6-9 costillas rectas o ligeramente onduladas, ramificado y articulado. Flores abren en la noche. Ampliamente cultivado en los tropicos como planta ornamental. Especie incluida en apéndice II de CITES.</notas>
     <imagenes>
       <imagen>
         <ruta>Cereus_repandus/CR_Areola.jpg</ruta>
@@ -1543,7 +1543,7 @@
       <titulo_documento>Citrus aurantium</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas simples alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -1815,7 +1815,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">eucalipto (es), lemon-scented gum (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Australia</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">20–35 m</altura>
       <hojas etiqueta_original="Hojas">simples, lanceoladas, con olor a limón, péndulas, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores blancas en paniculas axilares; fruto una cápsula leñosa de forma cilíndrica ensanchada</estructuras_reproductivas>
@@ -1852,7 +1852,7 @@
       <titulo_documento>Cupressus sempervirens</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas escuamiformes</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -1924,7 +1924,7 @@
       <polinizacion etiqueta_original="Polinización">todo el año</polinizacion>
       <dispersion_de_semillas etiqueta_original="Dispersión de semillas">todo el año</dispersion_de_semillas>
     </datos_caracteristicas>
-    <notas>Planta tóxica. Crecimiento muy lento, rara vez alcanza estatura mayor que 2 m. Ampliamente cultavada en clima tropical y subtropical. Incluida en el apéndice II de CITES.</notas>
+    <notas>Planta tóxica. Crecimiento muy lento, rara vez alcanza estatura mayor que 2 m. Ampliamente cultavada en clima tropical y subtropical. Especie incluida en apéndice II de CITES.</notas>
     <imagenes>
       <imagen>
         <ruta>Cycas_revoluta/CR_Hoja.jpg</ruta>
@@ -2027,11 +2027,11 @@
       <floracion etiqueta_original="Floración">florece rara vez, verano-otoño</floracion>
       <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
     </datos_caracteristicas>
-    <notas>Especie incluida en el apéndice II de CITES.</notas>
+    <notas>Planta con frecuencia de aspecto arbustivo, hojas suelen tener margen de color crema y amarillo-verde.</notas>
     <imagenes>
       <imagen>
         <ruta>Dracaena_reflexa/DR_Hoja.jpg</ruta>
-        <pie_de_foto>Hojas con margen blanco o rojizo</pie_de_foto>
+        <pie_de_foto>Hojas con margen de tonalidades claras</pie_de_foto>
       </imagen>
       <imagen>
         <ruta>Dracaena_reflexa/DR_Corteza.jpg</ruta>
@@ -2079,7 +2079,7 @@
       <floracion etiqueta_original="Floración">verano-otoño</floracion>
       <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
     </datos_caracteristicas>
-    <notas>Tallo sin ramificar o con ramificación escasa. Especie incluida en el apéndice II de CITES.</notas>
+    <notas>Tallo sin ramificar o con ramificación escasa.</notas>
     <imagenes>
       <imagen>
         <ruta>Dracaena_fragrans/DF_Hoja.jpg</ruta>
@@ -2181,7 +2181,7 @@
       <floracion etiqueta_original="Floración">primavera-verano</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
     </datos_caracteristicas>
-    <notas>Palmera exótica con hojas dispuestas en espiral tridireccional.</notas>
+    <notas>Palmera exótica con hojas dispuestas en espiral tridireccional. Especie incluida en apéndice II de CITES.</notas>
     <imagenes>
       <imagen>
         <ruta>Dypsis_decaryi/DD_Hoja.jpg</ruta>
@@ -2469,7 +2469,7 @@
       <titulo_documento>Eucalyptus camaldulensis</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas simples alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -2587,7 +2587,7 @@
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
-      <altura etiqueta_original="Altura">2–5 m; arbusto o arbolito de crecimiento rápido, ramificado desde la base</altura>
+      <altura etiqueta_original="Altura">2–5 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas a elípticas, de color rojo purpúreo, margen entero, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en forma ciatios pequeños, con glándulas nectaríferas, flores unisexuales reducidas, fruto una cápsula trilobulada</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">verano</floracion>
@@ -2645,7 +2645,7 @@
       <floracion etiqueta_original="Floración">otoño-invierno</floracion>
       <fructificacion etiqueta_original="Fructificación">invierno-primavera</fructificacion>
     </datos_caracteristicas>
-    <notas>Árbol suculento de porte candelabro, muy resistente a la sequía. Produce abundante látex blanco tóxico e irritante para la piel, mucosas y ojos. Cultivado como ornamental.</notas>
+    <notas>Árbol suculento de porte candelabro, muy resistente a la sequía. Produce abundante látex blanco tóxico e irritante para la piel, mucosas y ojos. Especie incluida en apéndice II de CITES.</notas>
     <imagenes>
       <imagen>
         <ruta>Euphorbia_ingens/EI_Hojas.jpg</ruta>
@@ -2933,7 +2933,7 @@
       <titulo_documento>Ficus benjamina</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas simples alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -3138,7 +3138,7 @@
       <titulo_documento>Ficus microcarpa</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas simples alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -3293,7 +3293,7 @@
       <titulo_documento>Fraxinus uhdei</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas compuestas imparipinnadas opuestas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -3447,7 +3447,7 @@
       <titulo_documento>Heptapleurum actinophyllum</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas palmaticompuestas alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -3551,7 +3551,7 @@
       <titulo_documento>Hesperocyparis lusitanica</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas escuamiformes</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -3705,7 +3705,7 @@
       <titulo_documento>Jacaranda mimosifolia</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas compuestas bipinnadas opuestas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -4231,7 +4231,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">magnolia de Jalisco (es), almacasusco (es, en)</nombres_comunes>
       <origen etiqueta_original="Origen">México (Jalisco y Zacatecas)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUAAD</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">6–15 m</altura>
       <hojas etiqueta_original="Hojas">simples, lanceoladas, de textura coriácea, margen entero, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores grandes, blancas o de color crema, fragantes, fruto en forma de folículos leñosos con semillas rojizas</estructuras_reproductivas>
@@ -4649,7 +4649,7 @@
       <floracion etiqueta_original="Floración">verano-otoño</floracion>
       <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
     </datos_caracteristicas>
-    <notas>Planta arbustiva o arborescente con tallos suculentos segmentados en los cladodios aplanados. Especie cultivada como planta alimenticia, cuyos cladodios y frutos son comestibles.</notas>
+    <notas>Planta arbustiva o arborescente con tallos suculentos segmentados en los cladodios aplanados. Especie cultivada como planta alimenticia, cuyos cladodios y frutos son comestibles. Especie incluida en apéndice II de CITES (solo los ejemplares silvestres).</notas>
     <imagenes>
       <imagen>
         <ruta>Opuntia_ficus-indica/OF_Hoja.jpg</ruta>
@@ -4700,7 +4700,7 @@
       <floracion etiqueta_original="Floración">verano</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
     </datos_caracteristicas>
-    <notas>Planta suculenta arborescente, con tallo espinoso mas grueso en la parte inferior o media. Especie con latex.</notas>
+    <notas>Planta suculenta arborescente, con tallo espinoso mas grueso en la parte inferior o media. Especie con latex. Especie incluida en apéndice II de CITES.</notas>
     <imagenes>
       <imagen>
         <ruta>Pachypodium_lamerei/PL_Hoja.jpg</ruta>
@@ -4934,7 +4934,7 @@
       <titulo_documento>Pinus devoniana</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas aciculares</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -4986,7 +4986,7 @@
       <titulo_documento>Pinus gordoniana</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas aciculares</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -5551,7 +5551,7 @@
       <titulo_documento>Psidium guajava</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas simples opuestas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -5933,7 +5933,7 @@
       <floracion etiqueta_original="Floración">invierno-primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">primavera-verano</fructificacion>
     </datos_caracteristicas>
-    <notas>Árbol caducifolio con la floración abundante durante la temporada de estiaje.</notas>
+    <notas>Árbol caducifolio con la floración abundante durante la temporada de estiaje. Especie incluida en apéndice II de CITES bajo la anotación para productos maderables.</notas>
     <imagenes>
       <imagen>
         <ruta>Roseodendron_donnell-smithii/RD_Hoja.jpg</ruta>
@@ -6374,7 +6374,7 @@
       <titulo_documento>Swietenia humilis</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy escasa</frecuencia_abundancia>
       <tipo_hojas>Hojas compuestas paripinnadas alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -6425,7 +6425,7 @@
       <titulo_documento>Syagrus romanzoffiana</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas compuestas pinnadas alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -6602,7 +6602,7 @@
       <floracion etiqueta_original="Floración">primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">primavera-verano</fructificacion>
     </datos_caracteristicas>
-    <notas>Árbol apreciado como ornamental por su espectacular floración antes de la foliación.</notas>
+    <notas>Árbol apreciado como ornamental por su espectacular floración antes de la foliación. Especie incluida en el apéndice II de CITES bajo la anotación para productos maderables</notas>
     <imagenes>
       <imagen>
         <ruta>Tabebuia_rosea/TR_Hoja.jpg</ruta>
@@ -7046,7 +7046,7 @@
       <titulo_documento>Washingtonia robusta</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas simples alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>

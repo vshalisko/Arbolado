@@ -10,6 +10,7 @@ from lxml import etree
 # ==============================================================================
 
 FRECUENCIA_PERMITIDA = {
+    "Especie muy frecuente",
     "Especie frecuente",
     "Especie escasa",
     "Especie muy escasa",
