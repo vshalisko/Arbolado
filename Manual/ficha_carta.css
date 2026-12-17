@@ -1,0 +1,245 @@
+@page {
+  size: 8.5in 11in; /* Tamaño Carta (US Letter) */
+  margin: 0.8cm 1cm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #000;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Vista en pantalla: simula hojas tamaño carta separadas */
+@media screen {
+  body {
+    background-color: #e5e7eb;
+    padding: 1.5rem 0;
+  }
+
+  .ficha {
+    width: 21.59cm;
+    height: 27.94cm;
+    margin: 0 auto 1.5rem auto;
+    padding: 1.1cm 1cm 0.9cm 1cm;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  .etiqueta-izquierda {
+    left: 1cm;
+  }
+
+  .etiqueta-derecha {
+    right: 1cm;
+  }
+}
+
+/* Vista de impresión: una ficha por hoja tamaño carta */
+@media print {
+  body {
+    margin: 0;
+    padding: 0;
+    background: none;
+  }
+
+  .ficha {
+    width: 100%;
+    height: 26.2cm;
+    margin: 0;
+    padding: 0.85cm 0.2cm 0.2cm 0.2cm;
+    page-break-after: always;
+    break-after: page;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .ficha:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  .etiqueta-izquierda {
+    left: 0.2cm;
+  }
+
+  .etiqueta-derecha {
+    right: 0.2cm;
+  }
+
+  .imagen, .imagenes, .bloque-inferior, .encabezado, .datos-superiores, .referencias {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
+
+.ficha {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.contenido-principal {
+  width: 100%;
+}
+
+/* Ancla el bloque de fotos + referencias en una posición fija inferior */
+.bloque-inferior {
+  margin-top: auto;
+  padding-top: 0.25cm;
+  width: 100%;
+}
+
+.etiqueta-superior {
+  position: absolute;
+  top: 0.1cm;
+  padding: 0.2em 0.6em;
+  font-size: 10.5pt;
+  font-weight: bold;
+  color: #ffffff;
+  border-radius: 0;
+}
+
+.etiqueta-izquierda {
+  background-color: #2E8B57;
+}
+
+.etiqueta-derecha {
+  background-color: #4682B4;
+}
+
+.encabezado {
+  min-height: 1.95cm;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin-bottom: 0.35em;
+}
+
+.fila-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.6cm;
+  margin-bottom: 0.2em;
+}
+
+.nombre-comun {
+  font-size: 21pt;
+  text-align: left;
+  flex: 0.55;
+  line-height: 1.15;
+}
+
+.nombre-cientifico {
+  font-size: 21pt;
+  text-align: right;
+  flex: 1;
+  line-height: 1.15;
+}
+
+.nombre-cientifico i {
+  font-weight: bold;
+  font-style: italic;
+}
+
+.autor {
+  font-size: 12.5pt;
+  font-style: normal;
+  font-weight: normal;
+}
+
+.linea-horizontal {
+  border-top: 2px solid #000;
+  margin: 0.25em 0 0.55em 0;
+}
+
+.datos-superiores {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.9cm;
+  width: 100%;
+  margin: 0 auto 0.5em auto;
+}
+
+.columna {
+  width: 48.5%;
+}
+
+.bloque-datos {
+  font-size: 11.4pt;
+  line-height: 1.3;
+  margin-bottom: 0.42em;
+}
+
+.etiqueta {
+  font-weight: bold;
+}
+
+.notas {
+  font-size: 11pt;
+  line-height: 1.32;
+  margin-top: 0.3em;
+  width: 100%;
+}
+
+/* Galería de 4 fotos: más grandes y con menor espacio vertical entre filas */
+.imagenes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 0.12cm;
+  column-gap: 0.4cm;
+  justify-items: center;
+}
+
+.tarjeta-imagen {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.imagen {
+  width: 9.2cm;
+  height: 5.35cm;
+  border: 1px solid #000;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9.5pt;
+  text-align: center;
+}
+
+.imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Pies de figura y referencias conservan su tamaño original */
+.pie {
+  font-size: 8.6pt;
+  line-height: 1.15;
+  text-align: center;
+  margin-top: 0.06cm;
+  max-width: 9.2cm;
+  min-height: 0.55cm;
+}
+
+.referencias {
+  font-size: 9.3pt;
+  line-height: 1.25;
+  margin-top: 0.2cm;
+  border-top: 1px solid #000;
+  padding-top: 0.18cm;
+  min-height: 1.4cm;
+}
