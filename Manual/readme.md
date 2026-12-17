@@ -22,7 +22,6 @@ Repositorio: [`vshalisko/Arbolado/Manual`](https://github.com/vshalisko/Arbolado
 | `generador_lista_especies_md.py` | Script en Python que genera listados en formato Markdown con los nombres científicos y comunes principales de las especies. |
 | `generador_reporte_estadistico.py` | Script en Python que elabora un reporte estadístico en Markdown acompañado de gráficos PNG sobre la composición del catálogo. |
 | `generador_reporte_proteccion.py` | Script en Python que identifica y reporta en Markdown las especies con estatus de protección en UICN, NOM-059-SEMARNAT-2010 y CITES. |
-| `readme.md` | Documento de referencia del directorio `Manual` con el inventario de archivos y la guía de uso de los scripts. |
 | `validador_fichas_xml.py` | Script en Python que audita la sintaxis, conformidad XSD, diccionarios controlados y consistencia de `fichas_arboles.xml` generando un reporte Markdown. |
 
 ---
