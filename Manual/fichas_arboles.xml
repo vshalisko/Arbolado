@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<fichas_arboles total_fichas="140">
+<fichas_arboles total_fichas="142">
   <ficha archivo="Acacia_baileyana.html">
     <metadata_archivo>
       <nombre_archivo>Acacia_baileyana.html</nombre_archivo>
@@ -684,7 +684,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">copal (es), palo mulato (es), elephant tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y EE. UU.</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUGuadalajara</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">5–10 m</altura>
       <hojas etiqueta_original="Hojas">imparipinnadas, con 5 o 7 foliolos con margen crenado, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores pequeñas unisexuales de color amarillo-verdoso, estaminadas pentameras, pistiladas trimeras; fruto cápsula redonda trivalvada</estructuras_reproductivas>
@@ -3699,6 +3699,58 @@
       <referencia>Pennington, T.D., y Sarukhán, J (2005). <i>Árboles tropicales de México: Manual para la identificación de las principales especies</i>. UNAM - Fondo de Cultura Económica, México, D.F.</referencia>
     </referencias>
   </ficha>
+    <ficha archivo="Hyptis_albida.html">
+    <metadata_archivo>
+      <nombre_archivo>Hyptis_albida.html</nombre_archivo>
+      <titulo_documento>Hyptis albida</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
+      <tipo_hojas>Hojas simples opuestas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Lavanda del desierto</nombre_comun>
+      <nombre_cientifico>Hyptis albida</nombre_cientifico>
+      <autor_taxonomico>Kunth</autor_taxonomico>
+      <nombre_completo>Hyptis albida Kunth</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Lamiaceae</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Condea albida</i> (Kunth) Harley &amp; J.F.B.Pastore; <i>Mesosphaerum albidum</i> (Kunth) Kuntze</sinonimos>
+      <nombres_comunes etiqueta_original="Nombres comunes">salvia blanca (es), orégano (es), desert lavender (en)</nombres_comunes>
+      <origen etiqueta_original="Origen">México</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">1–4.5 m</altura>
+      <hojas etiqueta_original="Hojas">simples, ovadas a oblongo-lanceoladas, de 2–6 cm de largo, margen crenado-aserrado, densamente blanco-tomentosas en el envés, aromáticas, opuestas, perennes</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en verticilastros; flores zigomorfas bilabiadas de color lila pálido a azulado; fruto esquizocarpo de cuatro núculas</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">otoño-primavera (septiembre–mayo)</floracion>
+      <fructificacion etiqueta_original="Fructificación">otoño-primavera</fructificacion>
+    </datos_caracteristicas>
+    <notas>Arbusto o pequeño árbol nativo de matorrales y selvas secas, crece de forma espontánea en zonas ruderales y vegetación secundaria. Planta aromática. Se usa como medicinal, melífera y ornamental.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Hyptis_albida/HA_Hojas.jpg</ruta>
+        <pie_de_foto>Hojas decusadas densamente blanco-tomentosas</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Hyptis_albida/HA_Corteza.jpg</ruta>
+        <pie_de_foto>Corteza de tallos leñosos ligermente fisurada</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Hyptis_albida/HA_Flor.jpg</ruta>
+        <pie_de_foto>Inflorescencias con flores bilabiadas de color lila pálido</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Hyptis_albida/HA_Habito.jpg</ruta>
+        <pie_de_foto>Planta de hábito arbustivo</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>Fragoso-Martínez, I. et al. (2024). Familia Lamiaceae I (excepto <i>Salvia</i>). <i>Flora del Bajío y de regiones adjacentes</i>, 239, 1-254.</referencia>
+      <referencia>Martínez-Gordillo, M. et al. (2013). Géneros de Lamiaceae de México, diversidad y endemismo. <i>Revista Mexicana de Biodiversidad</i>, 84(1), 30–86.</referencia>
+    </referencias>
+  </ficha>
   <ficha archivo="Jacaranda_mimosifolia.html">
     <metadata_archivo>
       <nombre_archivo>Jacaranda_mimosifolia.html</nombre_archivo>
@@ -4231,7 +4283,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">magnolia de Jalisco (es), almacasusco (es, en)</nombres_comunes>
       <origen etiqueta_original="Origen">México (Jalisco y Zacatecas)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUAAD</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">6–15 m</altura>
       <hojas etiqueta_original="Hojas">simples, lanceoladas, de textura coriácea, margen entero, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores grandes, blancas o de color crema, fragantes, fruto en forma de folículos leñosos con semillas rojizas</estructuras_reproductivas>
@@ -4577,7 +4629,7 @@
       <titulo_documento>Nicotiana glauca</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas simples alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -5860,7 +5912,7 @@
       <titulo_documento>Ricinus communis</titulo_documento>
     </metadata_archivo>
     <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
       <tipo_hojas>Hojas simples alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
@@ -5881,7 +5933,7 @@
       <floracion etiqueta_original="Floración">todo el año</floracion>
       <fructificacion etiqueta_original="Fructificación">todo el año</fructificacion>
     </datos_caracteristicas>
-    <notas>Planta ruderal ampliamente distribuida, suele crecer de forma espontanea. Puede tener formas desde hebácea hasta arborescente. Las semillas se usan para extraer aceite de ricino que tiene varios usos. Semillas son altamente toxicas.</notas>
+    <notas>Planta ruderal ampliamente distribuida, suele crecer de forma espontanea. Puede tener formas desde hebácea hasta arborescente. Las semillas altamente toxicas se usan para extraer aceite de ricino.</notas>
     <imagenes>
       <imagen>
         <ruta>Ricinus_communis/RC_Hoja.jpg</ruta>
@@ -6234,7 +6286,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">berenjena macho (es), palo hediondo (es), potato tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica, Las Antillas, sur de EE. UU. y norte de Sudamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–8 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas a elípticas, de 10–25 cm de largo, margen entero o ligeramente ondulado, densamente tomentosas en ambas superficies con pelos estrellados, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en cimas terminales; flores blancas de 1–2 cm de diámetro con corola estrellada y anteras amarillas; fruto baya globosa, amarilla al madurar</estructuras_reproductivas>
@@ -6595,7 +6647,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">palo de rosa (es), pink trumpet tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica y norte de Sudamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–25 m de altura</altura>
       <hojas etiqueta_original="Hojas">palmaticompuestas, con 5–7 folíolos ovados-lanceolados, opuestas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores grandes, campanuladas, rosadas o lilas, fruto cápsula linear, leñosa</estructuras_reproductivas>
@@ -6801,7 +6853,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">sabino (es), Montezuma cypress (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Guatemala, sur de EE.UU. (Texas)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCS, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">20–35 m; tronco grueso, a menudo con base ensanchada</altura>
       <hojas etiqueta_original="Hojas">aciculares, suaves, dispuestas en espiral sobre ramillas delgadas, parcialmente caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">conos polínicos de 2-3 mm en paniculas colgantes, conos de semilla globosos, leñosos al madurar, de 2–3 cm</estructuras_reproductivas>
@@ -7038,6 +7090,58 @@
     <referencias>
       <referencia>López Velázquez, R. et al. (2011). <i>Árboles de las barrancas de los ríos Santiago y Verde</i>. CEA Jalisco, Guadalajara.</referencia>
       <referencia>López Patiño, E.J. et al. (2025). <i>Árboles y arbustos útiles de Tenancingo, Malinalco y Zumpahuacán, Estado de México</i>. Universidad Autónoma del Estado de México, México.</referencia>
+    </referencias>
+  </ficha>
+    <ficha archivo="Verbesina_fastigiata.html">
+    <metadata_archivo>
+      <nombre_archivo>Verbesina_fastigiata.html</nombre_archivo>
+      <titulo_documento>Verbesina fastigiata</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
+      <tipo_hojas>Hojas simples opuestas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Capitaneja</nombre_comun>
+      <nombre_cientifico>Verbesina fastigiata</nombre_cientifico>
+      <autor_taxonomico>B.L.Rob. &amp; Greenm.</autor_taxonomico>
+      <nombre_completo>Verbesina fastigiata B.L.Rob. &amp; Greenm.</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Asteraceae</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Verbesina greenmanii</i> Urb.; <i>Verbesina pinnatifida</i> Cav.</sinonimos>
+      <nombres_comunes etiqueta_original="Nombres comunes">huichín (es), árnica de la costa (es), vara negra (es), Greenman's crownbeard (en)</nombres_comunes>
+      <origen etiqueta_original="Origen">México</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">1.5–7 m</altura>
+      <hojas etiqueta_original="Hojas">simples, grandes (15–50 cm de largo), lobadas o pinnatífidas, margen denticulado, base peciolada alada y decurrente sobre los tallos, opuestas, perennes</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en corimbos compuestos densos; cabezuelas con flores del disco amarillas; fruto aquenio alado</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">otoño-invierno</floracion>
+      <fructificacion etiqueta_original="Fructificación">invierno</fructificacion>
+    </datos_caracteristicas>
+    <notas>Arbusto grande o árbol pequeño nativo, crece de forma espontánea en zonas ruderales y vegetación secundaria. Tallos alados por la decurrencia foliar.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Verbesina_fastigiata/VF_Hoja.jpg</ruta>
+        <pie_de_foto>Hojas simples lobadas de gran tamaño con base decurrente</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Verbesina_fastigiata/VF_Corteza.jpg</ruta>
+        <pie_de_foto>Tallos leñosos con rudimentos de alas longitudinales</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Verbesina_fastigiata/VF_Inflorescencia.jpg</ruta>
+        <pie_de_foto>Corimbo compuesto terminal con numerosas cabezuelas</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Verbesina_fastigiata/VF_Habito.jpg</ruta>
+        <pie_de_foto>Ejemplar de hábito arborescente</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>Rzedowski, J., y Carrillo-Reyes, P. (2011). Compositae Tribu <i>Heliantheae</i> II (géneros <i>Lagascea</i> - <i>Zinnia</i>). <i>Flora del Bajío y de regiones adjacentes</i>, 172, 1-409.</referencia>
+      <referencia>Rayna Bustos, O.F. (2004). <i>Árboles y arbustos del Bosque la Primvera: guía ilustrada</i>. Universidad de Guadalajara-CONABIO, Guadalajara.</referencia>
     </referencias>
   </ficha>
   <ficha archivo="Washingtonia_robusta.html">
