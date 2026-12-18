@@ -72,6 +72,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Acer_binzayedii.html">
@@ -146,6 +151,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Acer_negundo.html">
@@ -220,6 +230,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Acrocarpus_fraxinifolius.html">
@@ -294,6 +309,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Albizia_lebbeck.html">
@@ -368,6 +388,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Annona_muricata.html">
@@ -442,6 +467,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Araucaria_heterophylla.html">
@@ -516,6 +546,11 @@
       <largo_estrobilos_fem>[8-12]</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>ramas primarias dispuestas en verticilos regulares</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Azadirachta_indica.html">
@@ -590,6 +625,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Bambusa_vulgaris.html">
@@ -664,6 +704,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>culmos huecos leñosos con nudos prominentes y vainas caulinares</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Bauhinia_variegata.html">
@@ -738,6 +783,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Beaucarnea_recurvata.html">
@@ -813,6 +863,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>tallo suculento</suculencia>
+      <particularidades_vegetativas>caudex basal globoso para almacenamiento de agua</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Bocconia_arborea.html">
@@ -887,6 +942,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Bougainvillea_spectabilis.html">
@@ -961,6 +1021,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>espinas axilares; hábito sarmentoso</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Bursera_fagaroides.html">
@@ -1035,6 +1100,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>corteza papirácea exfoliante con exudado resinoso aromático</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Byrsonima_crassifolia.html">
@@ -1109,6 +1179,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Caesalpinia_pulcherrima.html">
@@ -1183,6 +1258,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Callistemon_viminalis.html">
@@ -1258,6 +1338,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>glándulas oleíferas translúcidas aromáticas en las hojas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Carica_papaya.html">
@@ -1332,6 +1417,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>tallo hueco o meduloso con cicatrices foliares prominentes</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Caryota_mitis.html">
@@ -1406,6 +1496,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cascabela_thevetia.html">
@@ -1481,6 +1576,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cascabela_thevetioides.html">
@@ -1556,6 +1656,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Casimiroa_edulis.html">
@@ -1630,6 +1735,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cassia_fistula.html">
@@ -1704,6 +1814,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Casuarina_equisetifolia.html">
@@ -1778,6 +1893,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>verticiladas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>ramillas verdes articuladas fotosintéticas (equisetiformes)</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cedrela_odorata.html">
@@ -1853,6 +1973,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ceiba_aesculifolia.html">
@@ -1927,6 +2052,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>aguijones cónicos en tronco y ramas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ceiba_pentandra.html">
@@ -2001,6 +2131,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>raíces tablares (contrafuertes); aguijones cónicos en tronco joven</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ceiba_speciosa.html">
@@ -2076,6 +2211,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>aguijones cónicos en tronco y ramas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cereus_repandus.html">
@@ -2151,6 +2291,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>NA</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>tallo suculento</suculencia>
+      <particularidades_vegetativas>tallos columnares acostillados fotosintéticos con areolas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cestrum_nocturnum.html">
@@ -2225,6 +2370,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Citrus_aurantium.html">
@@ -2299,6 +2449,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>pecíolo anchamente alado; glándulas oleíferas translúcidas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Citrus_limon.html">
@@ -2374,6 +2529,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>pecíolo estrechamente alado; glándulas oleíferas translúcidas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Citrus_reticulata.html">
@@ -2448,6 +2608,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>pecíolo estrechamente alado; glándulas oleíferas translúcidas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cnidoscolus_aconitifolius.html">
@@ -2523,6 +2688,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>tricomas urticantes y glándulas en la base de la lámina</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Coffea_arabica.html">
@@ -2597,6 +2767,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>estípulas interpeciolares persistentes</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Corymbia_citriodora.html">
@@ -2672,6 +2847,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>corteza exfoliante; glándulas oleíferas aromáticas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cupressus_sempervirens.html">
@@ -2746,6 +2926,11 @@
       <largo_estrobilos_fem>[2-4]</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cycas_revoluta.html">
@@ -2820,6 +3005,11 @@
       <largo_estrobilos_fem>[14-22]</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Delonix_regia.html">
@@ -2894,6 +3084,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Dracaena_reflexa.html">
@@ -2969,6 +3164,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Dracaena_fragrans.html">
@@ -3044,6 +3244,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Duranta_erecta.html">
@@ -3118,6 +3323,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Dypsis_decaryi.html">
@@ -3192,6 +3402,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>vainas foliares dispuestas en tres planos (hábito triangular)</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Dypsis_lutescens.html">
@@ -3267,6 +3482,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>capitel (crownshaft) liso formado por vainas foliares</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ehretia_tinifolia.html">
@@ -3341,6 +3561,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Enterolobium_cyclocarpum.html">
@@ -3415,6 +3640,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Erythrina_americana.html">
@@ -3490,6 +3720,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>aguijones en tallos; pulvínulos en la base de los folíolos</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Erythrina_crista-galli.html">
@@ -3565,6 +3800,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>aguijones en tallos y pecíolos; pulvínulos en base de folíolos</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Eucalyptus_camaldulensis.html">
@@ -3639,6 +3879,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>corteza exfoliante; glándulas oleíferas aromáticas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Eugenia_uniflora.html">
@@ -3714,6 +3959,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>glándulas oleíferas translúcidas aromáticas en las hojas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Euphorbia_cotinifolia.html">
@@ -3788,6 +4038,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>verticiladas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
     <ficha archivo="Euphorbia_ingens.html">
@@ -3863,6 +4118,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>tallo suculento</suculencia>
+      <particularidades_vegetativas>tallos acostillados fotosintéticos con espinas pareadas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Euphorbia_pulcherrima.html">
@@ -3937,6 +4197,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Euphorbia_tirucalli.html">
@@ -4012,6 +4277,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>tallo suculento</suculencia>
+      <particularidades_vegetativas>ramillas cilíndricas verdes fotosintéticas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Euphorbia_trigona.html">
@@ -4087,6 +4357,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>tallo suculento</suculencia>
+      <particularidades_vegetativas>tallos triangulares acostillados fotosintéticos con espinas pareadas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Eysenhardtia_polystachya.html">
@@ -4161,6 +4436,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Feijoa_sellowiana.html">
@@ -4236,6 +4516,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>corteza exfoliante; envés foliar blanco-tomentoso</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_benjamina.html">
@@ -4310,6 +4595,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias aéreas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_carica.html">
@@ -4384,6 +4674,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); cicatrices nodales anulares</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_elastica.html">
@@ -4458,6 +4753,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias aéreas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_lyrata.html">
@@ -4533,6 +4833,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales)</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_microcarpa.html">
@@ -4608,6 +4913,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias aéreas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_pertusa.html">
@@ -4683,6 +4993,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales)</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_petiolaris.html">
@@ -4757,6 +5072,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias sobre rocas; tallo engrosado basal</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Fraxinus_uhdei.html">
@@ -4831,6 +5151,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Grevillea_robusta.html">
@@ -4905,6 +5230,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Guazuma_ulmifolia.html">
@@ -4980,6 +5310,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Heptapleurum_actinophyllum.html">
@@ -5055,6 +5390,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Heptapleurum_arboricola.html">
@@ -5130,6 +5470,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Hesperocyparis_lusitanica.html">
@@ -5205,6 +5550,11 @@
       <largo_estrobilos_fem>[1-2]</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Hibiscus_rosa-sinensis.html">
@@ -5279,6 +5629,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Hura_polyandra.html">
@@ -5353,6 +5708,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>aguijones cónicos densos en el tronco</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
     <ficha archivo="Hyptis_albida.html">
@@ -5428,6 +5788,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>tallos cuadrangulares; follaje densamente blanco-tomentoso aromático</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Jacaranda_mimosifolia.html">
@@ -5502,6 +5867,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Kalanchoe_beharensis.html">
@@ -5576,6 +5946,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>hojas suculentas</suculencia>
+      <particularidades_vegetativas>follaje densamente pubescente aterciopelado con tricomas estrellados</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Koelreuteria_elegans.html">
@@ -5651,6 +6026,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Lagerstroemia_indica.html">
@@ -5725,6 +6105,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas dísticas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>corteza lisa exfoliante en placas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Leucaena_esculenta.html">
@@ -5799,6 +6184,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ligustrum_lucidum.html">
@@ -5873,6 +6263,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Liquidambar_styraciflua.html">
@@ -5947,6 +6342,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>crestas suberosas frecuentes en ramillas; yemas con escamas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Lysiloma_acapulcense.html">
@@ -6022,6 +6422,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Macadamia_ternifolia.html">
@@ -6096,6 +6501,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Magnolia_grandiflora.html">
@@ -6170,6 +6580,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas apicales cónicas con estípulas envolventes; cicatriz anular nodal</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Magnolia_pugana.html">
@@ -6244,6 +6659,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas apicales cónicas con estípulas envolventes; cicatriz anular nodal</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Mangifera_indica.html">
@@ -6318,6 +6738,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Melia_azedarach.html">
@@ -6392,6 +6817,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Moringa_oleifera.html">
@@ -6467,6 +6897,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Musa_paradisiaca.html">
@@ -6542,6 +6977,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>pseudotallo formado por vainas foliares superpuestas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Neltuma_laevigata.html">
@@ -6617,6 +7057,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>estípulas espinescentes pareadas en los nudos</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Nerium_oleander.html">
@@ -6691,6 +7136,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>verticiladas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Nicotiana_glauca.html">
@@ -6765,6 +7215,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Opuntia_ficus-indica.html">
@@ -6839,6 +7294,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>NA</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>tallo suculento</suculencia>
+      <particularidades_vegetativas>tallos articulados en cladodios fotosintéticos con areolas y gloquidios</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pachypodium_lamerei.html">
@@ -6913,6 +7373,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>tallo suculento</suculencia>
+      <particularidades_vegetativas>tallo paquicaule cubierto de espinas en tríos</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pandanus_utilis.html">
@@ -6987,6 +7452,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>raíces adventicias fúlcreas (zancos) en la base del tallo</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Persea_americana.html">
@@ -7061,6 +7531,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Phoenix_canariensis.html">
@@ -7135,6 +7610,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Phoenix_roebelenii.html">
@@ -7209,6 +7689,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pinus_devoniana.html">
@@ -7284,6 +7769,11 @@
       <largo_estrobilos_fem>[15-30]</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>en fascículos</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>braquiblastos con vaina fascicular persistente en base de acículas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pinus_gordoniana.html">
@@ -7359,6 +7849,11 @@
       <largo_estrobilos_fem>[7-12]</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>en fascículos</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>braquiblastos con vaina fascicular persistente en base de acículas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pinus_maximartinezii.html">
@@ -7434,6 +7929,11 @@
       <largo_estrobilos_fem>[15-25]</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>en fascículos</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>braquiblastos con vaina fascicular en base de acículas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pinus_oocarpa.html">
@@ -7508,6 +8008,11 @@
       <largo_estrobilos_fem>[5-7]</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>en fascículos</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>braquiblastos con vaina fascicular persistente en base de acículas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pithecellobium_dulce.html">
@@ -7582,6 +8087,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>estípulas espinescentes pareadas en los nudos</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pittosporum_tobira.html">
@@ -7657,6 +8167,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Platanus_mexicana.html">
@@ -7732,6 +8247,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas ocultas en base del pecíolo; estípulas envolventes; corteza exfoliante</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Platycladus_orientalis.html">
@@ -7806,6 +8326,11 @@
       <largo_estrobilos_fem>[1.5-2.5]</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Plumeria_rubra.html">
@@ -7880,6 +8405,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>posible</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Prunus_serotina.html">
@@ -7954,6 +8484,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pseudobombax_ellipticum.html">
@@ -8028,6 +8563,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Psidium_cattleyanum.html">
@@ -8102,6 +8642,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>corteza lisa exfoliante; glándulas oleíferas aromáticas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Psidium_guajava.html">
@@ -8176,6 +8721,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>corteza lisa exfoliante; ramillas cuadrangulares; glándulas oleíferas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Psidium_oligospermum.html">
@@ -8251,6 +8801,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>corteza lisa exfoliante; glándulas oleíferas aromáticas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Punica_granatum.html">
@@ -8325,6 +8880,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>opuestas dísticas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Quercus_fusiformis.html">
@@ -8400,6 +8960,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Quercus_insignis.html">
@@ -8474,6 +9039,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Rhaphiolepis_bibas.html">
@@ -8549,6 +9119,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ricinus_communis.html">
@@ -8623,6 +9198,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Roseodendron_donnell-smithii.html">
@@ -8698,6 +9278,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Roystonea_regia.html">
@@ -8773,6 +9358,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>capitel (crownshaft) verde liso y tronco fusiforme</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Salix_bonplandiana.html">
@@ -8847,6 +9437,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Schinus_molle.html">
@@ -8921,6 +9516,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>exudado resinoso aromático en hojas y tallos</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Schinus_terebinthifolia.html">
@@ -8995,6 +9595,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>raquis foliar ligeramente alado; exudado resinoso aromático</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Simarouba_amara.html">
@@ -9070,6 +9675,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Solanum_erianthum.html">
@@ -9144,6 +9754,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Solanum_ferrugineum.html">
@@ -9219,6 +9834,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Spathodea_campanulata.html">
@@ -9293,6 +9913,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Swietenia_humilis.html">
@@ -9367,6 +9992,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Syagrus_romanzoffiana.html">
@@ -9442,6 +10072,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Syzygium_jambos.html">
@@ -9517,6 +10152,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>glándulas oleíferas translúcidas aromáticas en las hojas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Syzygium_paniculatum.html">
@@ -9592,6 +10232,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>glándulas oleíferas translúcidas aromáticas en las hojas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Tabebuia_rosea.html">
@@ -9666,6 +10311,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Tabernaemontana_divaricata.html">
@@ -9741,6 +10391,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>si</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Talipariti_tiliaceum.html">
@@ -9816,6 +10471,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Tamarindus_indica.html">
@@ -9890,6 +10550,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Taxodium_mucronatum.html">
@@ -9964,6 +10629,11 @@
       <largo_estrobilos_fem>[2-3]</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>ramillas laterales deciduas; contrafuertes basales y neumatóforos en suelos húmedos</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Tecoma_stans.html">
@@ -10039,6 +10709,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>opuestas decusadas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Terminalia_buceras.html">
@@ -10114,6 +10789,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>ramificación simpodial en pisos (tipo Terminalia); espinas en ramas jóvenes</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Vachellia_farnesiana.html">
@@ -10189,6 +10869,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>estípulas espinescentes pareadas en los nudos</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Vachellia_pennatula.html">
@@ -10264,6 +10949,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>estípulas espinescentes pareadas en los nudos</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
     <ficha archivo="Verbesina_fastigiata.html">
@@ -10339,6 +11029,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Washingtonia_robusta.html">
@@ -10413,6 +11108,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Wigandia_urens.html">
@@ -10488,6 +11188,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>tricomas urticantes en tallos y hojas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Yucca_gigantea.html">
@@ -10562,6 +11267,11 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>en rosetas</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
 </fichas_arboles>
