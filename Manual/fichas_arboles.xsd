@@ -8,8 +8,8 @@
   <!-- Lista cerrada para <frecuencia_abundancia> -->
   <xs:simpleType name="FrecuenciaAbundanciaType">
     <xs:restriction base="xs:string">
-      <xs:enumeration value="Especie frecuente"/>
       <xs:enumeration value="Especie muy frecuente"/>
+      <xs:enumeration value="Especie frecuente"/>
       <xs:enumeration value="Especie escasa"/>
       <xs:enumeration value="Especie muy escasa"/>
     </xs:restriction>
@@ -122,6 +122,7 @@
               <xs:element name="notas" type="MixedTextType"/>
               <xs:element name="imagenes" type="ImagenesType"/>
               <xs:element name="referencias" type="ReferenciasType"/>
+              <xs:element name="datos_adicionales" type="DatosAdicionalesType" minOccurs="0"/>
             </xs:sequence>
             <xs:attribute name="archivo" type="NombreArchivoHTMLType" use="required"/>
           </xs:complexType>
@@ -158,7 +159,10 @@
     <xs:sequence>
       <xs:element name="familia" type="DatoCaracteristicaStringType"/>
       <xs:element name="sinonimos" type="DatoCaracteristicaMixedType" minOccurs="0"/>
-      <xs:element name="nombres_comunes" type="DatoCaracteristicaMixedType"/>
+      <xs:choice>
+        <xs:element name="nombres_comunes" type="DatoCaracteristicaMixedType"/>
+        <xs:element name="otros_nombres_comunes" type="DatoCaracteristicaMixedType"/>
+      </xs:choice>
       <xs:element name="origen" type="DatoCaracteristicaStringType"/>
       <xs:element name="lista_roja_uicn">
         <xs:complexType>
@@ -221,6 +225,38 @@
   <xs:complexType name="ReferenciasType">
     <xs:sequence>
       <xs:element name="referencia" type="MixedTextType" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- =================================================================== -->
+  <!-- 4. BLOQUE <datos_adicionales> (ESTRUCTURA NO BLOQUEANTE EN CONTENIDO) -->
+  <!-- La normalización contra diccionarios y universo de valores se audita -->
+  <!-- como advertencia no bloqueante en script_validador.py.              -->
+  <!-- =================================================================== -->
+
+  <xs:complexType name="DatosAdicionalesType">
+    <xs:sequence>
+      <xs:element name="supergrupo" type="NonEmptyString"/>
+      <xs:element name="ruderal" type="NonEmptyString"/>
+      <xs:element name="medicinal" type="NonEmptyString"/>
+      <xs:element name="tipo_hoja" type="NonEmptyString"/>
+      <xs:element name="subtipo_hoja" type="NonEmptyString"/>
+      <xs:element name="persistencia_hoja" type="NonEmptyString"/>
+      <xs:element name="forma_hoja" type="NonEmptyString"/>
+      <xs:element name="peciolo" type="NonEmptyString"/>
+      <xs:element name="margen_hoja" type="NonEmptyString"/>
+      <xs:element name="foliolos_prim_numero" type="NonEmptyString"/>
+      <xs:element name="largo_hoja" type="NonEmptyString"/>
+      <xs:element name="largo_foliolo" type="NonEmptyString"/>
+      <xs:element name="sistema_sexual" type="NonEmptyString"/>
+      <xs:element name="inflorescencia" type="NonEmptyString"/>
+      <xs:element name="simetria_floral" type="NonEmptyString"/>
+      <xs:element name="perianto" type="NonEmptyString"/>
+      <xs:element name="sexualidad_floral" type="NonEmptyString"/>
+      <xs:element name="fruto" type="NonEmptyString"/>
+      <xs:element name="largo_estrobilos_fem" type="NonEmptyString"/>
+      <xs:element name="espinas" type="NonEmptyString"/>
+      <xs:element name="latex" type="NonEmptyString"/>
     </xs:sequence>
   </xs:complexType>
 

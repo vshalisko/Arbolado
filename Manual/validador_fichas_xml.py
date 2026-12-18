@@ -6,7 +6,7 @@ from datetime import datetime
 from lxml import etree
 
 # ==============================================================================
-# DICCIONARIOS CONTROLADOS Y REGLAS DE VALIDACIÓN
+# DICCIONARIOS CONTROLADOS Y REGLAS DE VALIDACIÓN (BLOQUE PRINCIPAL)
 # ==============================================================================
 
 FRECUENCIA_PERMITIDA = {
@@ -86,6 +86,329 @@ LIMITES_LONGITUD = {
     "referencia": 240,
 }
 
+# ==============================================================================
+# DICCIONARIOS Y UNIVERSO DE VALORES PARA <datos_adicionales> (NO BLOQUEANTES)
+# Todos contemplan "DD" (datos insuficientes) y, cuando aplica, "NA".
+# ==============================================================================
+
+ORDEN_DATOS_ADICIONALES = [
+    "supergrupo",
+    "ruderal",
+    "medicinal",
+    "tipo_hoja",
+    "subtipo_hoja",
+    "persistencia_hoja",
+    "forma_hoja",
+    "peciolo",
+    "margen_hoja",
+    "foliolos_prim_numero",
+    "largo_hoja",
+    "largo_foliolo",
+    "sistema_sexual",
+    "inflorescencia",
+    "simetria_floral",
+    "perianto",
+    "sexualidad_floral",
+    "fruto",
+    "largo_estrobilos_fem",
+    "espinas",
+    "latex",
+]
+
+DA_SUPERGRUPO = {
+    "Angiospermas basales",
+    "Eudicotiledóneas astéridas",
+    "Eudicotiledóneas basales",
+    "Eudicotiledóneas rósidas",
+    "Eudicotiledóneas superastéridas (Caryophyllales y afines)",
+    "Gimnospermas",
+    "Monocotiledóneas",
+    "Helechos",
+}
+
+DA_BINARIO = {"si", "no", "DD"}
+DA_BINARIO_NA = {"si", "no", "NA", "DD"}
+
+DA_TIPO_HOJA = {"simple", "compuesta", "NA", "DD"}
+
+DA_SUBTIPO_HOJA = {
+    "NA",
+    "DD",
+    "acicular",
+    "bigeminada",
+    "bilobada",
+    "bipinnada",
+    "bipinnada a tripinnada",
+    "escuamiforme",
+    "imparipinnada",
+    "lineal",
+    "lobulada",
+    "palmadopartida",
+    "palmaticompuesta",
+    "palmatilobulada",
+    "paripinnada",
+    "pinnada",
+    "pinnada o pinnatífida",
+    "reducida a espinas",
+    "trifoliolada",
+    "tripinnada",
+}
+
+DA_PERSISTENCIA_HOJA = {"perenne", "caduca", "parcialmente caduca", "NA", "DD"}
+
+DA_FORMA_HOJA = {
+    "NA",
+    "DD",
+    "acicular",
+    "bilobada",
+    "elíptica",
+    "elíptica a elíptico-oblonga",
+    "elíptica a estrechamente ovada",
+    "elíptica a lanceolada",
+    "elíptica a oblonga",
+    "elíptica a oblongo-lanceolada",
+    "elíptica a oblongo-obovada",
+    "elíptica a obovada",
+    "elíptica a ovada",
+    "elíptico-oblonga",
+    "escuamiforme",
+    "lanceolada",
+    "lanceolada a elíptica",
+    "lanceolada a linear",
+    "lanceolada a oblonga",
+    "lanceolada a obovada",
+    "lanceolada a ovada",
+    "linear",
+    "linear a lanceolada",
+    "linear a linear-lanceolada",
+    "linear-lanceolada",
+    "linear-oblonga",
+    "lobulada",
+    "oblanceolada a oblonga",
+    "oblonga",
+    "oblonga a elíptica",
+    "oblonga a lanceolada",
+    "oblonga a ovada",
+    "oblongo-elíptica",
+    "oblongo-lanceolada",
+    "oblongo-linear",
+    "oblongo-ovada",
+    "obovada",
+    "obovada a elíptica",
+    "obovada a espatulada",
+    "obovada a oblanceolada",
+    "obovado-oblonga a elíptica",
+    "orbicular a anchamente ovada",
+    "ovada",
+    "ovada a cordada",
+    "ovada a elíptica",
+    "ovada a lanceolada",
+    "ovada a oblonga",
+    "ovada a oblongo-lanceolada",
+    "ovada a orbicular",
+    "ovada a ovado-oblonga",
+    "ovada a suborbicular",
+    "ovada, elíptica o lanceolada",
+    "ovado-elíptica",
+    "ovado-lanceolada",
+    "palmadopartida",
+    "palmatilobulada",
+    "pandurada (lira)",
+    "pinnatífida (lóbulos oblongos)",
+    "reducida a espinas",
+    "rómbico-ovada",
+    "suborbicular a ovada",
+    "triangular (cola de pez)",
+    "triangular-lanceolada",
+}
+
+DA_MARGEN_HOJA = {
+    "NA",
+    "DD",
+    "aserrado",
+    "crenado",
+    "crenado-aserrado",
+    "dentado",
+    "dentado o lobulado",
+    "dentado-aserrado",
+    "dentado-glanduloso",
+    "denticulado",
+    "entero",
+    "entero",
+    "entero a aserrado",
+    "entero a crenulado",
+    "entero a repando",
+    "entero a sinuado-lobado",
+    "entero o aserrado",
+    "entero o dentado",
+    "entero o lobado",
+    "entero o ondulado",
+    "entero y revoluto",
+    "escabroso",
+    "espinoso en la base",
+    "irregular",
+    "lobulado",
+    "ondulado",
+    "serrulado",
+}
+
+DA_SISTEMA_SEXUAL = {
+    "monoica",
+    "dioica",
+    "NA",
+    "DD",
+}
+
+DA_INFLORESCENCIA = {
+    "NA",
+    "DD",
+    "amentos cilíndricos",
+    "amentos colgantes (estaminadas) / flores solitarios o en pares (pistiladas)",
+    "ciatios solitarios o en grupos",
+    "cima corimbosa terminal",
+    "cimas corimbosas de ciatios",
+    "cimas corimbosas terminales",
+    "cimas dicotómicas",
+    "cimas dicotómicas de ciatios",
+    "cimas escorpioides",
+    "cimas fasciculadas axilares",
+    "cimas laterales",
+    "cimas paucifloras",
+    "cimas terminales",
+    "cimas umbeliformes",
+    "corimbos",
+    "corimbos compuestos de capítulos",
+    "corimbos o fascículos de cabezuelas globosas",
+    "dicasio",
+    "espigas",
+    "espigas (estaminadas) / cabezuelas globosas (pistiladas)",
+    "espigas axilares",
+    "espigas cilíndricas",
+    "espigas terminales (estaminadas) / flores solitarios (pistiladas)",
+    "espádice ramificado (estaminadas) / cabezuela globosa (pistiladas)",
+    "fascículos axilares (racimos cortos)",
+    "fascículos axilares de cabezuelas globosas",
+    "fascículos axilares o racimos de cabezuelas globosas",
+    "fascículos de ciatios",
+    "flores solitarios",
+    "flores solitarios o en cimas paucifloras",
+    "flores solitarios o en fascículos",
+    "flores solitarios o en grupos",
+    "flores solitarios o en grupos axilares",
+    "flores solitarios o en pares",
+    "flores solitarios o en racimos cortos",
+    "flores solitarios o en racimos paucifloros",
+    "panícula (tirso) terminal",
+    "panícula de glomérulos",
+    "panícula de pseudoespículas",
+    "panícula de racimos de cabezuelas",
+    "panícula de umbelas",
+    "panícula laxa terminal",
+    "panícula racemosa",
+    "panícula terminal",
+    "panícula terminal de umbelas",
+    "panículas",
+    "panículas (espigas) colgantes",
+    "panículas axilares",
+    "panículas axilares (estaminadas) / flores solitarios o en fascículos axilares (pistiladas)",
+    "panículas colgantes",
+    "panículas corimbosas terminales",
+    "panículas cortas",
+    "panículas laxas",
+    "panículas o racimos de cabezuelas globosas",
+    "panículas ramificadas",
+    "panículas terminales",
+    "racimo terminal",
+    "racimos",
+    "racimos cimosos axilares y terminales",
+    "racimos colgantes",
+    "racimos colgantes de cabezuelas globosas",
+    "racimos de cabezuelas (estaminadas) / cabezuelas globosas solitarias (pistiladas)",
+    "racimos o panículas axilares de cabezuelas globosas",
+    "racimos paucifloros",
+    "racimos terminales",
+    "sicono",
+    "tirso colgante (racimo de cimas)",
+    "umbelas axilares",
+    "umbelas de ciatios",
+    "verticilastros",
+}
+
+DA_SIMETRIA_FLORAL = {
+    "actinomorfa",
+    "zigomorfa",
+    "ligeramente zigomorfa",
+    "actinomorfa y zigomorfa",
+    "NA",
+    "DD",
+}
+
+DA_PERIANTO = {"desarrollado", "reducido", "NA", "DD"}
+
+DA_SEXUALIDAD_FLORAL = {
+    "perfectas",
+    "unisexuales",
+    "unisexuales y perfectas (andromonoecia)",
+    "unisexuales y perfectas (ginomonoecia)",
+    "unisexuales y perfectas (poligamodioecia)",
+    "unisexuales y perfectas (poligamomonoecia)",
+    "NA",
+    "DD",
+}
+
+DA_FRUTO = {
+    "NA",
+    "DD",
+    "agregado de folículos",
+    "antocarpo (aquenio)",
+    "aquenio",
+    "baya",
+    "bellota",
+    "cariópside",
+    "cápsula",
+    "cápsula alada",
+    "cápsula doble",
+    "drupa",
+    "esquizocarpo",
+    "folículo",
+    "fruto agregado",
+    "hesperidio",
+    "par de folículos",
+    "polidrupa agregada",
+    "pomo",
+    "sicono",
+    "sámara",
+    "sámara en infrutescencia leñosa",
+    "vaina",
+}
+
+DA_DICCIONARIOS = {
+    "supergrupo": DA_SUPERGRUPO,
+    "ruderal": DA_BINARIO,
+    "medicinal": DA_BINARIO,
+    "tipo_hoja": DA_TIPO_HOJA,
+    "subtipo_hoja": DA_SUBTIPO_HOJA,
+    "persistencia_hoja": DA_PERSISTENCIA_HOJA,
+    "forma_hoja": DA_FORMA_HOJA,
+    "peciolo": DA_BINARIO_NA,
+    "margen_hoja": DA_MARGEN_HOJA,
+    "sistema_sexual": DA_SISTEMA_SEXUAL,
+    "inflorescencia": DA_INFLORESCENCIA,
+    "simetria_floral": DA_SIMETRIA_FLORAL,
+    "perianto": DA_PERIANTO,
+    "sexualidad_floral": DA_SEXUALIDAD_FLORAL,
+    "fruto": DA_FRUTO,
+    "espinas": DA_BINARIO,
+    "latex": DA_BINARIO,
+}
+
+REGEX_RANGO_CORCHETES = re.compile(
+    r"^(NA|DD|\d+(?:\.\d+)?|\[\d+(?:\.\d+)?-\d+(?:\.\d+)?\])$"
+)
+REGEX_FOLIOLOS_PRIM = re.compile(
+    r"^(NA|DD|\d+|\[\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?\](?:\s+pares?)?)$"
+)
+
 REGEX_TAG_ESCAPADO = re.compile(
     r"<(i|b|em|strong|sub|sup|br|span)\b[^>]*>|<(/?)(i|b|em|strong|sub|sup|br)>",
     re.IGNORECASE,
@@ -151,7 +474,6 @@ def validar_longitud_apartados(ficha, advertencias, factor_tolerancia=1.0):
     LIMITES_LONGITUD. Los excesos se registran como errores no bloqueantes
     (advertencias) para prevenir desbordamientos en el HTML compilado.
     """
-    # Revisar apartados únicos y repetibles dentro de la ficha
     conteo_img = 0
     conteo_ref = 0
 
@@ -181,11 +503,118 @@ def validar_longitud_apartados(ficha, advertencias, factor_tolerancia=1.0):
             ))
 
 
+def validar_datos_adicionales(ficha, advertencias):
+    """
+    Audita el bloque <datos_adicionales> contra los diccionarios controlados,
+    universo de valores posibles, formatos de rango [min-max] y coherencia
+    básica (NA/DD). Todos los hallazgos se registran como avisos no bloqueantes.
+    """
+    da = ficha.find("datos_adicionales")
+    if da is None:
+        advertencias.append((
+            "Datos adicionales — Estructura",
+            "Falta el bloque <datos_adicionales> al final de la ficha.",
+        ))
+        return
+
+    valores = {}
+    tags_encontrados = []
+    for child in da:
+        tags_encontrados.append(child.tag)
+        valores[child.tag] = re.sub(r"\s+", " ", extraer_texto_completo(child)).strip()
+
+    # 1. Estructura y orden de etiquetas
+    faltantes = [t for t in ORDEN_DATOS_ADICIONALES if t not in valores]
+    if faltantes:
+        advertencias.append((
+            "Datos adicionales — Estructura",
+            f"Faltan etiquetas en <datos_adicionales>: {', '.join(f'<{t}>' for t in faltantes)}.",
+        ))
+
+    desconocidas = [t for t in tags_encontrados if t not in ORDEN_DATOS_ADICIONALES]
+    if desconocidas:
+        advertencias.append((
+            "Datos adicionales — Estructura",
+            f"Etiquetas no reconocidas en <datos_adicionales>: {', '.join(f'<{t}>' for t in desconocidas)}.",
+        ))
+
+    # 2. Validación contra diccionarios / universo de valores posibles
+    for campo, diccionario in DA_DICCIONARIOS.items():
+        if campo not in valores:
+            continue
+        val = valores[campo]
+        if not val:
+            advertencias.append((
+                "Datos adicionales — Normalización",
+                f"El campo <{campo}> está vacío (debe contener un valor válido, 'NA' o 'DD').",
+            ))
+        elif val not in diccionario:
+            advertencias.append((
+                "Datos adicionales — Normalización",
+                f"Valor fuera de diccionario/universo esperado en <{campo}>: '{val}'.",
+            ))
+
+    # 3. Validación de rangos y formatos numéricos en corchetes
+    if "foliolos_prim_numero" in valores:
+        v_fol = valores["foliolos_prim_numero"]
+        if not REGEX_FOLIOLOS_PRIM.match(v_fol):
+            advertencias.append((
+                "Datos adicionales — Normalización",
+                f"Formato no normalizado en <foliolos_prim_numero>: '{v_fol}' "
+                "(esperado: entero, '[min-max]', '[min-max] pares', 'NA' o 'DD').",
+            ))
+
+    for campo_rango in ("largo_hoja", "largo_foliolo", "largo_estrobilos_fem"):
+        if campo_rango not in valores:
+            continue
+        v_rng = valores[campo_rango]
+        if "hasta" in v_rng.lower() or not REGEX_RANGO_CORCHETES.match(v_rng):
+            advertencias.append((
+                "Datos adicionales — Normalización",
+                f"Formato no normalizado en <{campo_rango}>: '{v_rng}' "
+                "(esperado: '[min-max]', número, 'NA' o 'DD'; sin expresiones 'hasta').",
+            ))
+
+    # 4. Reglas de coherencia NA / aplicabilidad biológica
+    tipo_hoja = valores.get("tipo_hoja", "")
+    if tipo_hoja == "simple":
+        for c_comp in ("foliolos_prim_numero", "largo_foliolo"):
+            val_c = valores.get(c_comp, "")
+            if val_c and val_c not in ("NA", "DD"):
+                advertencias.append((
+                    "Datos adicionales — Coherencia NA",
+                    f"Con <tipo_hoja>simple</tipo_hoja>, <{c_comp}> debe ser 'NA' o 'DD' (encontrado: '{val_c}').",
+                ))
+
+    supergrupo = valores.get("supergrupo", "")
+    if supergrupo == "Gimnospermas":
+        for c_angio in ("inflorescencia", "simetria_floral", "perianto", "sexualidad_floral", "fruto"):
+            val_a = valores.get(c_angio, "")
+            if val_a and val_a not in ("NA", "DD"):
+                advertencias.append((
+                    "Datos adicionales — Coherencia NA",
+                    f"En Gimnospermas, <{c_angio}> debe ser 'NA' o 'DD' (encontrado: '{val_a}').",
+                ))
+        val_est = valores.get("largo_estrobilos_fem", "")
+        if val_est == "NA":
+            advertencias.append((
+                "Datos adicionales — Coherencia NA",
+                "En Gimnospermas, <largo_estrobilos_fem> aplica y no debe ser 'NA' (usar rango o 'DD').",
+            ))
+    elif supergrupo and supergrupo != "DD":
+        val_est = valores.get("largo_estrobilos_fem", "")
+        if val_est and val_est not in ("NA", "DD"):
+            advertencias.append((
+                "Datos adicionales — Coherencia NA",
+                f"En plantas con flor ({supergrupo}), <largo_estrobilos_fem> debe ser 'NA' (encontrado: '{val_est}').",
+            ))
+
+
 def validar_xml_fichas(xml_path, xsd_path=None, carpeta_imagenes_base=None, factor_tolerancia=1.0):
     """
-    Ejecuta validación XSD, reglas de negocio/diccionarios controlados y
-    revisión de longitud máxima de textos por apartado.
-    Retorna un diccionario con los resultados estructurados.
+    Ejecuta validación XSD, reglas de negocio/diccionarios controlados,
+    revisión de longitud máxima de textos y auditoría no bloqueante de
+    <datos_adicionales>. Retorna un diccionario con los resultados estructurados.
     """
     resultados = {
         "archivo_xml": xml_path,
@@ -197,7 +626,7 @@ def validar_xml_fichas(xml_path, xsd_path=None, carpeta_imagenes_base=None, fact
         "total_declarado": None,
         "total_real": 0,
         "hallazgos_globales": [],
-        "fichas": [],  # lista de dicts por ficha
+        "fichas": [],
     }
 
     # 1. Parseo XML (Well-formedness)
@@ -399,6 +828,9 @@ def validar_xml_fichas(xml_path, xsd_path=None, carpeta_imagenes_base=None, fact
         # --- Validación de longitud de textos por apartado (no bloqueante) ---
         validar_longitud_apartados(ficha, advertencias, factor_tolerancia=factor_tolerancia)
 
+        # --- Validación de <datos_adicionales> (no bloqueante) ---
+        validar_datos_adicionales(ficha, advertencias)
+
         resultados["fichas"].append({
             "archivo": archivo_attr,
             "nombre_cientifico": nom_cient,
@@ -418,6 +850,10 @@ def generar_reporte_md(resultados, md_output_path):
     fichas_texto_largo = [
         f for f in resultados["fichas"]
         if any(cat == "Longitud de texto" for cat, _ in f["advertencias"])
+    ]
+    fichas_datos_adic_adv = [
+        f for f in resultados["fichas"]
+        if any(cat.startswith("Datos adicionales") for cat, _ in f["advertencias"])
     ]
 
     conteo_cat_err = Counter()
@@ -441,7 +877,7 @@ def generar_reporte_md(resultados, md_output_path):
         "",
         "## 1. Resumen Ejecutivo de Validación",
         "",
-        "Los siguientes indicadores resumen el estado general del archivo XML frente al esquema XSD, los diccionarios controlados y los límites de longitud de texto definidos para evitar desbordamientos en HTML.",
+        "Los siguientes indicadores resumen el estado general del archivo XML frente al esquema XSD, los diccionarios controlados, los límites de longitud de texto y la normalización no bloqueante de `<datos_adicionales>`.",
         "",
         "| Indicador | Resultado |",
         "| :--- | :--- |",
@@ -452,6 +888,7 @@ def generar_reporte_md(resultados, md_output_path):
         f"| Fichas con errores bloqueantes | {len(fichas_con_errores)} |",
         f"| Fichas con advertencias / errores no bloqueantes | {len(fichas_solo_adv)} |",
         f"| Fichas con apartados de texto largo (no bloqueante) | {len(fichas_texto_largo)} |",
+        f"| Fichas con avisos en `<datos_adicionales>` (no bloqueante) | {len(fichas_datos_adic_adv)} |",
         f"| Fichas sin observaciones | {len(fichas_limpias)} |",
         "",
     ]
@@ -473,7 +910,7 @@ def generar_reporte_md(resultados, md_output_path):
         lines.extend([
             "## 2. Distribución de Hallazgos por Categoría",
             "",
-            "La agrupación por categoría distingue entre errores bloqueantes (que impiden compilar HTML correctamente) y errores no bloqueantes o advertencias (incluidos los excesos de longitud de texto).",
+            "La agrupación por categoría distingue entre errores bloqueantes (que impiden compilar HTML correctamente) y errores no bloqueantes o advertencias (incluidos los excesos de longitud de texto y avisos de normalización en `<datos_adicionales>`).",
             "",
             "| Categoría | Severidad | Ocurrencias |",
             "| :--- | :--- | :---: |",
@@ -525,7 +962,7 @@ def generar_reporte_md(resultados, md_output_path):
             lines.extend([
                 "## 5. Fichas con Errores No Bloqueantes y Advertencias",
                 "",
-                "Estas fichas son estructuralmente válidas y aptas para compilación, pero presentan discrepancias menores de estilo, convenciones de nombres de imagen o apartados cuyo texto excede el tamaño máximo recomendado para el diseño HTML.",
+                "Estas fichas son estructuralmente válidas y aptas para compilación, pero presentan discrepancias menores de estilo, longitudes de texto elevadas o avisos de normalización en `<datos_adicionales>`.",
                 "",
             ])
             for f in fichas_solo_adv:
