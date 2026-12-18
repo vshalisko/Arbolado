@@ -1,6 +1,9 @@
 # Manual para identificación de las especies de árboles en los CUs metropolitanos de la Universidad de Guadalajara, Jalisco, México
 
 **Viacheslav Shalisko et al.**  
+Departamento de Producción Forestal, CUCBA
+Departamento de Botánica y Zoología, CUCBA
+Departametno de Ciencias Ambientales, CUCBA
 Universidad de Guadalajara  
 2016–2026
 
