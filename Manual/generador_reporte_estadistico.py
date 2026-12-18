@@ -41,6 +41,15 @@ CUS_METROPOLITANOS = [
 
 UICN_PROTECCION = {'EX', 'EW', 'CR', 'EN', 'VU', 'NT'}
 
+RANGOS_ALTURA = [
+    ('≤ 5 m', lambda h: h <= 5),
+    ('> 5 – 10 m', lambda h: 5 < h <= 10),
+    ('> 10 – 15 m', lambda h: 10 < h <= 15),
+    ('> 15 – 20 m', lambda h: 15 < h <= 20),
+    ('> 20 – 30 m', lambda h: 20 < h <= 30),
+    ('> 30 m', lambda h: h > 30),
+]
+
 
 def configurar_estilo_graficos():
     """Configura la tipografía, colores y limpieza visual para todos los gráficos."""
@@ -125,7 +134,6 @@ def clasificar_origen(origen_txt, notas_txt=""):
     if not orig_norm:
         return "Sin especificar", "Sin especificar"
 
-    # Detección de regiones exóticas explícitas (incluso si dice 'introducido y naturalizado en el Neotrópico')
     exoticas_kw = [
         'asia', 'china', 'india', 'japon', 'taiwan', 'birmania', 'myanmar', 'laos',
         'vietnam', 'malasia', 'indonesia', 'nepal', 'sri lanka', 'tailandia', 'corea',
@@ -140,7 +148,6 @@ def clasificar_origen(origen_txt, notas_txt=""):
     menciona_mexico = 'mexico' in orig_norm or 'mesoamerica' in orig_norm or 'nativo' in notas_norm
     menciona_neotropico = 'neotropico' in orig_norm or 'america tropical' in orig_norm
 
-    # Macro-región para análisis detallado
     if 'mexico' in orig_norm:
         if any(k in orig_norm for k in ['endemico', 'jalisco', 'oaxaca', 'veracruz', 'zacatecas', 'durango', 'noroeste de mexico', 'occidente de mexico']) or orig_norm.strip() == 'mexico':
             macro = "México (estricto / endémica)"
@@ -163,7 +170,6 @@ def clasificar_origen(origen_txt, notas_txt=""):
     else:
         macro = "Otras regiones"
 
-    # Clasificación Nativa vs. Exótica
     if es_introducida:
         return "Exótica", macro
     if menciona_mexico or (menciona_neotropico and not any(k in orig_norm for k in ['africa', 'asia', 'australia'])):
@@ -227,16 +233,28 @@ def parsear_cus(texto_cus):
     return encontrados
 
 
-def extraer_altura_maxima(texto_altura):
-    """Extrae el valor numérico máximo de altura en metros del campo <altura>."""
+def extraer_altura_rango(texto_altura):
+    """
+    Extrae (altura_min, altura_max) en metros del campo <altura>.
+    Si solo hay un valor, ambos coinciden.
+    """
     if not texto_altura:
-        return None
-    # Buscar números antes de 'm' o dentro de rangos como '10–25 m'
+        return None, None
     nums = re.findall(r'(\d+(?:[.,]\d+)?)', texto_altura)
     if not nums:
-        return None
-    valores = [float(n.replace(',', '.')) for n in nums if float(n.replace(',', '.')) <= 100]
-    return max(valores) if valores else None
+        return None, None
+    valores = [float(n.replace(',', '.')) for n in nums if 0 < float(n.replace(',', '.')) <= 100]
+    if not valores:
+        return None, None
+    return min(valores), max(valores)
+
+
+def clasificar_rango_altura(alt_max):
+    """Asigna una altura máxima (m) a su categoría de rango."""
+    for etiqueta, cond in RANGOS_ALTURA:
+        if cond(alt_max):
+            return etiqueta
+    return 'Sin especificar'
 
 
 def clasificar_persistencia_hojas(texto_hojas):
@@ -255,6 +273,24 @@ def clasificar_persistencia_hojas(texto_hojas):
     return "No especificada"
 
 
+def es_espontanea_ruderal_secundaria(notas_txt):
+    """
+    Determina si la ficha menciona crecimiento espontáneo, comportamiento ruderal
+    o presencia en vegetación secundaria dentro de <notas>.
+    """
+    norm = normalizar_ascii(notas_txt)
+    if not norm:
+        return False
+    kws = [
+        'espontane',
+        'ruderal',
+        'vegetacion secundaria',
+        'bosque secundario',
+        'selva secundaria',
+    ]
+    return any(k in norm for k in kws)
+
+
 def extraer_rasgos_notas(notas_txt):
     """Detecta usos y características ecológicas relevantes mencionadas en <notas>."""
     norm = normalizar_ascii(notas_txt)
@@ -271,6 +307,8 @@ def extraer_rasgos_notas(notas_txt):
     for etiqueta, kws in mapa.items():
         if any(k in norm for k in kws):
             rasgos.append(etiqueta)
+    if es_espontanea_ruderal_secundaria(notas_txt):
+        rasgos.append('Espontánea / ruderal / veg. secundaria')
     return rasgos
 
 
@@ -292,12 +330,16 @@ def analizar_xml(archivo_xml):
         'uicn': Counter(),
         'cus': Counter(),
         'cus_por_especie': [],
+        'dist_num_cus': Counter(),
         'proteccion_resumen': Counter(),
         'estatus_proteccion_detalle': Counter(),
         'fenologia_tipo': Counter(),
         'floracion_continua': 0,
+        'alturas_min': [],
         'alturas_max': [],
+        'rangos_altura': Counter(),
         'rasgos_notas': Counter(),
+        'espontanea_ruderal_sec': 0,
         'con_sinonimos': 0,
         'total_imagenes': 0,
         'total_referencias': 0,
@@ -312,7 +354,6 @@ def analizar_xml(archivo_xml):
 
         notas_txt = texto_limpio(notas_elem)
 
-        # Frecuencia y tipo de hojas
         frec = texto_limpio(etq.find('frecuencia_abundancia')) if etq is not None else ""
         t_hoja = texto_limpio(etq.find('tipo_hojas')) if etq is not None else ""
         if frec:
@@ -320,7 +361,6 @@ def analizar_xml(archivo_xml):
         if t_hoja:
             datos['tipo_hojas'][t_hoja] += 1
 
-        # Datos de características
         familia = "Sin especificar"
         origen_txt = ""
         uicn_code = "NE"
@@ -348,22 +388,23 @@ def analizar_xml(archivo_xml):
             if dat.find('nom_059_semarnat_2010') is not None or re.search(r'NOM-?059', notas_txt, re.IGNORECASE):
                 tiene_nom = True
 
-            # Presencia en CUs
             cus_elem = dat.find('presencia_en_cus_metropolitanos')
             cus_lista = parsear_cus(texto_limpio(cus_elem))
-            datos['cus_por_especie'].append(len(cus_lista))
+            n_cus = len(cus_lista)
+            datos['cus_por_especie'].append(n_cus)
+            datos['dist_num_cus'][n_cus] += 1
             for cu in cus_lista:
                 datos['cus'][cu] += 1
 
-            # Altura y persistencia foliar
-            alt_max = extraer_altura_maxima(texto_limpio(dat.find('altura')))
+            alt_min, alt_max = extraer_altura_rango(texto_limpio(dat.find('altura')))
             if alt_max is not None:
+                datos['alturas_min'].append(alt_min)
                 datos['alturas_max'].append(alt_max)
+                datos['rangos_altura'][clasificar_rango_altura(alt_max)] += 1
 
             pers = clasificar_persistencia_hojas(texto_limpio(dat.find('hojas')))
             datos['persistencia_hojas'][pers] += 1
 
-            # Fenología
             if dat.find('polinizacion') is not None:
                 datos['fenologia_tipo']['Gimnospermas (polinización/dispersión)'] += 1
             else:
@@ -372,12 +413,10 @@ def analizar_xml(archivo_xml):
                 if 'todo el ano' in flor_txt:
                     datos['floracion_continua'] += 1
 
-        # Origen (Nativa vs Exótica)
         cat_orig, macro = clasificar_origen(origen_txt, notas_txt)
         datos['nativa_exotica'][cat_orig] += 1
         datos['macro_origen'][macro] += 1
 
-        # Estatus de protección (agregado y por instrumento)
         es_uicn_amenaza = uicn_code in UICN_PROTECCION
         if es_uicn_amenaza:
             datos['estatus_proteccion_detalle']['UICN (CR, EN, VU, NT)'] += 1
@@ -391,11 +430,12 @@ def analizar_xml(archivo_xml):
         else:
             datos['proteccion_resumen']['Sin estatus especial (LC / DD / NE)'] += 1
 
-        # Rasgos en notas
+        if es_espontanea_ruderal_secundaria(notas_txt):
+            datos['espontanea_ruderal_sec'] += 1
+
         for rasgo in extraer_rasgos_notas(notas_txt):
             datos['rasgos_notas'][rasgo] += 1
 
-        # Imágenes y referencias
         if imgs_elem is not None:
             datos['total_imagenes'] += len(imgs_elem.findall('imagen'))
         if refs_elem is not None:
@@ -429,7 +469,6 @@ def graficar_origen_y_frecuencia(datos, carpeta_imgs):
     total = datos['total_fichas']
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13, 5))
 
-    # Panel izquierdo: Nativa vs Exótica
     cats_orig = ['Nativa', 'Exótica']
     vals_orig = [datos['nativa_exotica'].get(c, 0) for c in cats_orig]
     colores_orig = [OKABE_ITO[2], OKABE_ITO[0]]
@@ -444,7 +483,6 @@ def graficar_origen_y_frecuencia(datos, carpeta_imgs):
         ax1.text(b.get_x() + b.get_width() / 2, h + max(vals_orig + [1]) * 0.03,
                  f"{int(h)}\n({pct:.1f}%)", ha='center', va='bottom', fontsize=9.5, fontweight='bold')
 
-    # Panel derecho: Frecuencia / Abundancia
     items_frec = datos['frecuencia'].most_common()
     labels_frec = [k for k, _ in items_frec]
     vals_frec = [v for _, v in items_frec]
@@ -487,10 +525,9 @@ def graficar_estatus_proteccion(datos, carpeta_imgs):
     total = datos['total_fichas']
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.5, 5.2))
 
-    # Panel 1: Lista Roja UICN
     orden_uicn = ['CR', 'EN', 'VU', 'NT', 'LC', 'DD', 'NE']
     pares_uicn = [(c, datos['uicn'].get(c, 0)) for c in orden_uicn if datos['uicn'].get(c, 0) > 0]
-    pares_uicn.reverse()  # Para que CR/EN aparezcan arriba en barh
+    pares_uicn.reverse()
     cats_u = [p[0] for p in pares_uicn]
     vals_u = [p[1] for p in pares_uicn]
     colores_u = [COLOR_NEGATIVE if c in {'CR', 'EN'} else (COLOR_WARNING if c in {'VU', 'NT'} else COLOR_MUTE) for c in cats_u]
@@ -501,7 +538,6 @@ def graficar_estatus_proteccion(datos, carpeta_imgs):
     ax1.set_title('Categorías de Lista Roja UICN', fontsize=11, fontweight='bold', color=COLOR_INK)
     _etiquetar_barras_horizontales(ax1, bars1, total)
 
-    # Panel 2: Instrumentos de protección (pueden solaparse)
     inst_labels = ['CITES (Apéndices)', 'UICN (CR, EN, VU, NT)', 'NOM-059-SEMARNAT-2010']
     inst_vals = [datos['estatus_proteccion_detalle'].get(k, 0) for k in inst_labels]
     pares_inst = sorted(zip(inst_labels, inst_vals), key=lambda x: x[1])
@@ -567,8 +603,54 @@ def graficar_especies_por_cu(datos, carpeta_imgs):
     return os.path.basename(ruta)
 
 
+def graficar_histograma_cus_por_especie(datos, carpeta_imgs):
+    """Gráfico 4: Histograma de distribución de especies según el número de CUs donde aparecen."""
+    total = datos['total_fichas']
+    dist = datos['dist_num_cus']
+    inicio = 0 if dist.get(0, 0) > 0 else 1
+    eje_k = list(range(inicio, len(CUS_METROPOLITANOS) + 1))
+    vals = [dist.get(k, 0) for k in eje_k]
+    etiquetas_x = [f"{k} CU" if k == 1 else f"{k} CUs" for k in eje_k]
+
+    max_v = max(vals) if vals else 0
+    colores = [OKABE_ITO[0] if v == max_v and v > 0 else '#7BAFD4' for v in vals]
+
+    fig, ax = plt.subplots(figsize=(9.5, 5.0))
+    bars = ax.bar(etiquetas_x, vals, color=colores, width=0.62)
+    estilar_ejes(ax, grid_axis='y')
+    ax.set_xlabel('Número de Centros Universitarios con presencia registrada')
+    ax.set_ylabel('Número de especies')
+    ax.set_ylim(0, max(vals + [1]) * 1.24)
+
+    for b in bars:
+        h = b.get_height()
+        pct = (h / total * 100) if total else 0
+        ax.text(
+            b.get_x() + b.get_width() / 2,
+            h + max(vals + [1]) * 0.025,
+            f"{int(h)}\n({pct:.1f}%)",
+            ha='center', va='bottom', fontsize=8.8, fontweight='bold', color=COLOR_INK
+        )
+
+    prom = np.mean(datos['cus_por_especie']) if datos['cus_por_especie'] else 0.0
+    moda_k = eje_k[vals.index(max_v)] if max_v > 0 else 0
+    moda_pct = (max_v / total * 100) if total else 0
+
+    agregar_titulo_y_fuente(
+        fig, ax,
+        f"La mayoría de las especies aparece en {moda_k} {'CU' if moda_k == 1 else 'CUs'} ({max_v} especies, {moda_pct:.1f}%)",
+        f"Histograma de distribución por número de campus por especie (promedio: {prom:.2f} CUs; N = {total} fichas)"
+    )
+    plt.tight_layout(rect=[0.01, 0.04, 0.99, 0.95])
+
+    ruta = os.path.join(carpeta_imgs, '04_histograma_cus_por_especie.png')
+    fig.savefig(ruta, dpi=200, bbox_inches='tight')
+    plt.close(fig)
+    return os.path.basename(ruta)
+
+
 def graficar_familias_top(datos, carpeta_imgs, top_n=12):
-    """Gráfico 4: Top N familias botánicas con mayor número de especies."""
+    """Gráfico 5: Top N familias botánicas con mayor número de especies."""
     total = datos['total_fichas']
     orden = datos['familias'].most_common()
     top = orden[:top_n]
@@ -603,14 +685,14 @@ def graficar_familias_top(datos, carpeta_imgs, top_n=12):
     )
     plt.tight_layout(rect=[0.01, 0.04, 0.99, 0.95])
 
-    ruta = os.path.join(carpeta_imgs, '04_especies_por_familia.png')
+    ruta = os.path.join(carpeta_imgs, '05_especies_por_familia.png')
     fig.savefig(ruta, dpi=200, bbox_inches='tight')
     plt.close(fig)
     return os.path.basename(ruta)
 
 
 def graficar_tipo_hojas(datos, carpeta_imgs):
-    """Gráfico 5: Especies según su tipo de hoja y persistencia foliar."""
+    """Gráfico 6: Especies según su tipo de hoja y persistencia foliar."""
     total = datos['total_fichas']
     orden_hojas = datos['tipo_hojas'].most_common()
     top = orden_hojas[:8]
@@ -642,14 +724,59 @@ def graficar_tipo_hojas(datos, carpeta_imgs):
     )
     plt.tight_layout(rect=[0.01, 0.04, 0.99, 0.95])
 
-    ruta = os.path.join(carpeta_imgs, '05_tipo_hojas.png')
+    ruta = os.path.join(carpeta_imgs, '06_tipo_hojas.png')
+    fig.savefig(ruta, dpi=200, bbox_inches='tight')
+    plt.close(fig)
+    return os.path.basename(ruta)
+
+
+def graficar_distribucion_alturas(datos, carpeta_imgs):
+    """Gráfico 7: Distribución de especies por rangos de altura máxima reportada."""
+    total_alt = len(datos['alturas_max'])
+    if total_alt == 0:
+        return None
+
+    etiquetas = [etq for etq, _ in RANGOS_ALTURA]
+    vals = [datos['rangos_altura'].get(etq, 0) for etq in etiquetas]
+    max_v = max(vals) if vals else 0
+    colores = [OKABE_ITO[0] if v == max_v and v > 0 else '#7BAFD4' for v in vals]
+
+    fig, ax = plt.subplots(figsize=(9.5, 5.0))
+    bars = ax.bar(etiquetas, vals, color=colores, width=0.58)
+    estilar_ejes(ax, grid_axis='y')
+    ax.set_xlabel('Rango de altura máxima reportada (m)')
+    ax.set_ylabel('Número de especies')
+    ax.set_ylim(0, max(vals + [1]) * 1.24)
+
+    for b in bars:
+        h = b.get_height()
+        pct = (h / total_alt * 100) if total_alt else 0
+        ax.text(
+            b.get_x() + b.get_width() / 2,
+            h + max(vals + [1]) * 0.025,
+            f"{int(h)}\n({pct:.1f}%)",
+            ha='center', va='bottom', fontsize=8.8, fontweight='bold', color=COLOR_INK
+        )
+
+    mediana = np.median(datos['alturas_max'])
+    moda_etq = etiquetas[vals.index(max_v)] if max_v > 0 else "N/A"
+    moda_pct = (max_v / total_alt * 100) if total_alt else 0
+
+    agregar_titulo_y_fuente(
+        fig, ax,
+        f"El rango '{moda_etq}' concentra más especies ({max_v}, {moda_pct:.1f}%)",
+        f"Distribución de altura máxima estimada (mediana: {mediana:.1f} m; n = {total_alt} fichas con dato)"
+    )
+    plt.tight_layout(rect=[0.01, 0.04, 0.99, 0.95])
+
+    ruta = os.path.join(carpeta_imgs, '07_distribucion_alturas.png')
     fig.savefig(ruta, dpi=200, bbox_inches='tight')
     plt.close(fig)
     return os.path.basename(ruta)
 
 
 def graficar_usos_y_rasgos(datos, carpeta_imgs):
-    """Gráfico 6: Rasgos ecológicos y usos documentados en <notas>."""
+    """Gráfico 8: Rasgos ecológicos (incluyendo ruderal/espontánea) y usos documentados en <notas>."""
     total = datos['total_fichas']
     pares = list(reversed(datos['rasgos_notas'].most_common()))
     if not pares:
@@ -657,12 +784,18 @@ def graficar_usos_y_rasgos(datos, carpeta_imgs):
 
     labels = [p[0] for p in pares]
     vals = [p[1] for p in pares]
-    colores = [
-        COLOR_NEGATIVE if 'Tóxica' in l else (OKABE_ITO[0] if v == max(vals) else '#7BAFD4')
-        for l, v in pares
-    ]
+    colores = []
+    for l, v in pares:
+        if 'Tóxica' in l:
+            colores.append(COLOR_NEGATIVE)
+        elif 'Espontánea' in l:
+            colores.append(OKABE_ITO[2])
+        elif v == max(vals):
+            colores.append(OKABE_ITO[0])
+        else:
+            colores.append('#7BAFD4')
 
-    fig, ax = plt.subplots(figsize=(9.5, max(4.2, len(pares) * 0.52)))
+    fig, ax = plt.subplots(figsize=(9.5, max(4.4, len(pares) * 0.52)))
     bars = ax.barh(labels, vals, color=colores, height=0.6)
     estilar_ejes(ax, grid_axis='x')
     ax.set_xlabel('Número de especies que lo mencionan en <notas>')
@@ -671,12 +804,12 @@ def graficar_usos_y_rasgos(datos, carpeta_imgs):
     top_r, top_rn = datos['rasgos_notas'].most_common(1)[0]
     agregar_titulo_y_fuente(
         fig, ax,
-        f"El uso '{top_r}' aparece en {top_rn} fichas ({top_rn / total * 100:.1f}%)",
-        f"Usos y características notables extraídas de <notas> (N = {total} fichas)"
+        f"El rasgo '{top_r}' aparece en {top_rn} fichas ({top_rn / total * 100:.1f}%)",
+        f"Usos y características ecológicas extraídas de <notas> (N = {total} fichas)"
     )
     plt.tight_layout(rect=[0.01, 0.04, 0.99, 0.95])
 
-    ruta = os.path.join(carpeta_imgs, '06_usos_y_rasgos.png')
+    ruta = os.path.join(carpeta_imgs, '08_usos_y_rasgos.png')
     fig.savefig(ruta, dpi=200, bbox_inches='tight')
     plt.close(fig)
     return os.path.basename(ruta)
@@ -691,8 +824,8 @@ def generar_reporte_md(datos, archivo_xml, archivo_md_salida, imgs_rel_dir):
     total = datos['total_fichas']
     fecha = datetime.now().strftime("%Y-%m-%d %H:%M")
 
-    def pct(n):
-        return f"{(n / total * 100):.1f}%" if total > 0 else "0.0%"
+    def pct(n, base=total):
+        return f"{(n / base * 100):.1f}%" if base > 0 else "0.0%"
 
     def img_md(nombre_img, alt):
         if not nombre_img:
@@ -703,10 +836,12 @@ def generar_reporte_md(datos, archivo_xml, archivo_md_salida, imgs_rel_dir):
     nativas_n = datos['nativa_exotica'].get('Nativa', 0)
     exoticas_n = datos['nativa_exotica'].get('Exótica', 0)
     prot_n = datos['proteccion_resumen'].get('Con al menos un estatus de protección', 0)
+    ruderal_n = datos['espontanea_ruderal_sec']
     cus_prom = np.mean(datos['cus_por_especie']) if datos['cus_por_especie'] else 0.0
     alt_med = np.median(datos['alturas_max']) if datos['alturas_max'] else 0.0
+    alt_min_global = min(datos['alturas_min']) if datos['alturas_min'] else 0.0
+    alt_max_global = max(datos['alturas_max']) if datos['alturas_max'] else 0.0
 
-    # Ejecutar gráficos
     carpeta_imgs = os.path.join(os.path.dirname(os.path.abspath(archivo_md_salida)), imgs_rel_dir)
     os.makedirs(carpeta_imgs, exist_ok=True)
     configurar_estilo_graficos()
@@ -714,9 +849,11 @@ def generar_reporte_md(datos, archivo_xml, archivo_md_salida, imgs_rel_dir):
     g1 = graficar_origen_y_frecuencia(datos, carpeta_imgs)
     g2 = graficar_estatus_proteccion(datos, carpeta_imgs)
     g3 = graficar_especies_por_cu(datos, carpeta_imgs)
-    g4 = graficar_familias_top(datos, carpeta_imgs)
-    g5 = graficar_tipo_hojas(datos, carpeta_imgs)
-    g6 = graficar_usos_y_rasgos(datos, carpeta_imgs)
+    g4 = graficar_histograma_cus_por_especie(datos, carpeta_imgs)
+    g5 = graficar_familias_top(datos, carpeta_imgs)
+    g6 = graficar_tipo_hojas(datos, carpeta_imgs)
+    g7 = graficar_distribucion_alturas(datos, carpeta_imgs)
+    g8 = graficar_usos_y_rasgos(datos, carpeta_imgs)
 
     lineas = [
         "# Reporte Estadístico del Catálogo de Arbolado",
@@ -734,8 +871,9 @@ def generar_reporte_md(datos, archivo_xml, archivo_md_salida, imgs_rel_dir):
         f"| Especies nativas (México / Neotrópico) | **{nativas_n}** | {pct(nativas_n)} |",
         f"| Especies exóticas / introducidas | **{exoticas_n}** | {pct(exoticas_n)} |",
         f"| Con algún estatus de protección (UICN ≠ LC/DD, NOM-059 o CITES) | **{prot_n}** | {pct(prot_n)} |",
+        f"| De crecimiento espontáneo, ruderal o en vegetación secundaria | **{ruderal_n}** | {pct(ruderal_n)} |",
         f"| Promedio de CUs metropolitanos por especie | **{cus_prom:.2f}** | Rango: 1 a {len(CUS_METROPOLITANOS)} CUs |",
-        f"| Mediana de altura máxima estimada | **{alt_med:.1f} m** | Calculado sobre {len(datos['alturas_max'])} fichas |",
+        f"| Mediana de altura máxima estimada | **{alt_med:.1f} m** | Rango global: {alt_min_global:.1f}–{alt_max_global:.1f} m ({len(datos['alturas_max'])} fichas) |",
         "",
         "## 2. Origen Biogeográfico y Frecuencia de Abundancia",
         "",
@@ -772,7 +910,7 @@ def generar_reporte_md(datos, archivo_xml, archivo_md_salida, imgs_rel_dir):
         "",
         "## 4. Distribución de Especies por Centro Universitario (CU)",
         "",
-        "Las menciones globales (`todos` y `todos excepto ...`) fueron expandidas a cada uno de los 8 Centros Universitarios metropolitanos para contabilizar la riqueza real presente en cada campus.",
+        "Las menciones globales (`todos` y `todos excepto ...`) fueron expandidas a cada uno de los 8 Centros Universitarios metropolitanos para contabilizar la riqueza real presente en cada campus y evaluar la amplitud de distribución de las especies.",
         "",
         img_md(g3, "Especies registradas por Centro Universitario"),
         "",
@@ -784,11 +922,26 @@ def generar_reporte_md(datos, archivo_xml, archivo_md_salida, imgs_rel_dir):
 
     lineas.extend([
         "",
+        "### 4.1. Histograma por número de Centros Universitarios por especie",
+        "",
+        img_md(g4, "Histograma de especies por número de Centros Universitarios"),
+        "",
+        "| Número de CUs | Especies | % del catálogo |",
+        "| :---: | :---: | :---: |",
+    ])
+    inicio_cu = 0 if datos['dist_num_cus'].get(0, 0) > 0 else 1
+    for k in range(inicio_cu, len(CUS_METROPOLITANOS) + 1):
+        cnt = datos['dist_num_cus'].get(k, 0)
+        etq_cu = f"{k} CU" if k == 1 else f"{k} CUs"
+        lineas.append(f"| {etq_cu} | {cnt} | {pct(cnt)} |")
+
+    lineas.extend([
+        "",
         "## 5. Riqueza Taxonómica por Familia Botánica",
         "",
         "El gráfico muestra las familias con mayor número de especies registradas en el catálogo tras normalizar subfamilias entre paréntesis.",
         "",
-        img_md(g4, "Especies por familia botánica"),
+        img_md(g5, "Especies por familia botánica"),
         "",
         "| Familia botánica | Especies | % del catálogo |",
         "| :--- | :---: | :---: |",
@@ -802,7 +955,7 @@ def generar_reporte_md(datos, archivo_xml, archivo_md_salida, imgs_rel_dir):
         "",
         "La clasificación foliar combina el descriptor estandarizado `<tipo_hojas>` con el análisis de persistencia (perenne frente a caducifolia) extraído de `<hojas>`.",
         "",
-        img_md(g5, "Distribución por tipo de hoja"),
+        img_md(g6, "Distribución por tipo de hoja"),
         "",
         "| Persistencia del follaje | Especies | % del catálogo |",
         "| :--- | :---: | :---: |",
@@ -812,18 +965,38 @@ def generar_reporte_md(datos, archivo_xml, archivo_md_salida, imgs_rel_dir):
 
     lineas.extend([
         "",
-        "## 7. Usos, Rasgos Ecológicos y Completitud de Datos",
+        "## 7. Distribución por Rangos de Altura",
         "",
-        "Además de los atributos principales, el análisis de `<notas>`, `<imagenes>` y `<referencias>` permite cuantificar los usos documentados y la densidad documental del catálogo.",
+        "Las especies se agrupan según la altura máxima reportada en `<altura>` para ilustrar la estructura vertical del arbolado universitario.",
         "",
     ])
-    if g6:
-        lineas.append(img_md(g6, "Usos y rasgos ecológicos en notas"))
+    if g7:
+        lineas.append(img_md(g7, "Distribución de rangos de altura máxima"))
+        lineas.append("")
+    lineas.extend([
+        "| Rango de altura máxima | Especies | % con dato |",
+        "| :--- | :---: | :---: |",
+    ])
+    base_alt = len(datos['alturas_max'])
+    for etq_r, _ in RANGOS_ALTURA:
+        cnt = datos['rangos_altura'].get(etq_r, 0)
+        lineas.append(f"| {etq_r} | {cnt} | {pct(cnt, base_alt)} |")
+
+    lineas.extend([
+        "",
+        "## 8. Usos, Rasgos Ecológicos y Completitud de Datos",
+        "",
+        "Además de los atributos principales, el análisis de `<notas>`, `<imagenes>` y `<referencias>` cuantifica los usos documentados, la presencia de especies espontáneas/ruderales/de vegetación secundaria y la densidad documental del catálogo.",
+        "",
+    ])
+    if g8:
+        lineas.append(img_md(g8, "Usos y rasgos ecológicos en notas"))
         lineas.append("")
 
     lineas.extend([
         "| Métrica complementaria | Valor |",
         "| :--- | :---: |",
+        f"| Especies espontáneas, ruderales o de vegetación secundaria | {ruderal_n} ({pct(ruderal_n)}) |",
         f"| Fichas con sinónimos taxonómicos (`<sinonimos>`) | {datos['con_sinonimos']} ({pct(datos['con_sinonimos'])}) |",
         f"| Especies con patrón fenológico de gimnospermas | {datos['fenologia_tipo'].get('Gimnospermas (polinización/dispersión)', 0)} |",
         f"| Angiospermas con floración reportada 'todo el año' | {datos['floracion_continua']} |",
