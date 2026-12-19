@@ -766,7 +766,7 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>bilobada</subtipo_hoja>
+      <subtipo_hoja>lobulada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
       <forma_hoja>bilobada</forma_hoja>
       <peciolo>si</peciolo>
@@ -864,7 +864,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>tallo suculento</suculencia>
       <particularidades_vegetativas>caudex basal globoso para almacenamiento de agua</particularidades_vegetativas>
@@ -1400,7 +1400,7 @@
       <ruderal>no</ruderal>
       <medicinal>si</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>palmatilobulada</subtipo_hoja>
+      <subtipo_hoja>lobulada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -1418,7 +1418,7 @@
       <espinas>no</espinas>
       <latex>si</latex>
       <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>tallo hueco o meduloso con cicatrices foliares prominentes</particularidades_vegetativas>
@@ -2274,9 +2274,9 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>reducida a espinas</subtipo_hoja>
+      <subtipo_hoja>rudimentarias</subtipo_hoja>
       <persistencia_hoja>NA</persistencia_hoja>
-      <forma_hoja>reducida a espinas</forma_hoja>
+      <forma_hoja>NA</forma_hoja>
       <peciolo>NA</peciolo>
       <margen_hoja>NA</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
@@ -3006,7 +3006,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
@@ -3165,7 +3165,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
@@ -3245,7 +3245,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
@@ -3403,7 +3403,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>vainas foliares dispuestas en tres planos (hábito triangular)</particularidades_vegetativas>
@@ -3483,7 +3483,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>capitel (crownshaft) liso formado por vainas foliares</particularidades_vegetativas>
@@ -3675,7 +3675,7 @@
       <floracion etiqueta_original="Floración">primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">verano</fructificacion>
     </datos_caracteristicas>
-    <notas>Árbol valorado por flores atractivas. Hojas presentan toxicidad, flores se consideran comestibles.</notas>
+    <notas>Árbol valorado por flores atractivas. Presenta aguijones en tallos. Hojas presentan toxicidad, flores se consideran comestibles.</notas>
     <imagenes>
       <imagen>
         <ruta>Erythrina_americana/EA_Hoja.jpg</ruta>
@@ -3718,7 +3718,7 @@
       <sexualidad_floral>perfectas</sexualidad_floral>
       <fruto>vaina</fruto>
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
-      <espinas>no</espinas>
+      <espinas>si</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
       <filotaxis>alternas</filotaxis>
@@ -4122,7 +4122,7 @@
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>tallo suculento</suculencia>
-      <particularidades_vegetativas>tallos acostillados fotosintéticos con espinas pareadas</particularidades_vegetativas>
+      <particularidades_vegetativas>tallos columnares acostillados fotosintéticos con espinas pareadas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Euphorbia_pulcherrima.html">
@@ -4307,12 +4307,12 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">DD (datos insuficientes)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA, CUCBA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–3 m (hasta 4 m en cultivo)</altura>
-      <hojas etiqueta_original="Hojas">simples, espatuladas a obovadas, de 0.5–3 cm de largo, caedizas, presentes cerca de los ápices en crecimiento; tallos suculentos, 3–4 angulados, con espinas apareadas en las crestas, perennes</hojas>
+      <hojas etiqueta_original="Hojas">simples, espatuladas a obovadas, de 0.5–3 cm de largo, presentes cerca de los ápices en crecimiento, tempranamente caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">ciatios rojizos, raramente producidos en cultivo.</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">rara en cultivo (primavera-otoño)</floracion>
       <fructificacion etiqueta_original="Fructificación">rara en cultivo</fructificacion>
     </datos_caracteristicas>
-    <notas>Planta suculenta columnar ampliamente cultivada como ornamental. Produce látex lechoso irritante al cortar los tallos. No se conoce en estado silvestre y posiblemente es un híbrido de origen hortícola.</notas>
+    <notas>Planta suculenta columnar, con tallos 3–4 angulados, con espinas apareadas en las crestas. Produce látex lechoso irritante al cortar los tallos. Ampliamente cultivada como ornamental. No se conoce en estado silvestre y posiblemente es un híbrido de origen hortícola.</notas>
     <imagenes>
       <imagen>
         <ruta>Euphorbia_trigona/ET_Hoja.jpg</ruta>
@@ -4343,7 +4343,7 @@
       <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>obovada a espatulada</forma_hoja>
-      <peciolo>si</peciolo>
+      <peciolo>no</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
       <largo_hoja>[0.5-3]</largo_hoja>
@@ -4357,7 +4357,7 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>si</latex>
-      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>tallo suculento</suculencia>
@@ -6325,7 +6325,7 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>palmatilobulada</subtipo_hoja>
+      <subtipo_hoja>lobulada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -6977,7 +6977,7 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
       <latex>no</latex>
-      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
@@ -7279,7 +7279,7 @@
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>reducida a espinas</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>reducida a espinas</forma_hoja>
+      <forma_hoja>rudimentaria</forma_hoja>
       <peciolo>NA</peciolo>
       <margen_hoja>NA</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
@@ -7294,7 +7294,7 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
-      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
       <filotaxis>NA</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>tallo suculento</suculencia>
@@ -7374,7 +7374,7 @@
       <espinas>si</espinas>
       <latex>si</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>tallo suculento</suculencia>
       <particularidades_vegetativas>tallo paquicaule cubierto de espinas en tríos</particularidades_vegetativas>
@@ -7453,7 +7453,7 @@
       <espinas>si</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>raíces adventicias fúlcreas (zancos) en la base del tallo</particularidades_vegetativas>
@@ -7611,7 +7611,7 @@
       <espinas>si</espinas>
       <latex>no</latex>
       <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
@@ -7690,7 +7690,7 @@
       <espinas>si</espinas>
       <latex>no</latex>
       <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
@@ -7773,7 +7773,7 @@
       <filotaxis>en fascículos</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>braquiblastos con vaina fascicular persistente en base de acículas</particularidades_vegetativas>
+      <particularidades_vegetativas>braquiblastos con vaina fascicular en base de acículas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pinus_gordoniana.html">
@@ -7853,7 +7853,7 @@
       <filotaxis>en fascículos</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>braquiblastos con vaina fascicular persistente en base de acículas</particularidades_vegetativas>
+      <particularidades_vegetativas>braquiblastos con vaina fascicular en base de acículas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pinus_maximartinezii.html">
@@ -8012,7 +8012,7 @@
       <filotaxis>en fascículos</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>braquiblastos con vaina fascicular persistente en base de acículas</particularidades_vegetativas>
+      <particularidades_vegetativas>braquiblastos con vaina fascicular en base de acículas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pithecellobium_dulce.html">
@@ -8230,7 +8230,7 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>palmatilobulada</subtipo_hoja>
+      <subtipo_hoja>lobulada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -8880,7 +8880,7 @@
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>si</espinas>
       <latex>no</latex>
-      <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
       <filotaxis>opuestas dísticas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
@@ -9181,7 +9181,7 @@
       <ruderal>si</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>palmatilobulada</subtipo_hoja>
+      <subtipo_hoja>lobulada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -9359,7 +9359,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>capitel (crownshaft) verde liso y tronco fusiforme</particularidades_vegetativas>
@@ -10073,7 +10073,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
@@ -11013,7 +11013,7 @@
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>lobulada</subtipo_hoja>
-      <persistencia_hoja>caduca</persistencia_hoja>
+      <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>lobulada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>denticulado</margen_hoja>
@@ -11030,10 +11030,10 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
-      <filotaxis>alternas</filotaxis>
+      <filotaxis>opuestas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <particularidades_vegetativas>tallos con costillas</particularidades_vegetativas>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Washingtonia_robusta.html">
@@ -11109,7 +11109,7 @@
       <espinas>si</espinas>
       <latex>no</latex>
       <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
@@ -11268,7 +11268,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
-      <filotaxis>en rosetas</filotaxis>
+      <filotaxis>en rosetas apicales</filotaxis>
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
