@@ -257,6 +257,20 @@
       <xs:element name="largo_estrobilos_fem" type="NonEmptyString"/>
       <xs:element name="espinas" type="NonEmptyString"/>
       <xs:element name="latex" type="NonEmptyString"/>
+      <xs:element name="ramificacion_tallo" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="filotaxis" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="roseta_apical" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="suculencia" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="particularidades_vegetativas" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="forma_foliolo" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="textura_enves" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="base_hoja" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="apice_hoja" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="largo_peciolo" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="espinas_pareadas" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="espinas_solitarias" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="raices_adventicias" type="NonEmptyString" minOccurs="0"/>
+      <xs:element name="madera_tallo" type="NonEmptyString" minOccurs="0"/>
     </xs:sequence>
   </xs:complexType>
 
