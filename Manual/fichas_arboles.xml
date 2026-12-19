@@ -57,7 +57,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>linear-oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[2-4] pares</foliolos_prim_numero>
@@ -77,6 +77,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>linear-oblonga</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>obtusa a mucronada</apice_hoja>
+      <largo_peciolo>[0.5-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Acer_binzayedii.html">
@@ -156,6 +165,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cordada a truncada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[4-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Acer_negundo.html">
@@ -215,7 +233,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>elíptica a ovada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>aserrado</margen_hoja>
       <foliolos_prim_numero>[3-7]</foliolos_prim_numero>
@@ -235,6 +253,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>elíptica a ovada</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[5-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Acrocarpus_fraxinifolius.html">
@@ -294,7 +321,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>ovada a ovado-oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[3-4] pares</foliolos_prim_numero>
@@ -314,6 +341,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>ovada a ovado-oblonga</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>redondeada a oblicua</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[5-12]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Albizia_lebbeck.html">
@@ -373,7 +409,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>oblonga a elíptica</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[2-4] pares</foliolos_prim_numero>
@@ -393,6 +429,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>oblonga a elíptica</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>redondeada a emarginada</apice_hoja>
+      <largo_peciolo>[3-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Annona_muricata.html">
@@ -472,6 +517,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[0.5-1.2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Araucaria_heterophylla.html">
@@ -551,6 +605,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>ramas primarias dispuestas en verticilos regulares</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Azadirachta_indica.html">
@@ -610,7 +673,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>ovada a lanceolada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>dentado o lobulado</margen_hoja>
       <foliolos_prim_numero>[8-19]</foliolos_prim_numero>
@@ -630,6 +693,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>ovada a lanceolada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[3-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Bambusa_vulgaris.html">
@@ -709,6 +781,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>culmos huecos leñosos con nudos prominentes y vainas caulinares</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[0.3-0.6]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Bauhinia_variegata.html">
@@ -788,6 +869,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cordada</base_hoja>
+      <apice_hoja>redondeada</apice_hoja>
+      <largo_peciolo>[2.5-4.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Beaucarnea_recurvata.html">
@@ -868,6 +958,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>tallo suculento</suculencia>
       <particularidades_vegetativas>caudex basal globoso para almacenamiento de agua</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>atenuada</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Bocconia_arborea.html">
@@ -947,6 +1046,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[3-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Bougainvillea_spectabilis.html">
@@ -1026,6 +1134,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>espinas axilares; hábito sarmentoso</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[1-3]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Bursera_fagaroides.html">
@@ -1085,7 +1202,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>elíptica</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>crenado</margen_hoja>
       <foliolos_prim_numero>[5-7]</foliolos_prim_numero>
@@ -1105,6 +1222,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>corteza papirácea exfoliante con exudado resinoso aromático</particularidades_vegetativas>
+      <forma_foliolo>elíptica</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>obtusa a aguda</apice_hoja>
+      <largo_peciolo>[1-3]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Byrsonima_crassifolia.html">
@@ -1184,6 +1310,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda a obtusa</apice_hoja>
+      <largo_peciolo>[0.8-2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Caesalpinia_pulcherrima.html">
@@ -1243,7 +1378,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>elíptica a oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[3-10] pares</foliolos_prim_numero>
@@ -1263,6 +1398,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>elíptica a oblonga</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>redondeada a emarginada</apice_hoja>
+      <largo_peciolo>[3-8]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Callistemon_viminalis.html">
@@ -1343,6 +1487,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>glándulas oleíferas translúcidas aromáticas en las hojas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>atenuada</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Carica_papaya.html">
@@ -1422,6 +1575,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>tallo hueco o meduloso con cicatrices foliares prominentes</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cordada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[25-100]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Caryota_mitis.html">
@@ -1481,7 +1643,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>triangular (cola de pez)</forma_hoja>
+      <forma_hoja>triangular</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>irregular</margen_hoja>
       <foliolos_prim_numero>[15-20] pares</foliolos_prim_numero>
@@ -1501,6 +1663,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>triangular (cola de pez)</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>truncada</apice_hoja>
+      <largo_peciolo>[30-90]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cascabela_thevetia.html">
@@ -1581,6 +1752,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>atenuada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[0.3-0.8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cascabela_thevetioides.html">
@@ -1661,6 +1841,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>atenuada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[0.5-1.2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Casimiroa_edulis.html">
@@ -1720,7 +1909,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>palmaticompuesta</subtipo_hoja>
       <persistencia_hoja>parcialmente caduca</persistencia_hoja>
-      <forma_hoja>elíptica</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[3-5]</foliolos_prim_numero>
@@ -1740,6 +1929,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>elíptica</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[5-12]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cassia_fistula.html">
@@ -1799,7 +1997,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>paripinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>ovada a oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[4-8] pares</foliolos_prim_numero>
@@ -1819,6 +2017,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>ovada a oblonga</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[5-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Casuarina_equisetifolia.html">
@@ -1898,6 +2105,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>ramillas verdes articuladas fotosintéticas (equisetiformes)</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cedrela_odorata.html">
@@ -1958,7 +2174,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>elíptica a lanceolada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[7-19]</foliolos_prim_numero>
@@ -1978,6 +2194,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>elíptica a lanceolada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>redondeada a oblicua</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[4-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ceiba_aesculifolia.html">
@@ -2037,7 +2262,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>palmaticompuesta</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>obovada a oblanceolada</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>dentado</margen_hoja>
       <foliolos_prim_numero>[5-7]</foliolos_prim_numero>
@@ -2057,6 +2282,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>aguijones cónicos en tronco y ramas</particularidades_vegetativas>
+      <forma_foliolo>obovada a oblanceolada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[5-15]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ceiba_pentandra.html">
@@ -2116,7 +2350,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>palmaticompuesta</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>lanceolada a obovada</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[5-9]</foliolos_prim_numero>
@@ -2136,6 +2370,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>raíces tablares (contrafuertes); aguijones cónicos en tronco joven</particularidades_vegetativas>
+      <forma_foliolo>lanceolada a obovada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[8-20]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ceiba_speciosa.html">
@@ -2196,7 +2439,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>palmaticompuesta</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>lanceolada a oblonga</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>aserrado</margen_hoja>
       <foliolos_prim_numero>[5-7]</foliolos_prim_numero>
@@ -2216,6 +2459,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>aguijones cónicos en tronco y ramas</particularidades_vegetativas>
+      <forma_foliolo>lanceolada a oblonga</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[6-15]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cereus_repandus.html">
@@ -2276,7 +2528,7 @@
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>rudimentarias</subtipo_hoja>
       <persistencia_hoja>NA</persistencia_hoja>
-      <forma_hoja>NA</forma_hoja>
+      <forma_hoja>reducida a espinas</forma_hoja>
       <peciolo>NA</peciolo>
       <margen_hoja>NA</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
@@ -2296,6 +2548,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>tallo suculento</suculencia>
       <particularidades_vegetativas>tallos columnares acostillados fotosintéticos con areolas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>NA</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>NA</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cestrum_nocturnum.html">
@@ -2375,6 +2636,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[0.8-2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Citrus_aurantium.html">
@@ -2454,6 +2724,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>pecíolo anchamente alado; glándulas oleíferas translúcidas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>obtusa a acuminada</apice_hoja>
+      <largo_peciolo>[1-3]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Citrus_limon.html">
@@ -2534,6 +2813,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>pecíolo estrechamente alado; glándulas oleíferas translúcidas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[0.8-1.5]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Citrus_reticulata.html">
@@ -2613,6 +2901,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>pecíolo estrechamente alado; glándulas oleíferas translúcidas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>obtusa a emarginada</apice_hoja>
+      <largo_peciolo>[0.8-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cnidoscolus_aconitifolius.html">
@@ -2693,6 +2990,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>tricomas urticantes y glándulas en la base de la lámina</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cordada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[10-25]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Coffea_arabica.html">
@@ -2772,6 +3078,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>estípulas interpeciolares persistentes</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[0.8-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Corymbia_citriodora.html">
@@ -2852,6 +3167,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>corteza exfoliante; glándulas oleíferas aromáticas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[1.2-2.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cupressus_sempervirens.html">
@@ -2931,6 +3255,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>obtusa</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Cycas_revoluta.html">
@@ -2990,7 +3323,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>pinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>linear</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero y revoluto</margen_hoja>
       <foliolos_prim_numero>[60-150] pares</foliolos_prim_numero>
@@ -3010,6 +3343,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>linear</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>decurrente</base_hoja>
+      <apice_hoja>mucronada</apice_hoja>
+      <largo_peciolo>[15-30]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Delonix_regia.html">
@@ -3069,7 +3411,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>oblonga a elíptica</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[10-25] pares</foliolos_prim_numero>
@@ -3089,6 +3431,104 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>oblonga a elíptica</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>obtusa a redondeada</apice_hoja>
+      <largo_peciolo>[4-12]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
+    </datos_adicionales>
+  </ficha>
+  <ficha archivo="Dracaena_fragrans.html">
+    <metadata_archivo>
+      <nombre_archivo>Dracaena_fragrans.html</nombre_archivo>
+      <titulo_documento>Dracaena fragrans</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <tipo_hojas>Hojas simples alternas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Tronco de Brasil</nombre_comun>
+      <nombre_cientifico>Dracaena fragrans</nombre_cientifico>
+      <autor_taxonomico>(L.) Ker Gawl.</autor_taxonomico>
+      <nombre_completo>Dracaena fragrans (L.) Ker Gawl.</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Asparagaceae</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Cordyline fragrans</i> (L.) Planch.</sinonimos>
+      <nombres_comunes etiqueta_original="Nombres comunes">Drácena (es), palo de agua (es), planta de maíz (es), cornstalk dracaena (en)</nombres_comunes>
+      <origen etiqueta_original="Origen">África tropical</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH, CUCEI</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">1–6 m</altura>
+      <hojas etiqueta_original="Hojas">simples lanceoladas, arqueadas, con nervaduras paralelas, alternas, perennes</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencia panícula compuesta por glomérulos, flores pequeñas blancas o rosas, frutos bayas hasta 2 cm en diametro naranja-rojizas al madurar</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">verano-otoño</floracion>
+      <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
+    </datos_caracteristicas>
+    <notas>Tallo sin ramificar o con ramificación escasa.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Dracaena_fragrans/DF_Hoja.jpg</ruta>
+        <pie_de_foto>Hojas a veces con una franja central amarillo-verdosa</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Dracaena_fragrans/DF_Corteza.jpg</ruta>
+        <pie_de_foto>El tallo leñoso de color canela</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Dracaena_fragrans/DF_Inflorescencia.jpg</ruta>
+        <pie_de_foto>Glomérulos  de flores de color crema</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Dracaena_fragrans/DF_Fruto.jpg</ruta>
+        <pie_de_foto>Frutos inmaduros</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>Gargiullo, M.R. (2008). <i>A field guide to plants od Costa Rica</i>. Oxford University Press, Oxford.</referencia>
+      <referencia>Damen, T.H.J., y Van der Burg, J. (2020). Dracaenaceae. <i>Flore du Gabon</i>, 54, 1-58.</referencia>
+    </referencias>
+    <datos_adicionales>
+      <supergrupo>Monocotiledóneas</supergrupo>
+      <ruderal>no</ruderal>
+      <medicinal>no</medicinal>
+      <tipo_hoja>simple</tipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
+      <persistencia_hoja>perenne</persistencia_hoja>
+      <forma_hoja>lanceolada</forma_hoja>
+      <peciolo>no</peciolo>
+      <margen_hoja>entero</margen_hoja>
+      <foliolos_prim_numero>NA</foliolos_prim_numero>
+      <largo_hoja>[30-100]</largo_hoja>
+      <largo_foliolo>NA</largo_foliolo>
+      <sistema_sexual>monoica</sistema_sexual>
+      <inflorescencia>panícula de glomérulos</inflorescencia>
+      <simetria_floral>actinomorfa</simetria_floral>
+      <perianto>desarrollado</perianto>
+      <sexualidad_floral>perfectas</sexualidad_floral>
+      <fruto>baya</fruto>
+      <largo_estrobilos_fem>NA</largo_estrobilos_fem>
+      <espinas>no</espinas>
+      <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Dracaena_reflexa.html">
@@ -3169,86 +3609,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
-    </datos_adicionales>
-  </ficha>
-  <ficha archivo="Dracaena_fragrans.html">
-    <metadata_archivo>
-      <nombre_archivo>Dracaena_fragrans.html</nombre_archivo>
-      <titulo_documento>Dracaena fragrans</titulo_documento>
-    </metadata_archivo>
-    <etiquetas_superiores>
-      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
-      <tipo_hojas>Hojas simples alternas</tipo_hojas>
-    </etiquetas_superiores>
-    <taxonomia>
-      <nombre_comun>Tronco de Brasil</nombre_comun>
-      <nombre_cientifico>Dracaena fragrans</nombre_cientifico>
-      <autor_taxonomico>(L.) Ker Gawl.</autor_taxonomico>
-      <nombre_completo>Dracaena fragrans (L.) Ker Gawl.</nombre_completo>
-    </taxonomia>
-    <datos_caracteristicas>
-      <familia etiqueta_original="Familia">Asparagaceae</familia>
-      <sinonimos etiqueta_original="Sinónimos"><i>Cordyline fragrans</i> (L.) Planch.</sinonimos>
-      <nombres_comunes etiqueta_original="Nombres comunes">Drácena (es), palo de agua (es), planta de maíz (es), cornstalk dracaena (en)</nombres_comunes>
-      <origen etiqueta_original="Origen">África tropical</origen>
-      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH, CUCEI</presencia_en_cus_metropolitanos>
-      <altura etiqueta_original="Altura">1–6 m</altura>
-      <hojas etiqueta_original="Hojas">simples lanceoladas, arqueadas, con nervaduras paralelas, alternas, perennes</hojas>
-      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencia panícula compuesta por glomérulos, flores pequeñas blancas o rosas, frutos bayas hasta 2 cm en diametro naranja-rojizas al madurar</estructuras_reproductivas>
-      <floracion etiqueta_original="Floración">verano-otoño</floracion>
-      <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
-    </datos_caracteristicas>
-    <notas>Tallo sin ramificar o con ramificación escasa.</notas>
-    <imagenes>
-      <imagen>
-        <ruta>Dracaena_fragrans/DF_Hoja.jpg</ruta>
-        <pie_de_foto>Hojas a veces con una franja central amarillo-verdosa</pie_de_foto>
-      </imagen>
-      <imagen>
-        <ruta>Dracaena_fragrans/DF_Corteza.jpg</ruta>
-        <pie_de_foto>El tallo leñoso de color canela</pie_de_foto>
-      </imagen>
-      <imagen>
-        <ruta>Dracaena_fragrans/DF_Inflorescencia.jpg</ruta>
-        <pie_de_foto>Glomérulos  de flores de color crema</pie_de_foto>
-      </imagen>
-      <imagen>
-        <ruta>Dracaena_fragrans/DF_Fruto.jpg</ruta>
-        <pie_de_foto>Frutos inmaduros</pie_de_foto>
-      </imagen>
-    </imagenes>
-    <referencias>
-      <referencia>Gargiullo, M.R. (2008). <i>A field guide to plants od Costa Rica</i>. Oxford University Press, Oxford.</referencia>
-      <referencia>Damen, T.H.J., y Van der Burg, J. (2020). Dracaenaceae. <i>Flore du Gabon</i>, 54, 1-58.</referencia>
-    </referencias>
-    <datos_adicionales>
-      <supergrupo>Monocotiledóneas</supergrupo>
-      <ruderal>no</ruderal>
-      <medicinal>no</medicinal>
-      <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>NA</subtipo_hoja>
-      <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>lanceolada</forma_hoja>
-      <peciolo>no</peciolo>
-      <margen_hoja>entero</margen_hoja>
-      <foliolos_prim_numero>NA</foliolos_prim_numero>
-      <largo_hoja>[30-100]</largo_hoja>
-      <largo_foliolo>NA</largo_foliolo>
-      <sistema_sexual>monoica</sistema_sexual>
-      <inflorescencia>panícula de glomérulos</inflorescencia>
-      <simetria_floral>actinomorfa</simetria_floral>
-      <perianto>desarrollado</perianto>
-      <sexualidad_floral>perfectas</sexualidad_floral>
-      <fruto>baya</fruto>
-      <largo_estrobilos_fem>NA</largo_estrobilos_fem>
-      <espinas>no</espinas>
-      <latex>no</latex>
-      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
-      <filotaxis>en rosetas apicales</filotaxis>
-      <roseta_apical>si</roseta_apical>
-      <suculencia>no</suculencia>
-      <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Duranta_erecta.html">
@@ -3328,6 +3697,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda a obtusa</apice_hoja>
+      <largo_peciolo>[0.5-1.2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Dypsis_decaryi.html">
@@ -3387,7 +3765,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>pinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>linear</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[40-80] pares</foliolos_prim_numero>
@@ -3407,6 +3785,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>vainas foliares dispuestas en tres planos (hábito triangular)</particularidades_vegetativas>
+      <forma_foliolo>linear</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[30-60]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Dypsis_lutescens.html">
@@ -3467,7 +3854,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>pinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>linear</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[40-60] pares</foliolos_prim_numero>
@@ -3487,6 +3874,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>capitel (crownshaft) liso formado por vainas foliares</particularidades_vegetativas>
+      <forma_foliolo>linear</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[30-60]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ehretia_tinifolia.html">
@@ -3566,6 +3962,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>obtusa a aguda</base_hoja>
+      <apice_hoja>obtusa a redondeada</apice_hoja>
+      <largo_peciolo>[0.5-1.2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Enterolobium_cyclocarpum.html">
@@ -3625,7 +4030,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>linear-oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[4-15] pares</foliolos_prim_numero>
@@ -3645,6 +4050,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>linear-oblonga</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>aguda a mucronada</apice_hoja>
+      <largo_peciolo>[3-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Erythrina_americana.html">
@@ -3705,7 +4119,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>trifoliolada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>rómbico-ovada</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>3</foliolos_prim_numero>
@@ -3725,6 +4139,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>aguijones en tallos; pulvínulos en la base de los folíolos</particularidades_vegetativas>
+      <forma_foliolo>rómbico-ovada</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada a truncada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[6-15]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Erythrina_crista-galli.html">
@@ -3785,7 +4208,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>trifoliolada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>ovada a elíptica</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>3</foliolos_prim_numero>
@@ -3805,6 +4228,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>aguijones en tallos y pecíolos; pulvínulos en base de folíolos</particularidades_vegetativas>
+      <forma_foliolo>ovada a elíptica</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>aguda a obtusa</apice_hoja>
+      <largo_peciolo>[6-15]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Eucalyptus_camaldulensis.html">
@@ -3884,6 +4316,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>corteza exfoliante; glándulas oleíferas aromáticas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[1.2-2.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Eugenia_uniflora.html">
@@ -3964,6 +4405,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>glándulas oleíferas translúcidas aromáticas en las hojas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>redondeada a cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[0.2-0.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Euphorbia_cotinifolia.html">
@@ -4043,6 +4493,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>redondeada a truncada</base_hoja>
+      <apice_hoja>obtusa a redondeada</apice_hoja>
+      <largo_peciolo>[2-6]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
     <ficha archivo="Euphorbia_ingens.html">
@@ -4123,6 +4582,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>tallo suculento</suculencia>
       <particularidades_vegetativas>tallos columnares acostillados fotosintéticos con espinas pareadas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>obtusa</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>si</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Euphorbia_pulcherrima.html">
@@ -4202,6 +4670,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada a truncada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[2-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Euphorbia_tirucalli.html">
@@ -4282,6 +4759,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>tallo suculento</suculencia>
       <particularidades_vegetativas>ramillas cilíndricas verdes fotosintéticas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Euphorbia_trigona.html">
@@ -4362,6 +4848,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>tallo suculento</suculencia>
       <particularidades_vegetativas>tallos triangulares acostillados fotosintéticos con espinas pareadas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>obtusa a emarginada</apice_hoja>
+      <largo_peciolo>[0.1-0.3]</largo_peciolo>
+      <espinas_pareadas>si</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Eysenhardtia_polystachya.html">
@@ -4421,7 +4916,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[10-25] pares</foliolos_prim_numero>
@@ -4441,6 +4936,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>oblonga</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>obtusa a redondeada</base_hoja>
+      <apice_hoja>obtusa a emarginada</apice_hoja>
+      <largo_peciolo>[0.5-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Feijoa_sellowiana.html">
@@ -4521,6 +5025,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>corteza exfoliante; envés foliar blanco-tomentoso</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>obtusa a redondeada</apice_hoja>
+      <largo_peciolo>[0.4-0.8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_benjamina.html">
@@ -4600,6 +5113,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias aéreas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada a caudada</apice_hoja>
+      <largo_peciolo>[1-2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_carica.html">
@@ -4679,6 +5201,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); cicatrices nodales anulares</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cordada</base_hoja>
+      <apice_hoja>obtusa</apice_hoja>
+      <largo_peciolo>[3-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_elastica.html">
@@ -4758,6 +5289,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias aéreas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[2-5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_lyrata.html">
@@ -4838,6 +5378,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales)</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cordada a auriculada</base_hoja>
+      <apice_hoja>obtusa a redondeada</apice_hoja>
+      <largo_peciolo>[2-6]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_microcarpa.html">
@@ -4918,6 +5467,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias aéreas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>obtusa a acuminada</apice_hoja>
+      <largo_peciolo>[0.6-1.8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_pertusa.html">
@@ -4998,6 +5556,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales)</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[1-2.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ficus_petiolaris.html">
@@ -5077,6 +5644,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias sobre rocas; tallo engrosado basal</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cordada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[3-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Fraxinus_uhdei.html">
@@ -5136,7 +5712,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>lanceolada a ovada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>serrulado</margen_hoja>
       <foliolos_prim_numero>[5-9]</foliolos_prim_numero>
@@ -5156,6 +5732,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>lanceolada a ovada</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[3-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Grevillea_robusta.html">
@@ -5215,7 +5800,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>pinnada o pinnatífida</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>pinnatífida (lóbulos oblongos)</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero o lobado</margen_hoja>
       <foliolos_prim_numero>[11-24]</foliolos_prim_numero>
@@ -5235,6 +5820,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>pinnatífida (lóbulos oblongos)</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>atenuada</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>[3-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Guazuma_ulmifolia.html">
@@ -5315,6 +5909,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cordada a oblicua</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[0.8-2.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Heptapleurum_actinophyllum.html">
@@ -5375,7 +5978,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>palmaticompuesta</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>oblongo-elíptica</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[7-16]</foliolos_prim_numero>
@@ -5395,6 +5998,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>oblongo-elíptica</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[15-45]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Heptapleurum_arboricola.html">
@@ -5455,7 +6067,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>palmaticompuesta</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>obovado-oblonga a elíptica</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[5-9]</foliolos_prim_numero>
@@ -5475,6 +6087,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>obovado-oblonga a elíptica</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>obtusa a acuminada</apice_hoja>
+      <largo_peciolo>[10-25]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Hesperocyparis_lusitanica.html">
@@ -5555,6 +6176,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Hibiscus_rosa-sinensis.html">
@@ -5634,6 +6264,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[1.5-4]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Hura_polyandra.html">
@@ -5713,6 +6352,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>aguijones cónicos densos en el tronco</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cordada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[8-20]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
     <ficha archivo="Hyptis_albida.html">
@@ -5793,6 +6441,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>tallos cuadrangulares; follaje densamente blanco-tomentoso aromático</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>aguda a obtusa</apice_hoja>
+      <largo_peciolo>[0.5-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Jacaranda_mimosifolia.html">
@@ -5852,7 +6509,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>elíptico-oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[10-20] pares</foliolos_prim_numero>
@@ -5872,6 +6529,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>elíptico-oblonga</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[3-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Kalanchoe_beharensis.html">
@@ -5951,6 +6617,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>hojas suculentas</suculencia>
       <particularidades_vegetativas>follaje densamente pubescente aterciopelado con tricomas estrellados</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cuneada a truncada</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>[3-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Koelreuteria_elegans.html">
@@ -6011,7 +6686,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>oblongo-ovada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero o aserrado</margen_hoja>
       <foliolos_prim_numero>[5-13]</foliolos_prim_numero>
@@ -6031,6 +6706,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>oblongo-ovada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>acuminada a caudada</apice_hoja>
+      <largo_peciolo>[4-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Lagerstroemia_indica.html">
@@ -6110,6 +6794,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>corteza lisa exfoliante en placas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>obtusa a emarginada</apice_hoja>
+      <largo_peciolo>[0.2-0.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Leucaena_esculenta.html">
@@ -6169,7 +6862,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>linear</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[20-40] pares</foliolos_prim_numero>
@@ -6189,6 +6882,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>linear</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>[2-5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ligustrum_lucidum.html">
@@ -6268,6 +6970,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[1-2.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Liquidambar_styraciflua.html">
@@ -6347,6 +7058,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>crestas suberosas frecuentes en ramillas; yemas con escamas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>truncada a cordada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[5-12]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Lysiloma_acapulcense.html">
@@ -6407,7 +7127,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>linear-oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[8-17] pares</foliolos_prim_numero>
@@ -6427,6 +7147,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>linear-oblonga</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>obtusa a aguda</apice_hoja>
+      <largo_peciolo>[2-5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Macadamia_ternifolia.html">
@@ -6506,6 +7235,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>[0.5-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Magnolia_grandiflora.html">
@@ -6585,6 +7323,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>yemas apicales cónicas con estípulas envolventes; cicatriz anular nodal</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>obtusa a aguda</apice_hoja>
+      <largo_peciolo>[1.5-4]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Magnolia_pugana.html">
@@ -6664,6 +7411,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>yemas apicales cónicas con estípulas envolventes; cicatriz anular nodal</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[1.2-2.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Mangifera_indica.html">
@@ -6743,6 +7499,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[2-6]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Melia_azedarach.html">
@@ -6802,7 +7567,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada a tripinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>ovada, elíptica o lanceolada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>aserrado</margen_hoja>
       <foliolos_prim_numero>[3-7] pares</foliolos_prim_numero>
@@ -6822,6 +7587,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>ovada, elíptica o lanceolada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a oblicua</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[3-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Moringa_oleifera.html">
@@ -6882,7 +7656,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>tripinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>elíptica a obovada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[4-6] pares</foliolos_prim_numero>
@@ -6902,6 +7676,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>elíptica a obovada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>redondeada a emarginada</apice_hoja>
+      <largo_peciolo>[4-12]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Musa_paradisiaca.html">
@@ -6982,6 +7765,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>pseudotallo formado por vainas foliares superpuestas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>obtusa</apice_hoja>
+      <largo_peciolo>[30-80]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Neltuma_laevigata.html">
@@ -7042,7 +7834,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>linear-oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[1-2] pares</foliolos_prim_numero>
@@ -7062,6 +7854,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>estípulas espinescentes pareadas en los nudos</particularidades_vegetativas>
+      <forma_foliolo>linear-oblonga</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>obtusa a mucronada</apice_hoja>
+      <largo_peciolo>[1.5-5]</largo_peciolo>
+      <espinas_pareadas>si</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Nerium_oleander.html">
@@ -7141,6 +7942,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[0.5-1]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Nicotiana_glauca.html">
@@ -7220,6 +8030,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>[3-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Opuntia_ficus-indica.html">
@@ -7279,7 +8098,7 @@
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>reducida a espinas</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>rudimentaria</forma_hoja>
+      <forma_hoja>reducida a espinas</forma_hoja>
       <peciolo>NA</peciolo>
       <margen_hoja>NA</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
@@ -7299,6 +8118,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>tallo suculento</suculencia>
       <particularidades_vegetativas>tallos articulados en cladodios fotosintéticos con areolas y gloquidios</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>NA</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>NA</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pachypodium_lamerei.html">
@@ -7378,6 +8206,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>tallo suculento</suculencia>
       <particularidades_vegetativas>tallo paquicaule cubierto de espinas en tríos</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>atenuada</base_hoja>
+      <apice_hoja>aguda a obtusa</apice_hoja>
+      <largo_peciolo>[1-3]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pandanus_utilis.html">
@@ -7457,6 +8294,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>raíces adventicias fúlcreas (zancos) en la base del tallo</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Persea_americana.html">
@@ -7536,6 +8382,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[2-5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Phoenix_canariensis.html">
@@ -7595,7 +8450,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>pinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>linear</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[80-100] pares</foliolos_prim_numero>
@@ -7615,6 +8470,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>linear</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[40-100]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Phoenix_roebelenii.html">
@@ -7674,7 +8538,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>pinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>linear</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[50-100] pares</foliolos_prim_numero>
@@ -7694,6 +8558,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>linear</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[15-35]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pinus_devoniana.html">
@@ -7774,6 +8647,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>braquiblastos con vaina fascicular en base de acículas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pinus_gordoniana.html">
@@ -7854,6 +8736,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>braquiblastos con vaina fascicular en base de acículas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pinus_maximartinezii.html">
@@ -7934,6 +8825,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>braquiblastos con vaina fascicular en base de acículas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pinus_oocarpa.html">
@@ -8013,6 +8913,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>braquiblastos con vaina fascicular en base de acículas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pithecellobium_dulce.html">
@@ -8072,7 +8981,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bigeminada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>elíptica a obovada</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>2</foliolos_prim_numero>
@@ -8092,6 +9001,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>estípulas espinescentes pareadas en los nudos</particularidades_vegetativas>
+      <forma_foliolo>elíptica a obovada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>obtusa a emarginada</apice_hoja>
+      <largo_peciolo>[1-4]</largo_peciolo>
+      <espinas_pareadas>si</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pittosporum_tobira.html">
@@ -8172,6 +9090,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>atenuada</base_hoja>
+      <apice_hoja>redondeada a emarginada</apice_hoja>
+      <largo_peciolo>[0.6-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Platanus_mexicana.html">
@@ -8252,6 +9179,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>yemas ocultas en base del pecíolo; estípulas envolventes; corteza exfoliante</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cordada a truncada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[3-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Platycladus_orientalis.html">
@@ -8331,6 +9267,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>obtusa</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Plumeria_rubra.html">
@@ -8410,6 +9355,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>posible</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>atenuada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[3-7]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Prunus_serotina.html">
@@ -8489,6 +9443,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[1-2.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Pseudobombax_ellipticum.html">
@@ -8548,7 +9511,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>palmaticompuesta</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>obovada a elíptica</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[5-7]</foliolos_prim_numero>
@@ -8568,6 +9531,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>obovada a elíptica</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>redondeada a emarginada</apice_hoja>
+      <largo_peciolo>[10-25]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Psidium_cattleyanum.html">
@@ -8647,6 +9619,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>corteza lisa exfoliante; glándulas oleíferas aromáticas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda a obtusa</apice_hoja>
+      <largo_peciolo>[0.4-1]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Psidium_guajava.html">
@@ -8726,6 +9707,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>corteza lisa exfoliante; ramillas cuadrangulares; glándulas oleíferas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>redondeada a cuneada</base_hoja>
+      <apice_hoja>aguda a obtusa</apice_hoja>
+      <largo_peciolo>[0.5-1]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Psidium_oligospermum.html">
@@ -8806,6 +9796,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>corteza lisa exfoliante; glándulas oleíferas aromáticas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada a decurrente</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[0.2-0.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Punica_granatum.html">
@@ -8885,6 +9884,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>obtusa a aguda</apice_hoja>
+      <largo_peciolo>[0.2-0.8]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Quercus_fusiformis.html">
@@ -8965,6 +9973,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>redondeada a cuneada</base_hoja>
+      <apice_hoja>obtusa a redondeada</apice_hoja>
+      <largo_peciolo>[0.4-1.2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Quercus_insignis.html">
@@ -9044,6 +10061,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>obtusa a cordada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[0.8-2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Rhaphiolepis_bibas.html">
@@ -9124,6 +10150,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[0.6-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Ricinus_communis.html">
@@ -9203,6 +10238,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>peltada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[10-35]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Roseodendron_donnell-smithii.html">
@@ -9263,7 +10307,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>palmaticompuesta</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>elíptica a oblonga</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>5</foliolos_prim_numero>
@@ -9283,6 +10327,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>elíptica a oblonga</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>redondeada a subcordada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[10-25]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Roystonea_regia.html">
@@ -9343,7 +10396,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>pinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>linear</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[100-150] pares</foliolos_prim_numero>
@@ -9363,6 +10416,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>capitel (crownshaft) verde liso y tronco fusiforme</particularidades_vegetativas>
+      <forma_foliolo>linear</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[30-60]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Salix_bonplandiana.html">
@@ -9442,6 +10504,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[0.5-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Schinus_molle.html">
@@ -9501,7 +10572,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>linear-lanceolada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero a aserrado</margen_hoja>
       <foliolos_prim_numero>[19-41]</foliolos_prim_numero>
@@ -9521,6 +10592,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>exudado resinoso aromático en hojas y tallos</particularidades_vegetativas>
+      <forma_foliolo>linear-lanceolada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[2-6]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Schinus_terebinthifolia.html">
@@ -9580,9 +10660,9 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>elíptica a ovada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
-      <margen_hoja>entero</margen_hoja>
+      <margen_hoja>crenado, aserrado o entero</margen_hoja>
       <foliolos_prim_numero>[3-15]</foliolos_prim_numero>
       <largo_hoja>[8-15]</largo_hoja>
       <largo_foliolo>[2-6]</largo_foliolo>
@@ -9594,12 +10674,21 @@
       <fruto>drupa</fruto>
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
-      <latex>si</latex>
+      <latex>no</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>raquis foliar ligeramente alado; exudado resinoso aromático</particularidades_vegetativas>
+      <forma_foliolo>elíptica a ovada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda a obtusa</apice_hoja>
+      <largo_peciolo>[2-5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Simarouba_amara.html">
@@ -9660,11 +10749,11 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>lanceolada a oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[9-19]</foliolos_prim_numero>
-      <largo_hoja>[10-60]</largo_hoja>
+      <largo_hoja>[10-40]</largo_hoja>
       <largo_foliolo>[2.5-15]</largo_foliolo>
       <sistema_sexual>dioica</sistema_sexual>
       <inflorescencia>panículas</inflorescencia>
@@ -9680,6 +10769,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>lanceolada a oblonga</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>redondeada a emarginada</apice_hoja>
+      <largo_peciolo>[4-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Solanum_erianthum.html">
@@ -9759,6 +10857,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[2-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Solanum_ferrugineum.html">
@@ -9839,6 +10946,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>truncada a cordada</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>[2-6]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Spathodea_campanulata.html">
@@ -9898,7 +11014,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>elíptica a ovada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[9-19]</foliolos_prim_numero>
@@ -9918,6 +11034,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>elíptica a ovada</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>redondeada a oblicua</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[5-12]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Swietenia_humilis.html">
@@ -9977,7 +11102,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>paripinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>ovada a lanceolada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[4-5] pares</foliolos_prim_numero>
@@ -9997,6 +11122,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>ovada a lanceolada</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>redondeada a oblicua</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[3-8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Syagrus_romanzoffiana.html">
@@ -10057,7 +11191,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>pinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>linear</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[150-250] pares</foliolos_prim_numero>
@@ -10077,6 +11211,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>linear</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[40-80]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Syzygium_jambos.html">
@@ -10157,6 +11300,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>glándulas oleíferas translúcidas aromáticas en las hojas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[0.5-1.2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Syzygium_paniculatum.html">
@@ -10237,6 +11389,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>glándulas oleíferas translúcidas aromáticas en las hojas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[0.3-0.8]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Tabebuia_rosea.html">
@@ -10296,7 +11457,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>palmaticompuesta</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>elíptica a elíptico-oblonga</forma_hoja>
+      <forma_hoja>redondeada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[5-7]</foliolos_prim_numero>
@@ -10316,6 +11477,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>elíptica a elíptico-oblonga</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[6-20]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Tabernaemontana_divaricata.html">
@@ -10396,6 +11566,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[0.5-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Talipariti_tiliaceum.html">
@@ -10476,6 +11655,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cordada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[4-12]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Tamarindus_indica.html">
@@ -10535,7 +11723,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>paripinnada</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[10-20] pares</foliolos_prim_numero>
@@ -10555,6 +11743,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>oblonga</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>redondeada a emarginada</apice_hoja>
+      <largo_peciolo>[0.5-1.5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Taxodium_mucronatum.html">
@@ -10634,6 +11831,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>ramillas laterales deciduas; contrafuertes basales y neumatóforos en suelos húmedos</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>NA</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Tecoma_stans.html">
@@ -10694,7 +11900,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>lanceolada</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>aserrado</margen_hoja>
       <foliolos_prim_numero>[3-7]</foliolos_prim_numero>
@@ -10714,6 +11920,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>lanceolada</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[2-6]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Terminalia_buceras.html">
@@ -10794,6 +12009,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>ramificación simpodial en pisos (tipo Terminalia); espinas en ramas jóvenes</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>obtusa a redondeada</apice_hoja>
+      <largo_peciolo>[0.2-1.2]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>si</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Vachellia_farnesiana.html">
@@ -10854,7 +12078,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>linear-oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[2-7] pares</foliolos_prim_numero>
@@ -10874,6 +12098,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>estípulas espinescentes pareadas en los nudos</particularidades_vegetativas>
+      <forma_foliolo>linear-oblonga</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>obtusa a aguda</apice_hoja>
+      <largo_peciolo>[0.5-1.5]</largo_peciolo>
+      <espinas_pareadas>si</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Vachellia_pennatula.html">
@@ -10934,7 +12167,7 @@
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>bipinnada</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>linear-oblonga</forma_hoja>
+      <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>[25-30] pares</foliolos_prim_numero>
@@ -10954,6 +12187,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>estípulas espinescentes pareadas en los nudos</particularidades_vegetativas>
+      <forma_foliolo>linear-oblonga</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>oblicua</base_hoja>
+      <apice_hoja>obtusa</apice_hoja>
+      <largo_peciolo>[1-3]</largo_peciolo>
+      <espinas_pareadas>si</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
     <ficha archivo="Verbesina_fastigiata.html">
@@ -11034,6 +12276,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>tallos con costillas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>decurrente</base_hoja>
+      <apice_hoja>aguda a acuminada</apice_hoja>
+      <largo_peciolo>[2-6]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Washingtonia_robusta.html">
@@ -11113,6 +12364,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[100-150]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Wigandia_urens.html">
@@ -11193,6 +12453,15 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>tricomas urticantes en tallos y hojas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>tomentosa</textura_enves>
+      <base_hoja>cordada</base_hoja>
+      <apice_hoja>obtusa a aguda</apice_hoja>
+      <largo_peciolo>[2.5-10]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
   <ficha archivo="Yucca_gigantea.html">
@@ -11272,6 +12541,15 @@
       <roseta_apical>si</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>NA</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
     </datos_adicionales>
   </ficha>
 </fichas_arboles>
