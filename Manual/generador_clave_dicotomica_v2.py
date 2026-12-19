@@ -284,6 +284,26 @@ def construir_matriz_desde_xml(xml_path):
             fila["corteza_exfoliante"] = "si"
         else:
             fila["corteza_exfoliante"] = "no"
+            
+        # Carácter binario derivado: hojas_diminutas (largo_hoja < 2.5 cm o reducida)
+        sub_norm = normalizar_ascii(fila["subtipo_hoja"])
+        r_largo = parsear_rango_numerico(fila["largo_hoja"], multiplicar_pares=False)
+        if "reducid" in sub_norm or "rudiment" in sub_norm:
+            fila["hojas_diminutas"] = "si"
+        elif fila["largo_hoja"] == "DD":
+            fila["hojas_diminutas"] = "DD"
+        elif r_largo is not None and r_largo[1] < 2.5:
+            fila["hojas_diminutas"] = "si"
+        else:
+            fila["hojas_diminutas"] = "no"
+
+        # Carácter binario derivado: hojas_gigantes (largo_hoja > 50 cm)
+        if fila["largo_hoja"] == "DD":
+            fila["hojas_gigantes"] = "DD"
+        elif r_largo is not None and r_largo[1] > 50.0:
+            fila["hojas_gigantes"] = "si"
+        else:
+            fila["hojas_gigantes"] = "no"
         
         # Descomposición de caracteres multi-estado
         for campo in CAMPOS_MULTIESTADO_CONJ:
@@ -315,7 +335,7 @@ def exportar_matriz_csv(matriz, ruta_csv):
         "suculencia", "filotaxis", "roseta_apical", "costillas_tallo",
         "forma_hoja", "margen_hoja", "persistencia_hoja", "peciolo",
         "espinas", "yemas_conicas", "latex", "corteza_exfoliante",
-        "glandulas_oliferas",
+        "glandulas_oliferas", "hojas_diminutas", "hojas_gigantes",
         "particularidades_vegetativas",
         "foliolos_prim_numero", "largo_hoja", "largo_foliolo",
         "largo_estrobilos_fem", "fruto", "inflorescencia",
@@ -365,6 +385,8 @@ CRITERIOS_PRIORIDAD = [
     (2, "cat", "tallo_monocaule", "Planta monocaule"),
     (3, "cat", "espinas", "Presencia de espinas"),
     (4, "cat", "roseta_apical", "Presencia de roseta apical"),
+    (7, "cat", "hojas_diminutas", "Hojas diminutas (< 2.5 cm o reducidas)"),
+    (5, "cat", "hojas_gigantes", "Hojas gigantes (> 50 cm)"),
     (4, "cat", "filotaxis", "Filotaxis (disposición foliar)"),
     (4, "cat", "costillas_tallo", "Presencia de costillas"),
     (5, "multi", "subtipo_hoja", "Morfología foliar"),
@@ -451,6 +473,10 @@ def _describir_estado_cat(campo, estado):
         return "Corteza exfoliante" if estado == "si" else "Corteza no exfoliante"
     if campo == "glandulas_oliferas":
         return "Glandulas oliferas translucidas sobre las hojas" if estado == "si" else "Sin glandulas oliferas translucidas sobre las hojas"
+    if campo == "hojas_gigantes":
+        return "Hojas muy grandes (> 50 cm de largo)" if estado == "si" else "Hojas no muy grandes (≤ 50 cm de largo)"
+    if campo == "hojas_diminutas":
+        return "Hojas diminutas (< 2.5 cm o reducidas)" if estado == "si" else "Hojas no diminutas o reducidas (≥ 2.5 cm de largo)"
     if campo == "subtipo_hoja":
         if estado == "NA":
             return "Hojas simples con lámina ordinaria"
