@@ -638,7 +638,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–20 m</altura>
-      <hojas etiqueta_original="Hojas">compuestas imparipinnadas, con 8–19 foliolos lanceolados, margen dentado o lobulado, alternas, caducas</hojas>
+      <hojas etiqueta_original="Hojas">compuestas imparipinnadas, con 8–19 foliolos lanceolados, margen dentado o lobulado, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias paniculadas axilares, flores blancas, pequeñas, fruto drupa elipsoide</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">invierno-primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
@@ -788,7 +788,7 @@
       <largo_peciolo>[0.3-0.6]</largo_peciolo>
       <espinas_pareadas>NA</espinas_pareadas>
       <espinas_solitarias>NA</espinas_solitarias>
-      <raices_adventicias>si</raices_adventicias>
+      <raices_adventicias>no</raices_adventicias>
       <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
@@ -847,7 +847,7 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>lobulada</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
       <forma_hoja>bilobada</forma_hoja>
       <peciolo>si</peciolo>
@@ -936,7 +936,7 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>lineal</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>linear</forma_hoja>
       <peciolo>no</peciolo>
@@ -1024,7 +1024,7 @@
       <ruderal>no</ruderal>
       <medicinal>si</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>lobulada</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>lobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -1553,7 +1553,7 @@
       <ruderal>no</ruderal>
       <medicinal>si</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>lobulada</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -1842,7 +1842,7 @@
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
       <forma_foliolo>NA</forma_foliolo>
-      <textura_enves>tomentosa</textura_enves>
+      <textura_enves>glabra</textura_enves>
       <base_hoja>atenuada</base_hoja>
       <apice_hoja>aguda a acuminada</apice_hoja>
       <largo_peciolo>[0.5-1.2]</largo_peciolo>
@@ -2526,7 +2526,7 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>rudimentarias</subtipo_hoja>
+      <subtipo_hoja>rudimentaria</subtipo_hoja>
       <persistencia_hoja>NA</persistencia_hoja>
       <forma_hoja>reducida a espinas</forma_hoja>
       <peciolo>NA</peciolo>
@@ -2968,7 +2968,7 @@
       <ruderal>no</ruderal>
       <medicinal>si</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>lobulada</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -4178,7 +4178,7 @@
       <floracion etiqueta_original="Floración">primavera-verano</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
     </datos_caracteristicas>
-    <notas>Árbol ornamental ampliamente cultivado en regiones tropicales y subtropicales por sus vistosas flores rojas.</notas>
+    <notas>Árbol ornamental ampliamente cultivado en regiones tropicales y subtropicales por sus vistosas flores rojas. Puede presentar aguijones sobre las ramas jóvenes.</notas>
     <imagenes>
       <imagen>
         <ruta>Erythrina_crista-galli/EC_Hoja.jpg</ruta>
@@ -4423,7 +4423,7 @@
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
-      <tipo_hojas>Hojas simples alternas</tipo_hojas>
+      <tipo_hojas>Hojas simples verticiladas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Lechero rojo</nombre_comun>
@@ -4438,7 +4438,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–5 m</altura>
-      <hojas etiqueta_original="Hojas">simples, ovadas a elípticas, de color rojo purpúreo, margen entero, alternas, perennes</hojas>
+      <hojas etiqueta_original="Hojas">simples, ovadas a elípticas, de color rojo purpúreo, margen entero, en verticilos de tres hojas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en forma ciatios pequeños, con glándulas nectaríferas, flores unisexuales reducidas, fruto una cápsula trilobulada</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">verano</floracion>
       <fructificacion etiqueta_original="Fructificación">verano a otoño</fructificacion>
@@ -4827,7 +4827,7 @@
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>NA</subtipo_hoja>
-      <persistencia_hoja>perenne</persistencia_hoja>
+      <persistencia_hoja>caduca</persistencia_hoja>
       <forma_hoja>obovada a espatulada</forma_hoja>
       <peciolo>no</peciolo>
       <margen_hoja>entero</margen_hoja>
@@ -4852,7 +4852,7 @@
       <textura_enves>glabra</textura_enves>
       <base_hoja>cuneada</base_hoja>
       <apice_hoja>obtusa a emarginada</apice_hoja>
-      <largo_peciolo>[0.1-0.3]</largo_peciolo>
+      <largo_peciolo>NA</largo_peciolo>
       <espinas_pareadas>si</espinas_pareadas>
       <espinas_solitarias>no</espinas_solitarias>
       <raices_adventicias>no</raices_adventicias>
@@ -5179,7 +5179,7 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>lobulada</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -6121,7 +6121,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">20–30 m de altura, con fuste recto y copa cónica</altura>
-      <hojas etiqueta_original="Hojas">escuamiformes, pequeñas, verde-azuladas, perennes</hojas>
+      <hojas etiqueta_original="Hojas">escuamiformes, pequeñas, verde-azuladas, decusadas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">conos de semillas globosos leñosos, formados por escamas que en la madurez se sparan; conos polínicos pequeños, terminales, especie monoica</estructuras_reproductivas>
       <polinizacion etiqueta_original="Polinización">invierno-primavera</polinizacion>
       <dispersion_de_semillas etiqueta_original="Dispersión de semillas">otoño-invierno</dispersion_de_semillas>
@@ -7036,7 +7036,7 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>lobulada</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -7231,7 +7231,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
-      <filotaxis>alternas</filotaxis>
+      <filotaxis>verticiladas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
@@ -7449,7 +7449,7 @@
       <floracion etiqueta_original="Floración">primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">verano</fructificacion>
     </datos_caracteristicas>
-    <notas>Árbol frutal de gran importancia económica y cultural en regiones tropicales. Especie con latex que se torna negra al exponerse al aire. En algunas personas los compuestos de la cáscara o savia pueden causar alergias.</notas>
+    <notas>Árbol frutal de gran importancia económica y cultural en regiones tropicales. Especie con resina que se torna negra al exponerse al aire. En algunas personas los compuestos de la cáscara o savia pueden causar alergias.</notas>
     <imagenes>
       <imagen>
         <ruta>Mangifera_indica/MI_Hoja.jpg</ruta>
@@ -7493,7 +7493,7 @@
       <fruto>drupa</fruto>
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
       <espinas>no</espinas>
-      <latex>si</latex>
+      <latex>no</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
@@ -7744,7 +7744,7 @@
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>NA</subtipo_hoja>
-      <persistencia_hoja>perenne</persistencia_hoja>
+      <persistencia_hoja>caduca</persistencia_hoja>
       <forma_hoja>oblonga</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
@@ -7872,7 +7872,7 @@
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
-      <tipo_hojas>Hojas simples opuestas</tipo_hojas>
+      <tipo_hojas>Hojas simples verticiladas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Rosa laurel</nombre_comun>
@@ -7887,7 +7887,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–5 m</altura>
-      <hojas etiqueta_original="Hojas">simples, lanceoladas, con margen entero, opuestas o en verticilos, perennes</hojas>
+      <hojas etiqueta_original="Hojas">simples, lanceoladas, con margen entero, generalmente en verticilos de 3-4 hojas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores vistosas, blancas, rosas o rojas, dispuestas en cimas terminales, frutos en folículos alargados</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">primavera-otoño</floracion>
       <fructificacion etiqueta_original="Fructificación">otoño</fructificacion>
@@ -8151,7 +8151,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–6 m</altura>
-      <hojas etiqueta_original="Hojas">simples, oblongas, con nervadura central prominente, márgenes enteros, dispuestas en roseta apical, perennes</hojas>
+      <hojas etiqueta_original="Hojas">simples, oblongas, con nervadura central prominente, márgenes enteros, dispuestas en roseta apical, semiperennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores grandes, blancas, en forma de embudo, con centro amarillo, fruto en forma de cápsula doble alargada</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">verano</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
@@ -8185,7 +8185,7 @@
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>NA</subtipo_hoja>
-      <persistencia_hoja>caduca</persistencia_hoja>
+      <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>lanceolada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
@@ -8244,7 +8244,7 @@
       <floracion etiqueta_original="Floración">todo el año</floracion>
       <fructificacion etiqueta_original="Fructificación">todo el año</fructificacion>
     </datos_caracteristicas>
-    <notas>Especie dioica. Se cultiva en los tropicos como ornamental.</notas>
+    <notas>Especie dioica. Presenta espinas a lo largo de los margenes foliares. Se cultiva en los tropicos como ornamental.</notas>
     <imagenes>
       <imagen>
         <ruta>Pandanus_utilis/PU_Hoja.jpg</ruta>
@@ -8385,7 +8385,7 @@
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>pubescente</textura_enves>
       <base_hoja>cuneada a redondeada</base_hoja>
-      <apice_hoja>aguda a acuminada</apice_hoja>
+      <apice_hoja>acuminada</apice_hoja>
       <largo_peciolo>[2-5]</largo_peciolo>
       <espinas_pareadas>NA</espinas_pareadas>
       <espinas_solitarias>NA</espinas_solitarias>
@@ -8576,7 +8576,7 @@
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
-      <tipo_hojas>Hojas aciculares</tipo_hojas>
+      <tipo_hojas>Hojas aciculares en fascículos</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Pino michoacano</nombre_comun>
@@ -8665,7 +8665,7 @@
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie muy frecuente</frecuencia_abundancia>
-      <tipo_hojas>Hojas aciculares</tipo_hojas>
+      <tipo_hojas>Hojas aciculares en fascículos</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Pino</nombre_comun>
@@ -8681,7 +8681,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">20–35 m</altura>
-      <hojas etiqueta_original="Hojas">aciculares en fascículos de 5, de 20–30 cm de largo, flexibles</hojas>
+      <hojas etiqueta_original="Hojas">aciculares en fascículos de 5, de 20–30 cm de largo, flexibles, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">conos de semillas leñosos, ovado-cónicos, de 7–12 cm, semillas aladas</estructuras_reproductivas>
       <polinizacion etiqueta_original="Polinización">primavera</polinizacion>
       <dispersion_de_semillas etiqueta_original="Dispersión de semillas">otoño-invierno (cono madura en 2 años)</dispersion_de_semillas>
@@ -8754,7 +8754,7 @@
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
-      <tipo_hojas>Hojas aciculares</tipo_hojas>
+      <tipo_hojas>Hojas aciculares en fascículos</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Pino azul</nombre_comun>
@@ -8843,7 +8843,7 @@
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
-      <tipo_hojas>Hojas aciculares</tipo_hojas>
+      <tipo_hojas>Hojas aciculares en fascículos</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Pino ocote</nombre_comun>
@@ -9035,7 +9035,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCS, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–6 m</altura>
-      <hojas etiqueta_original="Hojas">simples, obovadas a obovado-lanceoladas, coriáceas, con margen entero y ligeramente revoluto, agrupadas hacia el extremo de las ramas, alternas</hojas>
+      <hojas etiqueta_original="Hojas">simples, obovadas a obovado-lanceoladas, coriáceas, con margen entero y ligeramente revoluto, agrupadas hacia el extremo de las ramas, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores fragantes, blancas que se tornan amarillas, fruto cápsula globosa</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">primavera-verano</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
@@ -9157,7 +9157,7 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>lobulada</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -9212,7 +9212,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NT (casi amenazada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">5–10 m en cultivo, ocasionalmente hasta 15 m</altura>
-      <hojas etiqueta_original="Hojas">escuamiformes, dispuestas en ramas aplanadas, perennes</hojas>
+      <hojas etiqueta_original="Hojas">escuamiformes, dispuestas en ramas aplanadas, decusadas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">conos polínicos pequeños terminales, conos de semillas globosos con escamas leñosas con escamas provistas del apendice dorsal curvo</estructuras_reproductivas>
       <polinizacion etiqueta_original="Polinización">primavera</polinizacion>
       <dispersion_de_semillas etiqueta_original="Dispersión de semillas">otoño</dispersion_de_semillas>
@@ -9814,7 +9814,7 @@
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
-      <tipo_hojas>Hojas simples en fasciculos</tipo_hojas>
+      <tipo_hojas>Hojas simples en fascículos</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Granada</nombre_comun>
@@ -10216,7 +10216,7 @@
       <ruderal>si</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>lobulada</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -10345,7 +10345,7 @@
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
-      <tipo_hojas>Hojas pinnadas alternas</tipo_hojas>
+      <tipo_hojas>Hojas compuestas pinnadas alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Palma real</nombre_comun>
@@ -10625,12 +10625,12 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">6–12 m</altura>
-      <hojas etiqueta_original="Hojas">compuestas imparipinnadas, con foliolos ovalados, bordes enteros, alternas</hojas>
+      <hojas etiqueta_original="Hojas">compuestas imparipinnadas, con foliolos ovalados, bordes enteros, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias paniculas axilares, flores pequeñas, blanco-cremosas, fruto drupa esférica, roja</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">primavera-verano</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
     </datos_caracteristicas>
-    <notas>Latex puede causar reacciones cutáneas. Sus frutos, conocidos como “pimienta rosa”, son usados como condimento, aunque puede causar reacciones alérgicas severas.</notas>
+    <notas>Resina puede causar reacciones cutáneas. Sus frutos, conocidos como “pimienta rosa”, son usados como condimento, aunque puede causar reacciones alérgicas severas.</notas>
     <imagenes>
       <imagen>
         <ruta>Schinus_terebinthifolia/ST_Hoja.jpg</ruta>
@@ -10662,7 +10662,7 @@
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
-      <margen_hoja>crenado, aserrado o entero</margen_hoja>
+      <margen_hoja>crenado o aserrado</margen_hoja>
       <foliolos_prim_numero>[3-15]</foliolos_prim_numero>
       <largo_hoja>[8-15]</largo_hoja>
       <largo_foliolo>[2-6]</largo_foliolo>
@@ -10807,7 +10807,7 @@
       <floracion etiqueta_original="Floración">todo el año</floracion>
       <fructificacion etiqueta_original="Fructificación">todo el año</fructificacion>
     </datos_caracteristicas>
-    <notas>Arbusto o árbol pequeño no espinoso de vegetación secundaria, con ramas y follaje densamente tomentosos. Sus frutos contienen alcaloides tóxicos.</notas>
+    <notas>Arbusto o árbol pequeño de vegetación secundaria, con ramas y follaje densamente tomentosos. Sus frutos contienen alcaloides tóxicos.</notas>
     <imagenes>
       <imagen>
         <ruta>Solanum_erianthum/SE_Hoja.jpg</ruta>
@@ -10979,7 +10979,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">15–25 m</altura>
-      <hojas etiqueta_original="Hojas">compuestas imparipinnadas, disposición opuesta</hojas>
+      <hojas etiqueta_original="Hojas">compuestas imparipinnadas, opuestas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias racimos terminales con flores grandes, campanuladas, rojo-anaranjadas; fruto cápsula leñosa alargada con semillas aladas</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">invierno-primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">primavera-verano</fructificacion>
@@ -11013,7 +11013,7 @@
       <medicinal>no</medicinal>
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>imparipinnada</subtipo_hoja>
-      <persistencia_hoja>caduca</persistencia_hoja>
+      <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
@@ -11761,7 +11761,7 @@
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
-      <tipo_hojas>Hojas aciculares</tipo_hojas>
+      <tipo_hojas>Hojas aciculares alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Ahuehuete</nombre_comun>
@@ -11938,7 +11938,7 @@
     </metadata_archivo>
     <etiquetas_superiores>
       <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
-      <tipo_hojas>Hojas simples verticiladas</tipo_hojas>
+      <tipo_hojas>Hojas simples alternas</tipo_hojas>
     </etiquetas_superiores>
     <taxonomia>
       <nombre_comun>Olivo negro</nombre_comun>
@@ -11954,7 +11954,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–25 m</altura>
-      <hojas etiqueta_original="Hojas">simples, obovadas a elípticas, margen entero, subopuestas o en verticilos, perennes</hojas>
+      <hojas etiqueta_original="Hojas">simples, obovadas a elípticas, margen entero, alternas, subopuestas o pseudoverticiladas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en forma de espigas, flores pequeñas, blanquecinas, pueden ser perfectas o estaminadas, fruto pequeño aquenio leñoso de 4-7 mm de largo</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">invierno-primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">todo el año</fructificacion>
@@ -12254,7 +12254,7 @@
       <ruderal>si</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>lobulada</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>lobulada</forma_hoja>
       <peciolo>si</peciolo>
@@ -12272,7 +12272,7 @@
       <espinas>no</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica desde la base (multicaule / basal)</ramificacion_tallo>
-      <filotaxis>opuestas</filotaxis>
+      <filotaxis>opuestas decusadas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>tallos con costillas</particularidades_vegetativas>
@@ -12342,7 +12342,7 @@
       <ruderal>no</ruderal>
       <medicinal>no</medicinal>
       <tipo_hoja>simple</tipo_hoja>
-      <subtipo_hoja>palmadopartida</subtipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>palmadopartida</forma_hoja>
       <peciolo>si</peciolo>

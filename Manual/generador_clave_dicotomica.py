@@ -380,6 +380,11 @@ def construir_matriz_desde_xml(xml_path):
         if part_norm == "na":
             fila["particularidades_vegetativas"] = "DD"
 
+        # Eliminar base y apice en hojas compuestas: tallo monocaule
+        if fila["tipo_hoja"] == "compuesta":
+            fila["apice_hoja"] = "NA"
+            fila["base_hoja"] = "NA"
+
         # Normalizar suculencia: solo se considera suculencia segura; 'posible' se marca
         # como incierto para no usarse como criterio de separación
         if es_suculencia_incierta(fila["suculencia"]):
@@ -404,6 +409,12 @@ def construir_matriz_desde_xml(xml_path):
             fila["glandulas_oliferas"] = "si"
         else:
             fila["glandulas_oliferas"] = "no"
+            
+       # Carácter binario derivado: culmos huecos leñosos con nudos prominentes
+        if "culmos huecos" in part_norm:
+            fila["culmos_huecos"] = "si"
+        else:
+            fila["culmos_huecos"] = "no"            
 
         # Carácter binario derivado: presencia de costillas
         if (
@@ -454,6 +465,14 @@ def construir_matriz_desde_xml(xml_path):
             fila["foliolos_diminutos"] = "si"
         else:
             fila["foliolos_diminutos"] = "no"
+            
+        # Caracter binario derivado: hoja lobulada
+        if fila["forma_hoja"] in ("DD", "NA"):
+            fila["hoja_lobulada"] = "DD"
+        elif fila["forma_hoja"] in ("palmatilobulada", "lobulada", "bilobada"):
+            fila["hoja_lobulada"] = "si"
+        else:
+            fila["hoja_lobulada"] = "no"
 
         # Descomposición de caracteres multi-estado
         for campo in CAMPOS_MULTIESTADO_CONJ:
@@ -485,8 +504,8 @@ def exportar_matriz_csv(matriz, ruta_csv):
         "tipo_hoja", "subtipo_hoja", "ramificacion_tallo", "tallo_monocaule",
         "suculencia", "filotaxis", "roseta_apical", "costillas_tallo",
         "forma_hoja", "forma_foliolo", "margen_hoja", "persistencia_hoja", "peciolo",
-        "espinas", "espinas_pareadas", "espinas_solitarias",
-        "yemas_conicas", "latex", "corteza_exfoliante",
+        "espinas", "espinas_pareadas", "espinas_solitarias", "hoja_lobulada",
+        "yemas_conicas", "latex", "corteza_exfoliante", "culmos_huecos",
         "glandulas_oliferas", "hojas_diminutas", "hojas_gigantes",
         "foliolos_diminutos", "particularidades_vegetativas",
         "textura_enves", "base_hoja", "apice_hoja", "largo_peciolo",
@@ -543,6 +562,8 @@ CRITERIOS_PRIORIDAD = [
     (3, "cat", "espinas_pareadas", "Espinas pareadas en el tallo"),
     (3, "cat", "espinas_solitarias", "Espinas o aguijones solitarios en el tallo"),
     (4, "cat", "roseta_apical", "Presencia de roseta apical"),
+    (4, "cat", "culmos_huecos", "Culmos huecos leñosos con nudos prominentes"),
+    (4, "cat", "hoja_lobulada", "Hojas lobuladas o bilobadas"),
     (4, "cat", "hojas_diminutas", "Hojas diminutas (< 2.5 cm o reducidas)"),
     (4, "cat", "hojas_gigantes", "Hojas gigantes (> 50 cm)"),
     (5, "cat", "filotaxis", "Filotaxis (disposición foliar)"),
@@ -553,19 +574,19 @@ CRITERIOS_PRIORIDAD = [
     (7, "cat", "foliolos_diminutos", "Folíolos diminutos (< 1 cm)"),
     (7, "num_fol", "foliolos_prim_numero", "Número de folíolos de primer orden"),
     (8, "cat", "yemas_conicas", "Presencia de yemas apicales cónicas"),
-    (8, "cat", "raices_adventicias", "Presencia de raices adventicias"),
+    (8, "cat", "raices_adventicias", "Presencia de raices adventicias aereas"),
     (9, "cat", "glandulas_oliferas", "Glandulas oliferas"),
     (9, "multi", "margen_hoja", "Margen de la hoja o folíolo"),
     (9, "num_cm", "largo_hoja", "Largo de la hoja"),
-    (10, "multi", "forma_hoja", "Forma de la hoja"),
-    (11, "multi", "base_hoja", "Base de la hoja o folíolo"),
-    (11, "multi", "apice_hoja", "Ápice de la hoja o folíolo"),
+    (14, "cat", "latex", "Presencia de látex"),
     (10, "cat", "textura_enves", "Textura del envés foliar"),
+    (12, "num_cm", "largo_peciolo", "Largo del pecíolo"),
+    (11, "multi", "apice_hoja", "Ápice de la hoja o folíolo"),
+    (11, "multi", "base_hoja", "Base de la hoja o folíolo"),
+    (10, "multi", "forma_hoja", "Forma de la hoja"),
     (10, "multi", "forma_foliolo", "Forma del folíolo"),
     (12, "num_cm", "largo_foliolo", "Largo del folíolo"),
-    (12, "num_cm", "largo_peciolo", "Largo del pecíolo"),
     (13, "cat", "madera_tallo", "Lignificación del tallo"),
-    (14, "cat", "latex", "Presencia de látex"),
     (15, "num_cm", "largo_estrobilos_fem", "Largo de conos de semillas"),
     (15, "cat", "fruto", "Tipo de fruto"),
     (15, "cat", "inflorescencia", "Tipo de inflorescencia"),
@@ -631,12 +652,16 @@ def _describir_estado_cat(campo, estado):
         return f"Hojas {estado}"
     if campo == "roseta_apical":
         return "Con roseta de hojas en la parte superior del tallo" if estado == "si" else "Sin roseta apical"
+    if campo == "hoja_lobulada":
+        return "Hojas lobuladas o bilobadas" if estado == "si" else "Hojas no lobuladas ni bilobadas"
     if campo == "costillas_tallo":
         return "Tallo con costillas" if estado == "si" else "Tallo sin costillas"
     if campo == "raices_adventicias":
-        return "Planta con raíces adventicias" if estado == "si" else "Planta sin raíces adventicias"
+        return "Planta con raíces adventicias aereas" if estado == "si" else "Planta sin raíces adventicias aereas"
     if campo == "madera_tallo":
         return "Tallo lignificado" if estado == "si" else "Tallo sin lignificación verdadera (tallo fibroso o suculento)"
+    if campo == "culmos_huecos":
+        return "Presenta culmos huecos leñosos con nudos prominentes" if estado == "si" else "No presenta culmos huecos leñosos con nudos prominentes"
     if campo == "corteza_exfoliante":
         return "Corteza exfoliante" if estado == "si" else "Corteza no exfoliante"
     if campo == "glandulas_oliferas":
@@ -1292,8 +1317,8 @@ def construir_clave_dicotomica(submatriz, parte="A"):
         if parte == "A":
             ga = [sp for sp in submatriz if sp["subtipo_hoja_estados"] == {"NA"}]
             gb = [sp for sp in submatriz if sp["subtipo_hoja_estados"] != {"NA"}]
-            desc_a = "Hojas simples con lámina desarrollada no lobulada ni lineal"
-            desc_b = "Hojas simples lobuladas, lineales, aciculares, escuamiformes, reducidas o plantas sin hojas aparentes"
+            desc_a = "Hojas simples con lámina desarrollada"
+            desc_b = "Hojas simples aciculares, escuamiformes, reducidas o plantas sin hojas aparentes"
         else:
             ga = [sp for sp in submatriz if sp["subtipo_hoja_estados"] & {"bipinnada", "tripinnada"}]
             gb = [sp for sp in submatriz if not (sp["subtipo_hoja_estados"] & {"bipinnada", "tripinnada"})]
