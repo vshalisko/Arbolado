@@ -403,6 +403,12 @@ def construir_matriz_desde_xml(xml_path):
             fila["yemas_conicas"] = "si"
         else:
             fila["yemas_conicas"] = "no"
+            
+        # Carácter binario derivado: aguijones conicos en el tronco
+        if "aguijones cónicos densos en el tronco" in part_norm or "aguijones cónicos en tronco" in part_norm:
+            fila["aguijones_conicos_tronco"] = "si"
+        else:
+            fila["aguijones_conicos_tronco"] = "no"
 
         # Carácter binario derivado: presencia glándulas oleíferas
         if "glándulas oleíferas translúcidas" in part_norm or "glandulas oleiferas translucidas" in part_norm:
@@ -414,7 +420,13 @@ def construir_matriz_desde_xml(xml_path):
         if "culmos huecos" in part_norm:
             fila["culmos_huecos"] = "si"
         else:
-            fila["culmos_huecos"] = "no"            
+            fila["culmos_huecos"] = "no"    
+            
+       # Carácter binario derivado: tricomas urticantes
+        if "tricomas urticantes" in part_norm:
+            fila["tricomas_urticantes"] = "si"
+        else:
+            fila["tricomas_urticantes"] = "no"                 
 
         # Carácter binario derivado: presencia de costillas
         if (
@@ -509,8 +521,8 @@ def exportar_matriz_csv(matriz, ruta_csv):
         "glandulas_oliferas", "hojas_diminutas", "hojas_gigantes",
         "foliolos_diminutos", "particularidades_vegetativas",
         "textura_enves", "base_hoja", "apice_hoja", "largo_peciolo",
-        "raices_adventicias", "madera_tallo",
-        "foliolos_prim_numero", "largo_hoja", "largo_foliolo",
+        "raices_adventicias", "madera_tallo", "aguijones_conicos_tronco",
+        "foliolos_prim_numero", "largo_hoja", "largo_foliolo", "tricomas_urticantes",
         "largo_estrobilos_fem", "fruto", "inflorescencia",
         "simetria_floral", "perianto", "sexualidad_floral", "sistema_sexual",
         "altura_m", "supergrupo",
@@ -561,6 +573,7 @@ CRITERIOS_PRIORIDAD = [
     (3, "cat", "espinas", "Presencia de espinas"),
     (3, "cat", "espinas_pareadas", "Espinas pareadas en el tallo"),
     (3, "cat", "espinas_solitarias", "Espinas o aguijones solitarios en el tallo"),
+    (4, "cat", "aguijones_conicos_tronco", "Presencia de aguijones conicos en tronco"),
     (4, "cat", "roseta_apical", "Presencia de roseta apical"),
     (4, "cat", "culmos_huecos", "Culmos huecos leñosos con nudos prominentes"),
     (4, "cat", "hoja_lobulada", "Hojas lobuladas o bilobadas"),
@@ -579,6 +592,7 @@ CRITERIOS_PRIORIDAD = [
     (9, "multi", "margen_hoja", "Margen de la hoja o folíolo"),
     (9, "num_cm", "largo_hoja", "Largo de la hoja"),
     (14, "cat", "latex", "Presencia de látex"),
+    (14, "cat", "tricomas_urticantes", "Presencia de tricomas urticantes"),
     (10, "cat", "textura_enves", "Textura del envés foliar"),
     (12, "num_cm", "largo_peciolo", "Largo del pecíolo"),
     (11, "multi", "apice_hoja", "Ápice de la hoja o folíolo"),
@@ -666,6 +680,10 @@ def _describir_estado_cat(campo, estado):
         return "Corteza exfoliante" if estado == "si" else "Corteza no exfoliante"
     if campo == "glandulas_oliferas":
         return "Glandulas oliferas translucidas sobre las hojas" if estado == "si" else "Sin glandulas oliferas translucidas sobre las hojas"
+    if campo == "aguijones_conicos_tronco":
+        return "Tronco con aguijones conicos" if estado == "si" else "Sin aguijones conicos en tronco"
+    if campo == "tricomas_urticantes":
+        return "Planta con tricomas urticantes" if estado == "si" else "Planta sin tricomas urticantes"      
     if campo == "hojas_gigantes":
         return "Hojas muy grandes (> 50 cm de largo)" if estado == "si" else "Hojas no muy grandes (≤ 50 cm de largo)"
     if campo == "hojas_diminutas":
