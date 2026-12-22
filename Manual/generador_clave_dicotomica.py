@@ -82,9 +82,7 @@ ESTADOS_ATOMICOS_PROTEGIDOS = {
 # ==============================================================================
 # ESQUEMAS DE SIMILITUD PARA FORMA DE HOJA, FORMA DE FOLÍOLO Y MARGEN DE HOJA
 # ==============================================================================
-# Orden geométrico continuo de formas foliares (de relación largo/ancho muy alta
-# o formas aciculares/lineales hacia formas intermedias oblongo-elípticas,
-# ovado-obovadas, anchas/redondeadas y finalmente formas lobuladas/partidas).
+
 ORDEN_SIMILITUD_FORMA = {
     # 0. Reducidas / escuamiformes / aciculares
     "reducida a espinas": 0.0,
@@ -133,8 +131,6 @@ ORDEN_SIMILITUD_FORMA = {
     "palmadopartida": 11.0,
 }
 
-# Orden continuo de margen foliar: desde márgenes lineales/enteros hasta
-# márgenes con incisiones finas, dentados/aserrados intermedios y lobulados.
 ORDEN_SIMILITUD_MARGEN = {
     # 0. Lineales / enteros o con ondulación suave
     "entero": 1.0,
@@ -230,14 +226,6 @@ def descomponer_estados(valor, modo="conjuncion"):
     """
     Descompone expresiones con conjunciones ('a', 'o', 'u', 'y', ',') o separadores
     (';') en un conjunto (frozenset) de estados atómicos simultáneos para el taxón.
-
-    Ejemplos:
-      - 'oblonga a lanceolada' -> {'oblonga', 'lanceolada'}
-      - 'ovada, elíptica o lanceolada' -> {'ovada', 'elíptica', 'lanceolada'}
-      - 'oblongo-lanceolada' -> {'oblongo-lanceolada'} (estado compuesto con guion, no se divide)
-      - 'entero y revoluto' -> {'entero', 'revoluto'}
-      - 'bipinnada a tripinnada' -> {'bipinnada', 'tripinnada'}
-      - 'reducida a espinas' -> {'reducida a espinas'} (protegido)
     """
     if not valor:
         return frozenset({"DD"})
@@ -331,10 +319,8 @@ CAMPOS_MULTIESTADO_CONJ = {
 }
 CAMPOS_MULTIESTADO_PYC = {"particularidades_vegetativas"}
 
-# Campos que usan esquemas de similitud continua para sus estados
 CAMPOS_SIMILITUD_ORDENADA = {"forma_hoja", "forma_foliolo", "margen_hoja"}
 
-# Campos donde el valor 'NA' indica rasgo no aplicable y no debe usarse en la clave
 CAMPOS_EXCLUIR_NA = {
     "forma_hoja", "forma_foliolo", "margen_hoja",
     "textura_enves", "base_hoja", "apice_hoja",
@@ -345,9 +331,6 @@ CAMPOS_EXCLUIR_NA = {
 def construir_matriz_desde_xml(xml_path):
     """
     Lee el archivo Fichas_XML y construye la matriz de datos (lista de dicts).
-    Para los caracteres multi-estado (forma_hoja, forma_foliolo, margen_hoja,
-    subtipo_hoja, base_hoja, apice_hoja, particularidades_vegetativas), almacena
-    el conjunto de estados atómicos simultáneos para cada especie.
     """
     tree = ET.parse(xml_path)
     root = tree.getroot()
@@ -375,60 +358,52 @@ def construir_matriz_desde_xml(xml_path):
         if fila["filotaxis"] == "DD":
             fila["filotaxis"] = extraer_filotaxis_xml_respaldo(ficha)
 
-        # Normalizar 'NA' en particularidades_vegetativas
         part_norm = normalizar_ascii(fila["particularidades_vegetativas"])
+        ## Nota: los valores en part_norm ya pasaron por la normalización ascii,
+        ## por lo cual no debe llevar letras con accento
         if part_norm == "na":
             fila["particularidades_vegetativas"] = "DD"
 
-        # Eliminar base y apice en hojas compuestas: tallo monocaule
         if fila["tipo_hoja"] == "compuesta":
             fila["apice_hoja"] = "NA"
             fila["base_hoja"] = "NA"
 
-        # Normalizar suculencia: solo se considera suculencia segura; 'posible' se marca
-        # como incierto para no usarse como criterio de separación
         if es_suculencia_incierta(fila["suculencia"]):
             fila["suculencia_segura"] = "DD"
         else:
             fila["suculencia_segura"] = fila["suculencia"]
 
-        # Carácter binario derivado: tallo monocaule
         if fila["ramificacion_tallo"] == "no se ramifica (monocaule)":
             fila["tallo_monocaule"] = "si"
         else:
             fila["tallo_monocaule"] = "no"
 
-        # Carácter binario derivado: presencia de yemas apicales cónicas
         if "yemas apicales conicas" in part_norm or "yema apical conica" in part_norm:
             fila["yemas_conicas"] = "si"
         else:
             fila["yemas_conicas"] = "no"
-            
-        # Carácter binario derivado: aguijones conicos en el tronco
-        if "aguijones cónicos densos en el tronco" in part_norm or "aguijones cónicos en tronco" in part_norm:
+
+        if ("aguijones conicos densos en el tronco" in part_norm 
+              or "aguijones conicos en tronco" in part_norm):
             fila["aguijones_conicos_tronco"] = "si"
         else:
             fila["aguijones_conicos_tronco"] = "no"
 
-        # Carácter binario derivado: presencia glándulas oleíferas
-        if "glándulas oleíferas translúcidas" in part_norm or "glandulas oleiferas translucidas" in part_norm:
+        if "glandulas oleiferas translucidas" in part_norm:
             fila["glandulas_oliferas"] = "si"
         else:
             fila["glandulas_oliferas"] = "no"
-            
-       # Carácter binario derivado: culmos huecos leñosos con nudos prominentes
+
         if "culmos huecos" in part_norm:
             fila["culmos_huecos"] = "si"
         else:
-            fila["culmos_huecos"] = "no"    
-            
-       # Carácter binario derivado: tricomas urticantes
+            fila["culmos_huecos"] = "no"
+
         if "tricomas urticantes" in part_norm:
             fila["tricomas_urticantes"] = "si"
         else:
-            fila["tricomas_urticantes"] = "no"                 
+            fila["tricomas_urticantes"] = "no"
 
-        # Carácter binario derivado: presencia de costillas
         if (
             "tallos con costillas" in part_norm
             or "tallos columnares acostillados" in part_norm
@@ -438,18 +413,15 @@ def construir_matriz_desde_xml(xml_path):
         else:
             fila["costillas_tallo"] = "no"
 
-        # Carácter binario derivado: corteza exfoliante
         if (
             "corteza exfoliante" in part_norm
-            or "corteza papirácea exfoliante" in part_norm
-            or "corteza papilacea exfoliante" in part_norm
+            or "corteza papiracea exfoliante" in part_norm
             or "corteza lisa exfoliante" in part_norm
         ):
             fila["corteza_exfoliante"] = "si"
         else:
             fila["corteza_exfoliante"] = "no"
 
-        # Carácter binario derivado: hojas_diminutas (largo_hoja < 2.5 cm o reducida)
         sub_norm = normalizar_ascii(fila["subtipo_hoja"])
         r_largo = parsear_rango_numerico(fila["largo_hoja"], multiplicar_pares=False)
         if "reducid" in sub_norm or "rudiment" in sub_norm:
@@ -461,7 +433,6 @@ def construir_matriz_desde_xml(xml_path):
         else:
             fila["hojas_diminutas"] = "no"
 
-        # Carácter binario derivado: hojas_gigantes (largo_hoja > 50 cm)
         if fila["largo_hoja"] == "DD":
             fila["hojas_gigantes"] = "DD"
         elif r_largo is not None and r_largo[1] > 50.0:
@@ -469,7 +440,6 @@ def construir_matriz_desde_xml(xml_path):
         else:
             fila["hojas_gigantes"] = "no"
 
-        # Carácter binario derivado: foliolos_diminutos (largo_foliolo < 1 cm)
         f_largo = parsear_rango_numerico(fila["largo_foliolo"], multiplicar_pares=False)
         if fila["largo_foliolo"] in ("DD", "NA"):
             fila["foliolos_diminutos"] = "DD"
@@ -477,8 +447,22 @@ def construir_matriz_desde_xml(xml_path):
             fila["foliolos_diminutos"] = "si"
         else:
             fila["foliolos_diminutos"] = "no"
-            
-        # Caracter binario derivado: hoja lobulada
+
+        if fila["tipo_hoja"] == "compuesta":
+            fila["lamina_ancha"] = "NA"
+        elif fila["forma_hoja"] in ("DD", "NA"):
+            fila["lamina_ancha"] = "DD"
+        elif fila["forma_hoja"] in (
+            "bilobada",
+            "palmatilobulada",
+            "anchamente ovada a cordada",
+            "orbicular a anchamente ovada",
+            "suborbicular a ovada",
+        ):
+            fila["lamina_ancha"] = "si"
+        else:
+            fila["lamina_ancha"] = "no"
+
         if fila["forma_hoja"] in ("DD", "NA"):
             fila["hoja_lobulada"] = "DD"
         elif fila["forma_hoja"] in ("palmatilobulada", "lobulada", "bilobada"):
@@ -486,7 +470,6 @@ def construir_matriz_desde_xml(xml_path):
         else:
             fila["hoja_lobulada"] = "no"
 
-        # Descomposición de caracteres multi-estado
         for campo in CAMPOS_MULTIESTADO_CONJ:
             fila[f"{campo}_estados"] = descomponer_estados(fila[campo], modo="conjuncion")
         for campo in CAMPOS_MULTIESTADO_PYC:
@@ -506,17 +489,14 @@ def construir_matriz_desde_xml(xml_path):
 
 def exportar_matriz_csv(matriz, ruta_csv):
     """
-    Exporta la matriz de datos construida a un archivo CSV UTF-8 con BOM,
-    incluyendo columnas binarias (1/0) para cada estado atómico de los
-    caracteres multi-estado (subtipo_hoja, forma_hoja, forma_foliolo,
-    margen_hoja, base_hoja y apice_hoja).
+    Exporta la matriz de datos construida a un archivo CSV UTF-8 con BOM.
     """
     columnas_base = [
         "nombre_cientifico", "nombre_comun",
         "tipo_hoja", "subtipo_hoja", "ramificacion_tallo", "tallo_monocaule",
         "suculencia", "filotaxis", "roseta_apical", "costillas_tallo",
         "forma_hoja", "forma_foliolo", "margen_hoja", "persistencia_hoja", "peciolo",
-        "espinas", "espinas_pareadas", "espinas_solitarias", "hoja_lobulada",
+        "espinas", "espinas_pareadas", "espinas_solitarias", "hoja_lobulada", "lamina_ancha",
         "yemas_conicas", "latex", "corteza_exfoliante", "culmos_huecos",
         "glandulas_oliferas", "hojas_diminutas", "hojas_gigantes",
         "foliolos_diminutos", "particularidades_vegetativas",
@@ -576,14 +556,15 @@ CRITERIOS_PRIORIDAD = [
     (4, "cat", "aguijones_conicos_tronco", "Presencia de aguijones conicos en tronco"),
     (4, "cat", "roseta_apical", "Presencia de roseta apical"),
     (4, "cat", "culmos_huecos", "Culmos huecos leñosos con nudos prominentes"),
-    (4, "cat", "hoja_lobulada", "Hojas lobuladas o bilobadas"),
+    (4, "cat", "hoja_lobulada", "Hojas simples lobuladas o bilobadas"),
     (4, "cat", "hojas_diminutas", "Hojas diminutas (< 2.5 cm o reducidas)"),
     (4, "cat", "hojas_gigantes", "Hojas gigantes (> 50 cm)"),
+    (4, "cat", "lamina_ancha", "Hojas simples con lamina ancha"),
     (5, "cat", "filotaxis", "Filotaxis (disposición foliar)"),
     (5, "cat", "costillas_tallo", "Presencia de costillas"),
-    (5, "multi", "subtipo_hoja", "Morfología foliar"),
+    (5, "cat", "corteza_exfoliante", "Corteza exfoliante"),
+    (6, "multi", "subtipo_hoja", "Morfología foliar"),
     (6, "cat", "peciolo", "Presencia de pecíolo"),
-    (6, "cat", "corteza_exfoliante", "Corteza exfoliante"),
     (7, "cat", "foliolos_diminutos", "Folíolos diminutos (< 1 cm)"),
     (7, "num_fol", "foliolos_prim_numero", "Número de folíolos de primer orden"),
     (8, "cat", "yemas_conicas", "Presencia de yemas apicales cónicas"),
@@ -615,10 +596,6 @@ CRITERIOS_PRIORIDAD = [
 
 
 def _pluralizar_descriptor_hoja(estado):
-    """
-    Convierte un descriptor singular de <subtipo_hoja> al plural concordante
-    con 'Hojas ...' (ej. 'bipinnada' -> 'bipinnadas', 'acicular' -> 'aciculares').
-    """
     if estado == "reducida a espinas":
         return "reducidas a espinas"
     conectores = {"a", "o", "u", "y", "de", "en", "sin", "con"}
@@ -637,7 +614,6 @@ def _pluralizar_descriptor_hoja(estado):
 
 
 def _unir_es(lista):
-    """Une una lista en español con 'o' / 'u'."""
     if not lista:
         return ""
     if len(lista) == 1:
@@ -647,7 +623,6 @@ def _unir_es(lista):
 
 
 def _describir_estado_cat(campo, estado):
-    """Genera una descripción legible en español para un estado categórico único."""
     if campo == "tallo_monocaule":
         return "Tallo no ramificado (monocaule)" if estado == "si" else "Tallo ramificado o planta con varios tallos"
     if campo == "ramificacion_tallo":
@@ -668,6 +643,11 @@ def _describir_estado_cat(campo, estado):
         return "Con roseta de hojas en la parte superior del tallo" if estado == "si" else "Sin roseta apical"
     if campo == "hoja_lobulada":
         return "Hojas lobuladas o bilobadas" if estado == "si" else "Hojas no lobuladas ni bilobadas"
+    if campo == "lamina_ancha":
+        if estado == "si":
+            return "Lamina foliar con largo igual o menor al ancho (orbicular, suborbicular, circular, anchamente ovada)"
+        else:
+            return "Lamina foliar mas larga que ancha, no es orbicular, suborbicular, circular, ni anchamente ovada"
     if campo == "costillas_tallo":
         return "Tallo con costillas" if estado == "si" else "Tallo sin costillas"
     if campo == "raices_adventicias":
@@ -683,7 +663,7 @@ def _describir_estado_cat(campo, estado):
     if campo == "aguijones_conicos_tronco":
         return "Tronco con aguijones conicos" if estado == "si" else "Sin aguijones conicos en tronco"
     if campo == "tricomas_urticantes":
-        return "Planta con tricomas urticantes" if estado == "si" else "Planta sin tricomas urticantes"      
+        return "Planta con tricomas urticantes" if estado == "si" else "Planta sin tricomas urticantes"
     if campo == "hojas_gigantes":
         return "Hojas muy grandes (> 50 cm de largo)" if estado == "si" else "Hojas no muy grandes (≤ 50 cm de largo)"
     if campo == "hojas_diminutas":
@@ -720,7 +700,7 @@ def _describir_estado_cat(campo, estado):
         mapa_pers = {"caduca": "caduco", "parcialmente caduca": "parcialmente caduco", "perenne": "perenne"}
         return f"Follaje {mapa_pers.get(estado, estado)}" if estado != "NA" else "Sin hojas aparentes"
     if campo == "espinas":
-        return "Planta con espinas o aguijones presentes en tallo o peciolo" if estado == "si" else "Planta sin espinas"
+        return "Planta con espinas o aguijones presentes en tallo o peciolo" if estado == "si" else "Planta sin espinas (inerme)"
     if campo == "espinas_pareadas":
         return "Espinas pareadas presentes en el tallo" if estado == "si" else "Sin espinas pareadas en el tallo"
     if campo == "espinas_solitarias":
@@ -749,7 +729,6 @@ def _describir_estado_cat(campo, estado):
 
 
 def _formatear_lista_estados(campo, estados, limite=4):
-    """Formatea un conjunto de estados atómicos preservando su orden de similitud."""
     if campo in CAMPOS_SIMILITUD_ORDENADA:
         estados_ord = sorted(estados, key=lambda e: (obtener_indice_similitud(campo, e), e))
     else:
@@ -771,7 +750,6 @@ def _formatear_lista_estados(campo, estados, limite=4):
         unido = _unir_es(estados_ord)
     else:
         if campo in CAMPOS_SIMILITUD_ORDENADA:
-            # Mostrar los extremos del bloque continuo para mayor claridad morfológica
             unido = f"{estados_ord[0]} a {estados_ord[-1]} ({', '.join(estados_ord[:2])}, ..., {estados_ord[-1]})"
         else:
             unido = f"{', '.join(estados_ord[:limite])}, entre otros"
@@ -803,7 +781,6 @@ def _formatear_lista_estados(campo, estados, limite=4):
 
 
 def _describir_par_categorico(campo, set_a, set_b, grupo):
-    """Construye descripciones claras para biparticiones de estados simples."""
     if len(set_a) == 1 and len(set_b) == 1:
         ea = next(iter(set_a))
         eb = next(iter(set_b))
@@ -834,10 +811,6 @@ def _describir_par_categorico(campo, set_a, set_b, grupo):
 
 
 def _describir_biparticion_multiestado(campo, set_a, set_b, grupo, es_presencia_unica=False, estado_foco=None):
-    """
-    Redacta descripciones limpias sobre estados atómicos descompuestos,
-    evitando cualquier contradicción de rangos unidos por 'a'.
-    """
     if es_presencia_unica and estado_foco is not None:
         if campo == "forma_hoja":
             return (
@@ -906,20 +879,12 @@ def _describir_biparticion_multiestado(campo, set_a, set_b, grupo, es_presencia_
 
 
 def _ordenar_ramas_menor_primero(ga, desc_a, gb, desc_b):
-    """
-    Garantiza que la rama con MENOR número de especies (elementos subordinados)
-    vaya primero en la tesa (a) y la de MAYOR número en la antítesa (b).
-    """
     if len(ga) > len(gb):
         return gb, desc_b, ga, desc_a
     return ga, desc_a, gb, desc_b
 
 
 def _resumir_rango_grupo(subgrupo, campo, tipo):
-    """
-    Combina todos los rangos de un subgrupo en un único rango simplificado
-    tomando el mínimo global y el máximo global (sin corchetes).
-    """
     mins, maxs = [], []
     todos_pares = True
     for sp in subgrupo:
@@ -955,20 +920,42 @@ def _resumir_rango_grupo(subgrupo, campo, tipo):
     return f"{vmin:g} unidades" if vmin == vmax else f"{vmin:g}-{vmax:g} unidades"
 
 
-def _bipartir_por_similitud(grupo, campo):
+# ==============================================================================
+# CONTROL DE CONTRADICCIONES EN CARACTERES MULTI-ESTADO
+# ==============================================================================
+# En caracteres multi-estado (forma_hoja, forma_foliolo, margen_hoja, base_hoja,
+# apice_hoja, subtipo_hoja, particularidades_vegetativas), una especie puede
+# presentar simultáneamente dos o más estados (ej. 'entero o dentado').
+#
+# Cuando existe una partición estrictamente disjunta (Paso 1), todas las
+# especies de la rama 'a' tienen sus estados dentro de un conjunto A y todas las
+# de la rama 'b' dentro de un conjunto disjunto B (A ∩ B = ∅). Por lo tanto,
+# ninguna copla subordinada podrá presentar un estado que contradiga la
+# decisión tomada en la copla superior.
+#
+# En cambio, cuando no existe partición disjunta y se recurre al Paso 2
+# (separar por presencia 'al menos en parte' de un estado foco 'e' vs 'nunca e'),
+# la rama que contiene a 'e' puede incluir especies con estados adicionales
+# distintos de 'e'. Si esa rama tiene elementos subordinados (> 1 especie),
+# en las coplas inferiores aparecerán estados que contradicen visualmente la
+# decisión tomada (ej. 'entero (al menos en parte)' -> 'dentado').
+#
+# Procedimiento implementado:
+#   1. En la primera pasada de buscar_mejor_biparticion (permitir_contradiccion=False),
+#      solo se aceptan biparticiones multi-estado estrictamente disjuntas (Paso 1),
+#      descartando cualquier carácter multi-estado que requiera Paso 2 con
+#      solapamiento para que el algoritmo avance a los siguientes criterios en
+#      CRITERIOS_PRIORIDAD.
+#   2. Únicamente si ningún otro carácter en toda la lista de prioridad logra
+#      dividir el grupo (segunda pasada con permitir_contradiccion=True), se
+#      habilita el Paso 2 como último recurso para evitar grupos sin resolver.
+# ==============================================================================
+
+def _bipartir_por_similitud(grupo, campo, permitir_contradiccion=True):
     """
     Bipartición guiada por similitud continua para forma_hoja, forma_foliolo y
-    margen_hoja:
-      1) Ordena los estados atómicos presentes según su índice de similitud
-         (relación largo-ancho en formas; gradiente lineal/entero -> dentado
-         -> lobulado en márgenes).
-      2) Busca cortes contiguos (u_1..u_i vs u_{i+1}..u_k) donde todas las
-         especies tengan sus estados contenidos íntegramente en uno de los dos
-         bloques contiguos, eligiendo el corte más balanceado y con mayor salto
-         de similitud. Así nunca se agrupan estados opuestos en la misma tesa.
-      3) Si ninguna división contigua es estrictamente disjunta debido a
-         especies con estados puente, separa por presencia vs ausencia de uno
-         de los estados extremos del gradiente.
+    margen_hoja. Si permitir_contradiccion=False, solo devuelve cortes contiguos
+    estrictamente disjuntos (Paso 1) y omite el Paso 2 (presencia/ausencia).
     """
     n = len(grupo)
     conjuntos = [sp[f"{campo}_estados"] for sp in grupo]
@@ -982,10 +969,9 @@ def _bipartir_por_similitud(grupo, campo):
     if len(universo) < 2:
         return None
 
-    # Paso 1: Cortes contiguos disjuntos sobre el gradiente de similitud
+    # Paso 1: Cortes contiguos disjuntos (sin contradicción posible en subordinados)
     mejor_corte = None
-    mejor_score = None  # (diff_balance, -brecha_similitud)
-
+    mejor_score = None
     for i in range(1, len(universo)):
         set_izq = set(universo[:i])
         set_der = set(universo[i:])
@@ -1010,8 +996,11 @@ def _bipartir_por_similitud(grupo, campo):
         desc_a, desc_b = _describir_biparticion_multiestado(campo, set_a, set_b, grupo)
         return ga, desc_a, gb, desc_b
 
-    # Paso 2: Si hay estados puente en todo corte contiguo, separar por uno de los
-    # estados extremos del gradiente (para mantener coherencia direccional)
+    # Si no se permiten contradicciones en subordinados, descartar Paso 2
+    if not permitir_contradiccion:
+        return None
+
+    # Paso 2 (último recurso): separación por presencia vs ausencia de estado extremo
     candidatos_extremos = [universo[0], universo[-1]]
     mejor_ext = None
     mejor_diff = n + 1
@@ -1021,7 +1010,7 @@ def _bipartir_por_similitud(grupo, campo):
         if len(ga) >= 1 and len(gb) >= 1:
             diff = abs(len(ga) - len(gb))
             if e in candidatos_extremos:
-                diff -= 0.1  # ligera preferencia por extremos del gradiente
+                diff -= 0.1
             if diff < mejor_diff:
                 mejor_diff = diff
                 mejor_ext = (e, ga, gb)
@@ -1037,17 +1026,16 @@ def _bipartir_por_similitud(grupo, campo):
     return None
 
 
-def _bipartir_multiestado(grupo, campo):
+def _bipartir_multiestado(grupo, campo, permitir_contradiccion=True):
     """
-    Despacha la bipartición multi-estado:
-      - Para forma_hoja, forma_foliolo y margen_hoja: utiliza el esquema de
-        similitud continua (_bipartir_por_similitud).
-      - Para subtipo_hoja, base_hoja, apice_hoja y particularidades_vegetativas:
-        busca partición disjunta de componentes conexos y, si no existe, separa
-        por presencia vs ausencia de un estado atómico único.
+    Despacha la bipartición multi-estado. Cuando permitir_contradiccion=False,
+    descarta el carácter si no admite partición estrictamente disjunta (Paso 1)
+    para evitar estados contradictorios en las ramas subordinadas.
     """
     if campo in CAMPOS_SIMILITUD_ORDENADA:
-        return _bipartir_por_similitud(grupo, campo)
+        return _bipartir_por_similitud(
+            grupo, campo, permitir_contradiccion=permitir_contradiccion
+        )
 
     n = len(grupo)
     conjuntos = [sp[f"{campo}_estados"] for sp in grupo]
@@ -1060,7 +1048,7 @@ def _bipartir_multiestado(grupo, campo):
     if len(universo) < 2:
         return None
 
-    # Paso 1: Intentar partición disjunta por componentes conexos de co-ocurrencia
+    # Paso 1: Partición disjunta por componentes conexos de co-ocurrencia
     ady = {e: set() for e in universo}
     for c in conjuntos:
         lista_c = list(c)
@@ -1117,7 +1105,11 @@ def _bipartir_multiestado(grupo, campo):
             desc_a, desc_b = _describir_biparticion_multiestado(campo, set_a, set_b, grupo)
             return ga, desc_a, gb, desc_b
 
-    # Paso 2: Sin partición disjunta completa -> presencia vs ausencia de un estado atómico S
+    # Si no se permiten contradicciones en subordinados, descartar Paso 2
+    if not permitir_contradiccion:
+        return None
+
+    # Paso 2 (último recurso): presencia vs ausencia de un estado atómico
     mejor_estado = None
     mejor_diff = n + 1
     for e in universo:
@@ -1142,19 +1134,17 @@ def _bipartir_multiestado(grupo, campo):
     return None
 
 
-def buscar_mejor_biparticion(grupo):
+def _buscar_biparticion_en_pasada(grupo, permitir_contradiccion):
     """
-    Recorre los criterios en el orden configurado y devuelve la primera
-    bipartición válida (grupo_a, desc_a, grupo_b, desc_b, criterio)
-    con la rama de menor tamaño siempre en 'a' y la mayor en 'b'.
+    Evalúa CRITERIOS_PRIORIDAD en orden estricto. Cuando permitir_contradiccion es
+    False, omite cualquier carácter multi-estado que no admita partición disjunta.
     """
     n = len(grupo)
-    if n < 2:
-        return None
-
     for prioridad, tipo, campo, etiqueta in CRITERIOS_PRIORIDAD:
         if tipo == "multi":
-            res = _bipartir_multiestado(grupo, campo)
+            res = _bipartir_multiestado(
+                grupo, campo, permitir_contradiccion=permitir_contradiccion
+            )
             if res is not None:
                 ga, desc_a, gb, desc_b = res
                 ga, desc_a, gb, desc_b = _ordenar_ramas_menor_primero(ga, desc_a, gb, desc_b)
@@ -1279,16 +1269,30 @@ def buscar_mejor_biparticion(grupo):
     return None
 
 
+def buscar_mejor_biparticion(grupo):
+    """
+    Busca la mejor bipartición en dos pasadas:
+      1) Pasada estricta (sin contradicción en subordinados): descarta caracteres
+         multi-estado con solapamiento y avanza a los siguientes criterios.
+      2) Pasada de respaldo (último recurso): solo se ejecuta si ningún otro
+         carácter disponible logró dividir el grupo.
+    """
+    n = len(grupo)
+    if n < 2:
+        return None
+
+    res = _buscar_biparticion_en_pasada(grupo, permitir_contradiccion=False)
+    if res is not None:
+        return res
+
+    return _buscar_biparticion_en_pasada(grupo, permitir_contradiccion=True)
+
+
 # ==============================================================================
 # CONSTRUCCIÓN DEL ÁRBOL DICOTÓMICO
 # ==============================================================================
 
 def construir_clave_dicotomica(submatriz, parte="A"):
-    """
-    Construye el árbol de coplas dicotómicas con enumeración nueva iniciando en 1
-    para Parte A o Parte B, colocando siempre la rama con menor número de
-    especies en 'a' y la mayor en 'b'.
-    """
     grupos_sin_resolver = []
     especies_resueltas = 0
     contador_id = [0]
@@ -1373,7 +1377,6 @@ def construir_clave_dicotomica(submatriz, parte="A"):
 
 
 def renderizar_destino(dest):
-    """Formatea el destino inmediato de una rama de copla."""
     if dest["tipo"] == "copla":
         return f"**{dest['id']}**"
     if dest["tipo"] == "especie":
@@ -1383,11 +1386,6 @@ def renderizar_destino(dest):
 
 
 def renderizar_arbol_indentado(nodo, nivel=0, sangria_unidad="\u00a0\u00a0\u00a0"):
-    """
-    Renderiza el árbol dicotómico en recorrido preorden con sangría progresiva
-    en el margen izquierdo mediante espacios no separables (evita bloques de código
-    en Markdown y preserva el formato de negritas y cursivas).
-    """
     if nodo is None:
         return []
 
@@ -1422,11 +1420,6 @@ def renderizar_arbol_indentado(nodo, nivel=0, sangria_unidad="\u00a0\u00a0\u00a0
 
 
 def dividir_partes_a_y_b(matriz):
-    """
-    Subdivide la matriz en:
-      - Parte A: plantas con hojas simples, reducidas o sin hojas aparentes
-      - Parte B: plantas con hojas compuestas
-    """
     parte_a, parte_b = [], []
     for sp in matriz:
         tipo = normalizar_ascii(sp.get("tipo_hoja", ""))
@@ -1438,7 +1431,6 @@ def dividir_partes_a_y_b(matriz):
 
 
 def generar_markdown_clave(matriz, archivo_xml, ruta_md_salida, ruta_csv_matriz=None):
-    """Construye las Partes A y B por separado y escribe la clave dicotómica en Markdown."""
     parte_a, parte_b = dividir_partes_a_y_b(matriz)
     raiz_a, stats_a = construir_clave_dicotomica(parte_a, parte="A")
     raiz_b, stats_b = construir_clave_dicotomica(parte_b, parte="B")
@@ -1456,7 +1448,7 @@ def generar_markdown_clave(matriz, archivo_xml, ruta_md_salida, ruta_csv_matriz=
         "",
         "## 1. Resumen de la Matriz, Criterios de Prioridad y Grupos Sin Resolver",
         "",
-        "La construcción de las coplas respeta el orden de evaluación configurado en la clave base e incorpora agrupación por similitud geométrica para `<forma_hoja>` y `<forma_foliolo>`, gradiente morfológico para `<margen_hoja>` (de entero/lineal a dentado y lobulado) y los rasgos adicionales (`<textura_enves>`, `<base_hoja>`, `<apice_hoja>`, `<largo_peciolo>`, `<espinas_pareadas>` y `<espinas_solitarias>`), omitiendo automáticamente cualquier carácter con `NA`.",
+        "La construcción de las coplas respeta el orden de evaluación configurado en la clave base e incorpora agrupación por similitud geométrica para `<forma_hoja>` y `<forma_foliolo>`, gradiente morfológico para `<margen_hoja>` (de entero/lineal a dentado y lobulado) y los rasgos adicionales (`<textura_enves>`, `<base_hoja>`, `<apice_hoja>`, `<largo_peciolo>`, `<espinas_pareadas>` y `<espinas_solitarias>`), omitiendo automáticamente cualquier carácter con `NA` y descartando caracteres multi-estado con solapamiento mientras existan otros criterios sin contradicción en los elementos subordinados.",
         "",
         "| Indicador | Parte A (Simples / reducidas) | Parte B (Compuestas) | Total |",
         "| :--- | :---: | :---: | :---: |",
