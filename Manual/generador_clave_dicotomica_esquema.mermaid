@@ -1,0 +1,134 @@
+flowchart TD
+    MAIN["__main__<br/>Parseo de argumentos CLI"] --> MAT["construir_matriz_desde_xml"]
+
+    subgraph ETAPA_1 ["1. Extracción y Matriz de Datos"]
+        MAT --> AUX_TXT["Auxiliares de texto y parseo:<br/>texto_limpio, normalizar_ascii,<br/>es_suculencia_incierta, parsear_rango_numerico,<br/>extraer_filotaxis_xml_respaldo, extraer_altura_max_m"]
+        MAT --> DESC["descomponer_estados"]
+    end
+
+    MAT -->|Opcional: --csv-matriz| CSV["exportar_matriz_csv"]
+    CSV --> SIM_IDX["obtener_indice_similitud"]
+
+    MAT --> GEN_MD["generar_markdown_clave"]
+
+    subgraph ETAPA_2 ["2. División y Construcción de Claves"]
+        GEN_MD --> DIV_AB["dividir_partes_a_y_b"]
+        DIV_AB -->|Parte A y Parte B| CONSTR["construir_clave_dicotomica<br/>(construir_raiz + procesar_nodo)"]
+        CONSTR --> BUSC["buscar_mejor_biparticion"]
+        BUSC --> PASADA["_buscar_biparticion_en_pasada"]
+        PASADA -->|_bipartir_multiestado| MULT["_bipartir_multiestado"]
+        MULT -->|CAMPOS_SIMILITUD_ORDENADA| SIM["_bipartir_por_similitud"]
+        SIM --> SIM_IDX
+        PASADA --> ORD["_ordenar_ramas_menor_primero"]
+        PASADA --> RANG["_resumir_rango_grupo"]
+        PASADA --> FMT_DESC["Auxiliares de redacción:<br/>_describir_par_categorico, _describir_biparticion_multiestado,<br/>_formatear_lista_estados, _describir_estado_cat,<br/>_pluralizar_descriptor_hoja, _unir_es"]
+    end
+
+    subgraph ETAPA_3 ["3. Renderizado de Salida"]
+        CONSTR --> REND["renderizar_arbol_indentado"]
+        REND --> REND_D["renderizar_destino"]
+        REND --> OUT["Escritura de clave_dicotomica.md<br/>y formateo de métricas"]
+    end
+
+    MAIN -.->|Utilidades sin uso en flujo principal| NO_FLOW["formatear_medida_cm,<br/>formatear_conteo_sin_corchetes"]
+2. Algoritmo de construir_matriz_desde_xml y descomponer_estados
+flowchart TD
+    INICIO["Inicio: leer Fichas_XML<br/>iterar cada nodo ficha"] --> TAX["Extraer nombre_cientifico, nombre_comun<br/>y altura_rango_m"]
+    TAX --> DA["Leer 35 campos de datos_adicionales<br/>(vacío o ausente -> 'DD')"]
+    DA --> FILO{"¿filotaxis == 'DD'?"}
+    FILO -->|Sí| FILO_RESP["extraer_filotaxis_xml_respaldo"]
+    FILO -->|No| NORM
+    FILO_RESP --> NORM["Normalizar campos:<br/>- part_norm == 'na' -> 'DD'<br/>- tipo_hoja == 'compuesta' -> base/apice = 'NA'<br/>- suculencia incierta -> suculencia_segura = 'DD'"]
+
+    NORM --> DERIV["Calcular 13 caracteres binarios derivados:<br/>tallo_monocaule, yemas_conicas, aguijones_conicos_tronco,<br/>glandulas_oliferas, culmos_huecos, tricomas_urticantes,<br/>costillas_tallo, corteza_exfoliante, hojas_diminutas,<br/>hojas_gigantes, foliolos_diminutos, lamina_ancha, hoja_lobulada"]
+
+    DERIV --> DECOMP["descomponer_estados para campos multi-estado"]
+
+    subgraph ALG_DECOMP ["descomponer_estados(valor, modo)"]
+        D1{"¿valor en NA/DD o en<br/>ESTADOS_ATOMICOS_PROTEGIDOS?"}
+        D1 -->|Sí| D_RET1["Retornar frozenset({valor}) intacto"]
+        D1 -->|No| D2{"¿modo == 'punto_y_coma'?"}
+        D2 -->|Sí| D_PYC["Split por ';' -> frozenset"]
+        D2 -->|No: 'conjuncion'| D_CONJ["Split por ',' o ' a ', ' o ', ' u ', ' y '<br/>(preserva compuestos con guion)"]
+    end
+
+    DECOMP --> FIN_MAT["Agregar fila a matriz"]
+3. Algoritmo de construir_clave_dicotomica (construir_raiz y procesar_nodo)
+flowchart TD
+    START_C["construir_clave_dicotomica(submatriz, parte)"] --> RAIZ{"¿parte == 'A'?"}
+
+    RAIZ -->|Sí: Simples / reducidas| RAIZ_A["ga: subtipo_hoja_estados == {'NA'}<br/>gb: subtipo_hoja_estados != {'NA'}"]
+    RAIZ -->|No: Compuestas| RAIZ_B["ga: subtipo_hoja_estados ∩ {'bipinnada','tripinnada'}<br/>gb: resto de especies"]
+
+    RAIZ_A --> CHECK_AB{"¿ga y gb no vacíos?"}
+    RAIZ_B --> CHECK_AB
+    CHECK_AB -->|No| PROC["procesar_nodo(submatriz)"]
+    CHECK_AB -->|Sí| ORD_R["_ordenar_ramas_menor_primero(ga, gb)<br/>Asignar id = 1"]
+    ORD_R --> REC_A["rama_a = procesar_nodo(ga)"]
+    ORD_R --> REC_B["rama_b = procesar_nodo(gb)"]
+
+    subgraph REC ["procesar_nodo(grupo)"]
+        P1{"¿len(grupo) == 1?"}
+        P1 -->|Sí| HOJA["Retornar nodo especie<br/>(especies_resueltas += 1)"]
+        P1 -->|No| P2["bipart = buscar_mejor_biparticion(grupo)"]
+        P2 --> P3{"¿bipart is None?"}
+        P3 -->|Sí| SIN_RES["Registrar en grupos_sin_resolver<br/>Retornar nodo sin_resolver"]
+        P3 -->|No| COPLA["Asignar siguiente_id()<br/>Recursión en ga y gb<br/>Retornar nodo copla"]
+    end
+4. Algoritmo de buscar_mejor_biparticion y _buscar_biparticion_en_pasada
+flowchart TD
+    B_IN["buscar_mejor_biparticion(grupo)"] --> P_1["_buscar_biparticion_en_pasada<br/>(grupo, permitir_contradiccion=False)"]
+    P_1 --> P_OK{"¿Encontró bipartición<br/>sin contradicción?"}
+    P_OK -->|Sí| B_RET["Retornar bipartición"]
+    P_OK -->|No| P_2["Último recurso:<br/>_buscar_biparticion_en_pasada<br/>(grupo, permitir_contradiccion=True)"]
+
+    subgraph PASADA_ALG ["_buscar_biparticion_en_pasada(grupo, permitir_contradiccion)"]
+        LOOP["Iterar CRITERIOS_PRIORIDAD en orden"] --> TIPO{"Tipo de criterio"}
+
+        TIPO -->|multi| T_MULTI["_bipartir_multiestado<br/>(grupo, campo, permitir_contradiccion)"]
+
+        TIPO -->|cat| T_CAT["Verificar sin 'DD' y sin 'NA'<br/>(si campo en CAMPOS_EXCLUIR_NA)"]
+        T_CAT --> T_CAT2{"¿len(estados) == 2?"}
+        T_CAT2 -->|Sí| T_CAT_BIN["Separar e_a vs e_b"]
+        T_CAT2 -->|No >2| T_CAT_N["Probar 1 estado vs resto y<br/>acumulación por frecuencia (Counter)<br/>minimizando |len(ga) - len(gb)|"]
+
+        TIPO -->|num_cm / num_fol / num_m| T_NUM["Parsear rangos (min, max) de todo el grupo"]
+        T_NUM --> T_NUM1["1) Buscar corte estricto:<br/>max <= t vs min > t"]
+        T_NUM1 --> T_NUM2{"¿Corte estricto hallado?"}
+        T_NUM2 -->|No| T_NUM3["2) Buscar corte en frontera:<br/>(max <= t, min < t) vs (min >= t, max > t)"]
+        T_NUM2 -->|Sí| T_NUM_FMT["Resumir rangos con _resumir_rango_grupo"]
+        T_NUM3 --> T_NUM_FMT
+
+        T_MULTI -->|Éxito| ORD_F["_ordenar_ramas_menor_primero y retornar"]
+        T_CAT_BIN --> ORD_F
+        T_CAT_N --> ORD_F
+        T_NUM_FMT -->|Si hubo corte| ORD_F
+        T_MULTI -->|None| LOOP
+        T_NUM_FMT -->|Sin corte| LOOP
+    end
+5. Algoritmos de Bipartición Multi-Estado (_bipartir_por_similitud y _bipartir_multiestado)
+5a. _bipartir_por_similitud (para forma_hoja, forma_foliolo, margen_hoja)
+flowchart TD
+    S_IN["Inicio: verificar sin 'DD' ni 'NA'<br/>Ordenar universo por obtener_indice_similitud"] --> S_P1["Paso 1: Probar cortes contiguos i = 1..k-1<br/>set_izq = universo[:i], set_der = universo[i:]"]
+    S_P1 --> S_DISJ["ga: estados <= set_izq<br/>gb: estados <= set_der"]
+    S_DISJ --> S_CHK{"¿len(ga) + len(gb) == n<br/>y ambos >= 1?"}
+    S_CHK -->|Sí| S_SCORE["Evaluar mejor score:<br/>(abs(len(ga)-len(gb)), -brecha_similitud)"]
+    S_SCORE --> S_RET1["Retornar mejor corte contiguo disjunto"]
+
+    S_CHK -->|Ningún corte disjunto| S_PERM{"¿permitir_contradiccion?"}
+    S_PERM -->|False| S_NONE["Retornar None<br/>(salta al siguiente criterio)"]
+    S_PERM -->|True| S_P2["Paso 2 (último recurso):<br/>Separar por presencia vs ausencia de un estado e<br/>(prioridad ligera a extremos universo[0], universo[-1])"]
+    S_P2 --> S_RET2["Ordenar menor primero y retornar"]
+5b. _bipartir_multiestado (para subtipo_hoja, base_hoja, apice_hoja, particularidades_vegetativas)
+flowchart TD
+    M_IN["Inicio: si campo in CAMPOS_SIMILITUD_ORDENADA<br/>delegar a _bipartir_por_similitud"] --> M_CHK["Verificar sin 'DD' y sin 'NA' (si aplica)<br/>¿len(universo) >= 2?"]
+    M_CHK --> M_GRAFO["Paso 1: Construir grafo de co-ocurrencia<br/>(arista entre estados que aparecen juntos en una especie)"]
+    M_GRAFO --> M_DFS["Extraer componentes conexos por DFS"]
+    M_DFS --> M_COMP{"¿len(componentes) >= 2?"}
+    M_COMP -->|Sí| M_PART["Probar 1 componente vs resto y acumulación<br/>minimizando |(n - cnt) - cnt|"]
+    M_PART --> M_RET1["Verificar ga <= set_a, gb <= set_b<br/>Ordenar menor primero y retornar"]
+
+    M_COMP -->|No| M_PERM{"¿permitir_contradiccion?"}
+    M_PERM -->|False| M_NONE["Retornar None<br/>(salta al siguiente criterio)"]
+    M_PERM -->|True| M_P2["Paso 2 (último recurso):<br/>Separar por presencia vs ausencia de estado e<br/>(excluyendo 'NA' y 'ninguna destacada')<br/>minimizando |len(ga) - len(gb)|"]
+    M_P2 --> M_RET2["Ordenar menor primero y retornar"]
