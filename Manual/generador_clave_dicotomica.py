@@ -413,6 +413,17 @@ def construir_matriz_desde_xml(xml_path):
         else:
             fila["costillas_tallo"] = "no"
 
+        if fila["peciolo"] in ("DD", "NA"):
+            fila["peciolo_alado"] = "NA"
+        else:
+            if (
+                "peciolo alado" in part_norm
+                or "peciolo anchamente alado" in part_norm
+            ):
+                fila["peciolo_alado"] = "si"
+            else:
+                fila["peciolo_alado"] = "no"
+
         if (
             "corteza exfoliante" in part_norm
             or "corteza papiracea exfoliante" in part_norm
@@ -421,6 +432,21 @@ def construir_matriz_desde_xml(xml_path):
             fila["corteza_exfoliante"] = "si"
         else:
             fila["corteza_exfoliante"] = "no"
+
+        if (
+            "corteza con vetas verdes fotosintéticas" in part_norm
+            or "corteza de árboles jóvenes es verde" in part_norm
+            or "corteza joven verdosa" in part_norm
+            or "ramillas cilíndricas verdes fotosinteticas" in part_norm
+            or "tallos columnares acostillados fotosinteticos" in part_norm
+            or "tallos triangulares acostillados fotosinteticos" in part_norm
+            or "tallos columnares acostillados fotosinteticos" in part_norm
+            or "tallos articulados en cladodios fotosinteticos" in part_norm
+        ):
+            fila["corteza_fotosintetica"] = "si"
+        else:
+            fila["corteza_fotosintetica"] = "no"
+
 
         sub_norm = normalizar_ascii(fila["subtipo_hoja"])
         r_largo = parsear_rango_numerico(fila["largo_hoja"], multiplicar_pares=False)
@@ -469,6 +495,18 @@ def construir_matriz_desde_xml(xml_path):
             fila["hoja_lobulada"] = "si"
         else:
             fila["hoja_lobulada"] = "no"
+            
+        if fila["fruto"] in ("DD", "NA"):
+            fila["fruto_carnoso"] = "NA"
+        elif fila["fruto"] in (
+                  "baya", "bellota", "drupa", 
+                  "fruto agregado carnoso", "hesperidio",
+                  "polidrupa agregada", "pomo", 
+                  "aquenios o drupeolas en sicono"
+                  ):
+            fila["fruto_carnoso"] = "si"
+        else:
+            fila["fruto_carnoso"] = "no"
 
         for campo in CAMPOS_MULTIESTADO_CONJ:
             fila[f"{campo}_estados"] = descomponer_estados(fila[campo], modo="conjuncion")
@@ -495,15 +533,17 @@ def exportar_matriz_csv(matriz, ruta_csv):
         "nombre_cientifico", "nombre_comun",
         "tipo_hoja", "subtipo_hoja", "ramificacion_tallo", "tallo_monocaule",
         "suculencia", "filotaxis", "roseta_apical", "costillas_tallo",
-        "forma_hoja", "forma_foliolo", "margen_hoja", "persistencia_hoja", "peciolo",
+        "forma_hoja", "forma_foliolo", "margen_hoja", "persistencia_hoja", 
+        "peciolo", "peciolo_alado",
         "espinas", "espinas_pareadas", "espinas_solitarias", "hoja_lobulada", "lamina_ancha",
-        "yemas_conicas", "latex", "corteza_exfoliante", "culmos_huecos",
+        "yemas_conicas", "latex", "corteza_exfoliante", 
+        "corteza_fotosintetica", "culmos_huecos",
         "glandulas_oliferas", "hojas_diminutas", "hojas_gigantes",
         "foliolos_diminutos", "particularidades_vegetativas",
         "textura_enves", "base_hoja", "apice_hoja", "largo_peciolo",
         "raices_adventicias", "madera_tallo", "aguijones_conicos_tronco",
         "foliolos_prim_numero", "largo_hoja", "largo_foliolo", "tricomas_urticantes",
-        "largo_estrobilos_fem", "fruto", "inflorescencia",
+        "largo_estrobilos_fem", "fruto_carnoso", "fruto", "inflorescencia",
         "simetria_floral", "perianto", "sexualidad_floral", "sistema_sexual",
         "altura_m", "supergrupo",
     ]
@@ -563,6 +603,7 @@ CRITERIOS_PRIORIDAD = [
     (5, "cat", "filotaxis", "Filotaxis (disposición foliar)"),
     (5, "cat", "costillas_tallo", "Presencia de costillas"),
     (5, "cat", "corteza_exfoliante", "Corteza exfoliante"),
+    (5, "cat", "corteza_fotosintetica", "Tallo fotosintético"),
     (6, "multi", "subtipo_hoja", "Morfología foliar"),
     (6, "cat", "peciolo", "Presencia de pecíolo"),
     (7, "cat", "foliolos_diminutos", "Folíolos diminutos (< 1 cm)"),
@@ -570,6 +611,7 @@ CRITERIOS_PRIORIDAD = [
     (8, "cat", "yemas_conicas", "Presencia de yemas apicales cónicas"),
     (8, "cat", "raices_adventicias", "Presencia de raices adventicias aereas"),
     (9, "cat", "glandulas_oliferas", "Glandulas oliferas"),
+    (9, "cat", "peciolo_alado", "Pecíolo marcadamente alado"),
     (9, "multi", "margen_hoja", "Margen de la hoja o folíolo"),
     (9, "num_cm", "largo_hoja", "Largo de la hoja"),
     (14, "cat", "latex", "Presencia de látex"),
@@ -583,6 +625,7 @@ CRITERIOS_PRIORIDAD = [
     (12, "num_cm", "largo_foliolo", "Largo del folíolo"),
     (13, "cat", "madera_tallo", "Lignificación del tallo"),
     (15, "num_cm", "largo_estrobilos_fem", "Largo de conos de semillas"),
+    (15, "cat", "fruto_carnoso", "Fruto carnoso"),
     (15, "cat", "fruto", "Tipo de fruto"),
     (15, "cat", "inflorescencia", "Tipo de inflorescencia"),
     (15, "cat", "simetria_floral", "Simetría floral"),
@@ -650,6 +693,8 @@ def _describir_estado_cat(campo, estado):
             return "Lamina foliar mas larga que ancha, no es orbicular, suborbicular, circular, ni anchamente ovada"
     if campo == "costillas_tallo":
         return "Tallo con costillas" if estado == "si" else "Tallo sin costillas"
+    if campo == "corteza_fotosintetica":
+        return "Corteza externa o tallo maduro verdes (al menos por parte)" if estado == "si" else "Corteza externa o tallo maduro no son verdes"      
     if campo == "raices_adventicias":
         return "Planta con raíces adventicias aereas" if estado == "si" else "Planta sin raíces adventicias aereas"
     if campo == "madera_tallo":
@@ -684,6 +729,12 @@ def _describir_estado_cat(campo, estado):
         if estado == "no":
             return "Hojas sésiles (sin pecíolo)"
         return "Pecíolo no aplicable"
+    if campo == "peciolo_alado":
+        if estado == "si":
+            return "Pecíolo marcadamente alado"
+        if estado == "no":
+            return "Pecíolo sin alas o con ala muy estrecha"
+        return "Pecíolo no aplicable"
     if campo == "forma_hoja":
         return f"Forma foliar {estado}"
     if campo == "forma_foliolo":
@@ -713,6 +764,10 @@ def _describir_estado_cat(campo, estado):
         if estado == "ninguna destacada":
             return "Sin particularidades vegetativas adicionales destacadas"
         return f"Particularidad vegetativa: {estado}"
+    if campo == "fruto_carnoso":
+        if estado == "NA":
+            return "Fruto no aplicable"
+        return f"Fruto carnoso al madurar" if estado == "si" else "Fruto seco al madurar"
     if campo == "fruto":
         return f"Fruto tipo {estado}" if estado != "NA" else "Sin fruto (gimnospermas)"
     if campo == "inflorescencia":
