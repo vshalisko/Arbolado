@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<fichas_arboles total_fichas="142">
+<fichas_arboles total_fichas="145">
   <ficha archivo="Acacia_baileyana.html">
     <metadata_archivo>
       <nombre_archivo>Acacia_baileyana.html</nombre_archivo>
@@ -145,7 +145,7 @@
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>lobulada</forma_hoja>
+      <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>lobulado</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
@@ -1233,6 +1233,95 @@
       <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
+  <ficha archivo="Bursera_multijuga.html">
+    <metadata_archivo>
+      <nombre_archivo>Bursera_multijuga.html</nombre_archivo>
+      <titulo_documento>Bursera multijuga</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
+      <tipo_hojas>Hojas imparipinnadas alternas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Papelillo colorado</nombre_comun>
+      <nombre_cientifico>Bursera multijuga</nombre_cientifico>
+      <autor_taxonomico>Engl.</autor_taxonomico>
+      <nombre_completo>Bursera multijuga Engl.</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Burseraceae</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Bursera pringlei</i> S.Watson; <i>Bursera rubra</i> (Rose) L.Riley</sinonimos>
+      <nombres_comunes etiqueta_original="Nombres comunes">cuajiote amarillo (es), copalillo (es), red-barked torchwood (es)</nombres_comunes>
+      <origen etiqueta_original="Origen">México (occidente y noroeste)</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">2–12 m</altura>
+      <hojas etiqueta_original="Hojas">imparipinnadas, con 17–23 folíolos angostamente lanceolados, margen serrado a crenado, raquis angostamente alado, alternas, caducas</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores pequeñas de perianto trímero en panículas; flores imperfectas; fruto cápsula trivalvada subesférica</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">verano</floracion>
+      <fructificacion etiqueta_original="Fructificación">verano–otoño</fructificacion>
+    </datos_caracteristicas>
+    <notas>Árbol nativo de selvas tropicales secas, corteza papirácea pardo-rojiza exfoliante con resina algo aromática.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Bursera_multijuga/BM_Hoja.jpg</ruta>
+        <pie_de_foto>Hojas imparipinnadas con folíolos de margen aserrado</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Bursera_multijuga/BM_Corteza.jpg</ruta>
+        <pie_de_foto>Corteza pardo-rojiza papirácea exfoliante</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Bursera_multijuga/BM_Inflorescencia.jpg</ruta>
+        <pie_de_foto>Panículas axilares con flores amarillento-verdosas</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Bursera_multijuga/BM_Fruto.jpg</ruta>
+        <pie_de_foto>Cápsulas trivalvadas subesféricas</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>López Velázquez, R. et al. (2011). <i>Árboles de las barrancas de los ríos Santiago y Verde</i>. CEA Jalisco, Guadalajara.</referencia>
+      <referencia>De la Cerda-Lemus, M.E. (2011). La familia Burseraceae en el estado de Aguascalientes, México. <i>Acta Botanica Mexicana</i>, 94, 1–25.</referencia>
+    </referencias>
+    <datos_adicionales>
+      <supergrupo>Eudicotiledóneas rósidas</supergrupo>
+      <ruderal>no</ruderal>
+      <medicinal>no</medicinal>
+      <tipo_hoja>compuesta</tipo_hoja>
+      <subtipo_hoja>imparipinnada</subtipo_hoja>
+      <persistencia_hoja>caduca</persistencia_hoja>
+      <forma_hoja>alargada</forma_hoja>
+      <peciolo>si</peciolo>
+      <margen_hoja>crenado-aserrado</margen_hoja>
+      <foliolos_prim_numero>[17-23]</foliolos_prim_numero>
+      <largo_hoja>[10-22]</largo_hoja>
+      <largo_foliolo>[2-4.5]</largo_foliolo>
+      <sistema_sexual>dioica</sistema_sexual>
+      <inflorescencia>panículas</inflorescencia>
+      <simetria_floral>actinomorfa</simetria_floral>
+      <perianto>desarrollado</perianto>
+      <sexualidad_floral>unisexuales</sexualidad_floral>
+      <fruto>cápsula</fruto>
+      <largo_estrobilos_fem>NA</largo_estrobilos_fem>
+      <espinas>no</espinas>
+      <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>corteza papirácea exfoliante con exudado resinoso aromático</particularidades_vegetativas>
+      <forma_foliolo>lanceolada</forma_foliolo>
+      <textura_enves>pubescente</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>[2.5-3]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
+    </datos_adicionales>
+  </ficha>  
   <ficha archivo="Byrsonima_crassifolia.html">
     <metadata_archivo>
       <nombre_archivo>Byrsonima_crassifolia.html</nombre_archivo>
@@ -2579,7 +2668,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">dama de noche (es), jazmín de noche (es), night-blooming jessamine (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–4 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas a lanceoladas, margen entero, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores blancas o verdosas, tubulares, fruto en forma de baya blanca o púrpura</estructuras_reproductivas>
@@ -2851,7 +2940,7 @@
       <floracion etiqueta_original="Floración">primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
     </datos_caracteristicas>
-    <notas>Especie con frutos comestibles, de uso medicinal y ornamental.</notas>
+    <notas>Especie con frutos comestibles, de uso medicinal y ornamental. Presenta espinas escasas.</notas>
     <imagenes>
       <imagen>
         <ruta>Citrus_reticulata/CR_Hoja.jpg</ruta>
@@ -2894,7 +2983,7 @@
       <sexualidad_floral>perfectas</sexualidad_floral>
       <fruto>hesperidio</fruto>
       <largo_estrobilos_fem>NA</largo_estrobilos_fem>
-      <espinas>no</espinas>
+      <espinas>si</espinas>
       <latex>no</latex>
       <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
       <filotaxis>alternas</filotaxis>
@@ -5057,7 +5146,7 @@
       <origen etiqueta_original="Origen">Asia tropical, desde India hasta Australia</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos excepto CUTonala</presencia_en_cus_metropolitanos>
-      <altura etiqueta_original="Altura">5–15 m en cultivo, ocasionalmente hasta 25 m</altura>
+      <altura etiqueta_original="Altura">5–15 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovado-lanceoladas, con margen entero, brillantes, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias e infrutescencias en forma de sicono, flores diminutas internas, sicono rojo al madurar</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">todo el año</floracion>
@@ -5093,7 +5182,7 @@
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>ovado-lanceolada</forma_hoja>
+      <forma_hoja>ovado-lanceolada, elíptica u oblonga</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
@@ -5116,7 +5205,7 @@
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>glabra</textura_enves>
       <base_hoja>cuneada a redondeada</base_hoja>
-      <apice_hoja>acuminada a caudada</apice_hoja>
+      <apice_hoja>acuminada a cuspidata</apice_hoja>
       <largo_peciolo>[1-2]</largo_peciolo>
       <espinas_pareadas>NA</espinas_pareadas>
       <espinas_solitarias>NA</espinas_solitarias>
@@ -5269,7 +5358,7 @@
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>ovado-elíptica</forma_hoja>
+      <forma_hoja>ovado-elíptica a elíptica</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
@@ -5536,7 +5625,7 @@
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>perenne</persistencia_hoja>
-      <forma_hoja>elíptica a ovada</forma_hoja>
+      <forma_hoja>lanceolada, elíptica a ovada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
@@ -5559,7 +5648,7 @@
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>glabra</textura_enves>
       <base_hoja>cuneada a redondeada</base_hoja>
-      <apice_hoja>acuminada</apice_hoja>
+      <apice_hoja>acuminada a atenuada</apice_hoja>
       <largo_peciolo>[1-2.5]</largo_peciolo>
       <espinas_pareadas>NA</espinas_pareadas>
       <espinas_solitarias>NA</espinas_solitarias>
@@ -5589,7 +5678,7 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–15 m</altura>
-      <hojas etiqueta_original="Hojas">simples, suborbiculares, corddas en la base, con pecíolos rojizos, nervaduras prominentes, alternas, perennes</hojas>
+      <hojas etiqueta_original="Hojas">simples, suborbiculares, cordadas en la base, con pecíolos rojizos, nervaduras prominentes, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencia en forma de siconos axilares de color verde a púrpura</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">todo el año</floracion>
       <fructificacion etiqueta_original="Fructificación">todo el año</fructificacion>
@@ -6094,7 +6183,7 @@
       <largo_peciolo>[10-25]</largo_peciolo>
       <espinas_pareadas>NA</espinas_pareadas>
       <espinas_solitarias>NA</espinas_solitarias>
-      <raices_adventicias>si</raices_adventicias>
+      <raices_adventicias>no</raices_adventicias>
       <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
@@ -6332,7 +6421,7 @@
       <tipo_hoja>simple</tipo_hoja>
       <subtipo_hoja>NA</subtipo_hoja>
       <persistencia_hoja>caduca</persistencia_hoja>
-      <forma_hoja>ovada a cordada</forma_hoja>
+      <forma_hoja>anchamente ovada a cordada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>dentado</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
@@ -6832,7 +6921,7 @@
       <floracion etiqueta_original="Floración">primavera-verano</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
     </datos_caracteristicas>
-    <notas>Árbol nativo se selvas tropicales secas con uso alimenticio, medicinal, forrajero, ornamental.</notas>
+    <notas>Árbol nativo se selvas tropicales secas con uso alimenticio, medicinal, forrajero, ornamental. Ramas jovenes y frutos de color rojizo.</notas>
     <imagenes>
       <imagen>
         <ruta>Leucaena_esculenta/LE_Hoja.jpg</ruta>
@@ -6848,7 +6937,7 @@
       </imagen>
       <imagen>
         <ruta>Leucaena_esculenta/LE_Fruto.jpg</ruta>
-        <pie_de_foto>Vainas lineares, rojizos al madurar</pie_de_foto>
+        <pie_de_foto>Vainas lineares, rojizas al madurar</pie_de_foto>
       </imagen>
     </imagenes>
     <referencias>
@@ -6887,6 +6976,95 @@
       <base_hoja>oblicua</base_hoja>
       <apice_hoja>aguda</apice_hoja>
       <largo_peciolo>[2-5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
+    </datos_adicionales>
+  </ficha>
+  <ficha archivo="Leucaena_leucocephala.html">
+    <metadata_archivo>
+      <nombre_archivo>Leucaena_leucocephala.html</nombre_archivo>
+      <titulo_documento>Leucaena leucocephala</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
+      <tipo_hojas>Hojas compuestas bipinnadas alternas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Guaje blanco</nombre_comun>
+      <nombre_cientifico>Leucaena leucocephala</nombre_cientifico>
+      <autor_taxonomico>(Lam.) de Wit</autor_taxonomico>
+      <nombre_completo>Leucaena leucocephala (Lam.) de Wit</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Mimosa leucocephala</i> Lam., <i>Leucaena glauca</i> (Willd.) Benth.</sinonimos>
+      <nombres_comunes etiqueta_original="Nombres comunes">tepeguaje dormilón (es), huaxim (es), white leadtree (en)</nombres_comunes>
+      <origen etiqueta_original="Origen">México, Centroamérica y Antillas</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">6–12 m</altura>
+      <hojas etiqueta_original="Hojas">bipinnadas, 3–8 pares de pinnas, 11–24 pares de folíolos elípticos por pinna, con glandula en haz, alternas, perennes</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">cabezuelas globosas de flores blancas o crema en fascículos axilares; fruto vaina plana, linear-oblonga, de 11–20 cm de largo</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">todo el año</floracion>
+      <fructificacion etiqueta_original="Fructificación">todo el año</fructificacion>
+    </datos_caracteristicas>
+    <notas>Árbol o arbusto nativo de selvas tropicales secas, con uso alimenticio, forrajero, medicinal y ornamental.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Leucaena_leucocephala/LL_Hoja.jpg</ruta>
+        <pie_de_foto>Hojas bipinnadas con numerosos folíolos</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Leucaena_leucocephala/LL_Corteza.jpg</ruta>
+        <pie_de_foto>Corteza grisácea, lisa a ligeramente fisurada</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Leucaena_leucocephala/LL_Inflorescencia.jpg</ruta>
+        <pie_de_foto>Cabezuelas globosas con flores blancas</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Leucaena_leucocephala/LL_Fruto.jpg</ruta>
+        <pie_de_foto>Vainas planas pardo-rojizas al madurar</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>Zárate Pedroche, S. (1994). Revisión del género <i>Leucaena</i> en México. <i>Anales del Instituto de Biología Universidad Nacional Autónoma de México Ser. Bot.</i>, 65(2), 83-162.</referencia>
+      <referencia>Grether, R., et al. (2006). Mimosaceae. Tribu Mimoseae. <i>Flora del Valle de Tehuacán-Cuicatlán</i>, 44, 1-108.</referencia>
+    </referencias>
+    <datos_adicionales>
+      <supergrupo>Eudicotiledóneas rósidas</supergrupo>
+      <ruderal>no</ruderal>
+      <medicinal>si</medicinal>
+      <tipo_hoja>compuesta</tipo_hoja>
+      <subtipo_hoja>bipinnada</subtipo_hoja>
+      <persistencia_hoja>perenne</persistencia_hoja>
+      <forma_hoja>alargada</forma_hoja>
+      <peciolo>si</peciolo>
+      <margen_hoja>entero</margen_hoja>
+      <foliolos_prim_numero>[3-8] pares</foliolos_prim_numero>
+      <largo_hoja>[10-25]</largo_hoja>
+      <largo_foliolo>[0.9-1.5]</largo_foliolo>
+      <sistema_sexual>monoica</sistema_sexual>
+      <inflorescencia>fascículos axilares o racimos de cabezuelas globosas</inflorescencia>
+      <simetria_floral>actinomorfa</simetria_floral>
+      <perianto>desarrollado</perianto>
+      <sexualidad_floral>perfectas</sexualidad_floral>
+      <fruto>vaina</fruto>
+      <largo_estrobilos_fem>NA</largo_estrobilos_fem>
+      <espinas>no</espinas>
+      <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>elíptica</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada</base_hoja>
+      <apice_hoja>aguda</apice_hoja>
+      <largo_peciolo>[1-4]</largo_peciolo>
       <espinas_pareadas>NA</espinas_pareadas>
       <espinas_solitarias>NA</espinas_solitarias>
       <raices_adventicias>no</raices_adventicias>
@@ -7092,12 +7270,12 @@
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">5–12 m</altura>
-      <hojas etiqueta_original="Hojas">bipinnadas de 15-25 cm de largo, con 9-12 pares de pinnas y 30-60 de folíolos, pecíolo con un nectario en ház, alternas, caducas</hojas>
-      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">pequeñas de color crema, en espigas, fruto vaina de hasta 25 cm de largo, papirácea, con margenes persistentes</estructuras_reproductivas>
-      <floracion etiqueta_original="Floración">invierno-primavera</floracion>
-      <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
+      <hojas etiqueta_original="Hojas">bipinnadas de 15-25 cm de largo, con 8-17 pares de pinnas y 25-50 pares de folíolos, pecíolo con un nectario en ház, alternas, caducas</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores pequeñas de color crema, en espigas, fruto vaina de hasta 25 cm de largo, papirácea, con margenes persistentes</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">otoño-primavera</floracion>
+      <fructificacion etiqueta_original="Fructificación">invierno-verano</fructificacion>
     </datos_caracteristicas>
-    <notas>Árbol común en las selvas secas. Se usa para construcción en las zonas rurales.</notas>
+    <notas>Árbol común en las selvas secas. Se usa como maderable y para construcción en las zonas rurales.</notas>
     <imagenes>
       <imagen>
         <ruta>Lysiloma_acapulcense/LA_Hoja.jpg</ruta>
@@ -7147,11 +7325,100 @@
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
       <particularidades_vegetativas>NA</particularidades_vegetativas>
-      <forma_foliolo>linear-oblonga</forma_foliolo>
-      <textura_enves>pubescente</textura_enves>
+      <forma_foliolo>linear</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
       <base_hoja>oblicua</base_hoja>
-      <apice_hoja>obtusa a aguda</apice_hoja>
+      <apice_hoja>truncada</apice_hoja>
       <largo_peciolo>[2-5]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
+    </datos_adicionales>
+  </ficha>
+  <ficha archivo="Lysiloma_divaricatum.html">
+    <metadata_archivo>
+      <nombre_archivo>Lysiloma_divaricatum.html</nombre_archivo>
+      <titulo_documento>Lysiloma divaricatum</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
+      <tipo_hojas>Hojas compuestas bipinnadas alternas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Tepemezquite</nombre_comun>
+      <nombre_cientifico>Lysiloma divaricatum</nombre_cientifico>
+      <autor_taxonomico>(Jacq.) J.F.Macbr.</autor_taxonomico>
+      <nombre_completo>Lysiloma divaricatum (Jacq.) J.F.Macbr.</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Fabaceae (subfam. Mimosoideae)</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Lysiloma microphyllum</i> Benth.</sinonimos>
+      <nombres_comunes etiqueta_original="Nombres comunes">tepeguaje negro (es), mauto (es), palo prieto (es), littleleaf lysiloma (en)</nombres_comunes>
+      <origen etiqueta_original="Origen">México y Centroamérica</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">5–10 m</altura>
+      <hojas etiqueta_original="Hojas">bipinnadas de 10-15 cm de largo, con 5-15 pares de pinnas y 15-40 de folíolos, pecíolo con un nectario en ház, alternas, caducas</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores pequeñas de color blanco, en cabezuelas globosas, fruto vaina de hasta 20 cm de largo, papirácea, con margenes persistentes</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">verano-otoño</floracion>
+      <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
+    </datos_caracteristicas>
+    <notas>Árbol común en las selvas secas. Corteza puede desprender en tiras. Se usa como combustible y para construcción en las zonas rurales.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Lysiloma_divaricatum/LD_Hoja.jpg</ruta>
+        <pie_de_foto>Hojas bipinnadas con foliolos pequeños</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Lysiloma_divaricatum/LD_Corteza.jpg</ruta>
+        <pie_de_foto>Corteza griz-parduzco</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Lysiloma_divaricatum/LD_Inflorescencia.jpg</ruta>
+        <pie_de_foto>Cabezuelas de flores blancas diminutas pentámeras</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Lysiloma_divaricatum/LD_Fruto.jpg</ruta>
+        <pie_de_foto>Vainas aplanadas papiráceas</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>López Velázquez, R. et al. (2011). <i>Árboles de las barrancas de los ríos Santiago y Verde</i>. CEA Jalisco, Guadalajara.</referencia>
+      <referencia>Andrade-M., G. (2007). <i>Lysiloma</i>. <i>Flora del Bajío y de regiones adyacentes</i>, 150, 131-139.</referencia>
+    </referencias>
+    <datos_adicionales>
+      <supergrupo>Eudicotiledóneas rósidas</supergrupo>
+      <ruderal>no</ruderal>
+      <medicinal>no</medicinal>
+      <tipo_hoja>compuesta</tipo_hoja>
+      <subtipo_hoja>bipinnada</subtipo_hoja>
+      <persistencia_hoja>caduca</persistencia_hoja>
+      <forma_hoja>alargada</forma_hoja>
+      <peciolo>si</peciolo>
+      <margen_hoja>entero</margen_hoja>
+      <foliolos_prim_numero>[5-15] pares</foliolos_prim_numero>
+      <largo_hoja>[10-16]</largo_hoja>
+      <largo_foliolo>[0.3-0.6]</largo_foliolo>
+      <sistema_sexual>monoica</sistema_sexual>
+      <inflorescencia>fasciculos de cabezuelas globosas</inflorescencia>
+      <simetria_floral>actinomorfa</simetria_floral>
+      <perianto>desarrollado</perianto>
+      <sexualidad_floral>perfectas</sexualidad_floral>
+      <fruto>vaina</fruto>
+      <largo_estrobilos_fem>NA</largo_estrobilos_fem>
+      <espinas>no</espinas>
+      <latex>no</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>NA</particularidades_vegetativas>
+      <forma_foliolo>linear</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>truncada</base_hoja>
+      <apice_hoja>obtusa a aguda</apice_hoja>
+      <largo_peciolo>[1-2.5]</largo_peciolo>
       <espinas_pareadas>NA</espinas_pareadas>
       <espinas_solitarias>NA</espinas_solitarias>
       <raices_adventicias>no</raices_adventicias>
@@ -10220,7 +10487,7 @@
       <persistencia_hoja>perenne</persistencia_hoja>
       <forma_hoja>palmatilobulada</forma_hoja>
       <peciolo>si</peciolo>
-      <margen_hoja>dentado-glanduloso</margen_hoja>
+      <margen_hoja>dentado</margen_hoja>
       <foliolos_prim_numero>NA</foliolos_prim_numero>
       <largo_hoja>[30-50]</largo_hoja>
       <largo_foliolo>NA</largo_foliolo>
