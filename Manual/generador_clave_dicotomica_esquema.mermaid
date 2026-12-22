@@ -32,7 +32,8 @@ flowchart TD
 
     MAIN -.->|Utilidades sin uso en flujo principal| NO_FLOW["formatear_medida_cm,<br/>formatear_conteo_sin_corchetes"]
 
-flowchart TD
+%%2. Algoritmo de construir_matriz_desde_xml y descomponer_estados
+%%flowchart TD
     INICIO["Inicio: leer Fichas_XML<br/>iterar cada nodo ficha"] --> TAX["Extraer nombre_cientifico, nombre_comun<br/>y altura_rango_m"]
     TAX --> DA["Leer 35 campos de datos_adicionales<br/>(vacío o ausente -> 'DD')"]
     DA --> FILO{"¿filotaxis == 'DD'?"}
@@ -54,7 +55,8 @@ flowchart TD
 
     DECOMP --> FIN_MAT["Agregar fila a matriz"]
 
-flowchart TD
+%%3. Algoritmo de construir_clave_dicotomica (construir_raiz y procesar_nodo)
+%%flowchart TD
     START_C["construir_clave_dicotomica(submatriz, parte)"] --> RAIZ{"¿parte == 'A'?"}
 
     RAIZ -->|Sí: Simples / reducidas| RAIZ_A["ga: subtipo_hoja_estados == {'NA'}<br/>gb: subtipo_hoja_estados != {'NA'}"]
@@ -76,7 +78,8 @@ flowchart TD
         P3 -->|No| COPLA["Asignar siguiente_id()<br/>Recursión en ga y gb<br/>Retornar nodo copla"]
     end
 
-flowchart TD
+%%4. Algoritmo de buscar_mejor_biparticion y _buscar_biparticion_en_pasada
+%%flowchart TD
     B_IN["buscar_mejor_biparticion(grupo)"] --> P_1["_buscar_biparticion_en_pasada<br/>(grupo, permitir_contradiccion=False)"]
     P_1 --> P_OK{"¿Encontró bipartición<br/>sin contradicción?"}
     P_OK -->|Sí| B_RET["Retornar bipartición"]
@@ -107,7 +110,9 @@ flowchart TD
         T_NUM_FMT -->|Sin corte| LOOP
     end
 
-flowchart TD
+%%5. Algoritmos de Bipartición Multi-Estado (_bipartir_por_similitud y _bipartir_multiestado)
+%%5a. _bipartir_por_similitud (para forma_hoja, forma_foliolo, margen_hoja)
+%%flowchart TD
     S_IN["Inicio: verificar sin 'DD' ni 'NA'<br/>Ordenar universo por obtener_indice_similitud"] --> S_P1["Paso 1: Probar cortes contiguos i = 1..k-1<br/>set_izq = universo[:i], set_der = universo[i:]"]
     S_P1 --> S_DISJ["ga: estados <= set_izq<br/>gb: estados <= set_der"]
     S_DISJ --> S_CHK{"¿len(ga) + len(gb) == n<br/>y ambos >= 1?"}
@@ -119,7 +124,8 @@ flowchart TD
     S_PERM -->|True| S_P2["Paso 2 (último recurso):<br/>Separar por presencia vs ausencia de un estado e<br/>(prioridad ligera a extremos universo[0], universo[-1])"]
     S_P2 --> S_RET2["Ordenar menor primero y retornar"]
 
-flowchart TD
+%%5b. _bipartir_multiestado (para subtipo_hoja, base_hoja, apice_hoja, particularidades_vegetativas)
+%%flowchart TD
     M_IN["Inicio: si campo in CAMPOS_SIMILITUD_ORDENADA<br/>delegar a _bipartir_por_similitud"] --> M_CHK["Verificar sin 'DD' y sin 'NA' (si aplica)<br/>¿len(universo) >= 2?"]
     M_CHK --> M_GRAFO["Paso 1: Construir grafo de co-ocurrencia<br/>(arista entre estados que aparecen juntos en una especie)"]
     M_GRAFO --> M_DFS["Extraer componentes conexos por DFS"]
