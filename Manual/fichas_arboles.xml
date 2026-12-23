@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<fichas_arboles total_fichas="147">
+<fichas_arboles total_fichas="148">
   <ficha archivo="Acacia_baileyana.html">
     <metadata_archivo>
       <nombre_archivo>Acacia_baileyana.html</nombre_archivo>
@@ -12733,6 +12733,95 @@
       <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
+  <ficha archivo="Washingtonia_filifera.html">
+    <metadata_archivo>
+      <nombre_archivo>Washingtonia_filifera.html</nombre_archivo>
+      <titulo_documento>Washingtonia filifera</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie frecuente</frecuencia_abundancia>
+      <tipo_hojas>Hojas simples alternas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Palma de California</nombre_comun>
+      <nombre_cientifico>Washingtonia filifera</nombre_cientifico>
+      <autor_taxonomico>(Linden ex André) H.Wendl. ex de Bary</autor_taxonomico>
+      <nombre_completo>Washingtonia filifera (Linden ex André) H.Wendl. ex de Bary</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Arecaceae</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Washingtonia filamentosa</i> (H.Wendl. ex Franceschi) Kuntze</sinonimos>
+      <nombres_comunes etiqueta_original="Nombres comunes">palma abanico (es), palma del desierto (es), California fan palm (en)</nombres_comunes>
+      <origen etiqueta_original="Origen">Suroeste de EE. UU. y noroeste de México (Baja California)</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">9–15 m</altura>
+      <hojas etiqueta_original="Hojas">simples, palmado partidas, gris-verdosas, con abundantes fibras blancas marginales, pecíolo verde espinoso, alternas, perennes</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias panículas largas colgantes que rebasan la copa; flores blancas hermafroditas; fruto drupa negra de hasta 1 cm</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">primavera-verano</floracion>
+      <fructificacion etiqueta_original="Fructificación">otoño-invierno</fructificacion>
+    </datos_caracteristicas>
+    <notas>Presenta un tronco grueso y columnar (puede exceder 50 cm de diámetro). Desarrolla una “falda” de hojas secas colgantes si no se poda. Se hibrida con <i>Washingtonia robusta</i> produciendo <i>W.</i> × <i>filibusta</i> hort. ex Hodel.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Washingtonia_filifera/WF_Hoja.jpg</ruta>
+        <pie_de_foto>Hojas palmadas con fibras filamentosas en los márgenes</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Washingtonia_filifera/WF_Corteza.jpg</ruta>
+        <pie_de_foto>Tronco algo grueso, grisáceo, con cicatrices de peciolos</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Washingtonia_filifera/WF_Inflorescencia.jpg</ruta>
+        <pie_de_foto>Infrutescencias largas colgantes de color beige pálido</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Washingtonia_filifera/WF_Peciolos.jpg</ruta>
+        <pie_de_foto>Acercamiento a los peciolos</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>Courtright, G. (1988). <i>Tropicals</i>. Timber Press, Portland, Oregon.</referencia>
+      <referencia>Kershner, B. et al. (2008). <i>Field guide to trees of North America</i>. Sterling, New York-London.</referencia>
+    </referencias>
+    <datos_adicionales>
+      <supergrupo>Monocotiledóneas</supergrupo>
+      <ruderal>no</ruderal>
+      <medicinal>no</medicinal>
+      <tipo_hoja>simple</tipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
+      <persistencia_hoja>perenne</persistencia_hoja>
+      <forma_hoja>palmadopartida</forma_hoja>
+      <peciolo>si</peciolo>
+      <margen_hoja>entero</margen_hoja>
+      <foliolos_prim_numero>NA</foliolos_prim_numero>
+      <largo_hoja>[100-200]</largo_hoja>
+      <largo_foliolo>NA</largo_foliolo>
+      <sistema_sexual>monoica</sistema_sexual>
+      <inflorescencia>panículas colgantes</inflorescencia>
+      <simetria_floral>actinomorfa</simetria_floral>
+      <perianto>desarrollado</perianto>
+      <sexualidad_floral>perfectas</sexualidad_floral>
+      <fruto>drupa</fruto>
+      <largo_estrobilos_fem>NA</largo_estrobilos_fem>
+      <espinas>si</espinas>
+      <latex>no</latex>
+      <ramificacion_tallo>no se ramifica (monocaule)</ramificacion_tallo>
+      <filotaxis>en rosetas apicales</filotaxis>
+      <roseta_apical>si</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>abundantes fibras blancas marginales en la lámina; pecíolo espinoso</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>envainadora</base_hoja>
+      <apice_hoja>acuminada</apice_hoja>
+      <largo_peciolo>[100-200]</largo_peciolo>
+      <espinas_pareadas>no</espinas_pareadas>
+      <espinas_solitarias>no</espinas_solitarias>
+      <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>no</madera_tallo>
+    </datos_adicionales>
+  </ficha>  
   <ficha archivo="Washingtonia_robusta.html">
     <metadata_archivo>
       <nombre_archivo>Washingtonia_robusta.html</nombre_archivo>
@@ -12750,25 +12839,26 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Arecaceae</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Washingtonia filifera</i> var. <i>robusta</i> Parish</sinonimos>
       <nombres_comunes etiqueta_original="Nombres comunes">palma de California (es), fan palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">noroeste de México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">20–30 m</altura>
-      <hojas etiqueta_original="Hojas">simples, palmado partidas, con segmentos acanalados, pecíolo espinoso, alternas, persistentes</hojas>
+      <hojas etiqueta_original="Hojas">simples, palmado partidas, con escasas fibras marginales, peciolo con base pardo-rojiza fuertemente armada con espinas, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias paniculas colgantes, flores blancas; fruto drupa negra al madurar, pequeña</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">invierno-primavera</floracion>
       <fructificacion etiqueta_original="Fructificación">todo el año</fructificacion>
     </datos_caracteristicas>
-    <notas>Palma ornamental ampliamente cultivada en zonas cálidas y áridas. Puede desarrollar una “falda” de hojas secas colgantes si no se poda.</notas>
+    <notas>Palma ornamental ampliamente cultivada en zonas cálidas y áridas. Presenta un tronco alto y algo delgado (hasta 50 cm de diámetro). Especie se hibrida fácilmente con <i>Washingtonia filifera</i> produciendo <i>W.</i> × <i>filibusta</i> hort. ex Hodel.</notas>
     <imagenes>
       <imagen>
         <ruta>Washingtonia_robusta/WR_Hoja.jpg</ruta>
-        <pie_de_foto>Hojas palmadas con segmentos filamentosos en el margen</pie_de_foto>
+        <pie_de_foto>Hojas palmadas de color verde oscuro</pie_de_foto>
       </imagen>
       <imagen>
         <ruta>Washingtonia_robusta/WR_Corteza.jpg</ruta>
-        <pie_de_foto>Tronco delgado, recto, gris claro, anillado</pie_de_foto>
+        <pie_de_foto>Tronco delgado, recto, gris claro</pie_de_foto>
       </imagen>
       <imagen>
         <ruta>Washingtonia_robusta/WR_Infrutescencia.jpg</ruta>
@@ -12776,11 +12866,11 @@
       </imagen>
       <imagen>
         <ruta>Washingtonia_robusta/WR_Copa.jpg</ruta>
-        <pie_de_foto>Copa con hojas verdes y secas</pie_de_foto>
+        <pie_de_foto>Copa densa con segmentos colgantes de las hojas</pie_de_foto>
       </imagen>
     </imagenes>
     <referencias>
-      <referencia>Courtright, G. (1988). <i>Tropicals</i>. Timber Press, Portland, Oregon.</referencia>
+      <referencia>Kershner, B. et al. (2008). <i>Field guide to trees of North America</i>. Sterling, New York-London.</referencia>
       <referencia>Esquivel, T. et al. (2020). <i>Árboles de Puerto Vallarta</i>. Universidad de Guadalajara, CUCosta, Puerto Vallarta.</referencia>
     </referencias>
     <datos_adicionales>
@@ -12814,7 +12904,7 @@
       <textura_enves>glabra</textura_enves>
       <base_hoja>envainadora</base_hoja>
       <apice_hoja>acuminada</apice_hoja>
-      <largo_peciolo>[100-150]</largo_peciolo>
+      <largo_peciolo>[70-150]</largo_peciolo>
       <espinas_pareadas>no</espinas_pareadas>
       <espinas_solitarias>no</espinas_solitarias>
       <raices_adventicias>no</raices_adventicias>
