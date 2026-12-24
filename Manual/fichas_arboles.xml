@@ -13017,17 +13017,18 @@
     </taxonomia>
     <datos_caracteristicas>
       <familia etiqueta_original="Familia">Asparagaceae</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Yucca guatemalensis</i> Baker; <i>Yucca elephantipes</i> Regel ex Trel.</sinonimos>
       <nombres_comunes etiqueta_original="Nombres comunes">yuca gigante (es), yuca gigante (es), yucca cane (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Guatemala</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">DD (datos insuficientes)</lista_roja_uicn>
       <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCSH, CUGuadalajara</presencia_en_cus_metropolitanos>
-      <altura etiqueta_original="Altura">2–6 m</altura>
-      <hojas etiqueta_original="Hojas">simples, rígidas, acuminadas, con margen entero, agrupadas en la parte superior del tallo, alternas, perennes</hojas>
+      <altura etiqueta_original="Altura">2–10 m</altura>
+      <hojas etiqueta_original="Hojas">simples, rígidas, acuminadas, ápice blando o flexible, con margen entero, agrupadas en la parte superior del tallo, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencia terminal en panícula densa con forma de flama de vela, flores blancas, campanuladas, fruto tipo baya carnosa</estructuras_reproductivas>
       <floracion etiqueta_original="Floración">primavera-verano</floracion>
       <fructificacion etiqueta_original="Fructificación">verano-otoño</fructificacion>
     </datos_caracteristicas>
-    <notas>Planta similar en apariencia a <i>Yucca guatemalensis</i> Baker (conocida tambien como <i>Y. elephantipes</i>), pero con tallo más grueso y hojas de largo mayór.</notas>
+    <notas>La base del tronco puede ser es fuertemente engrosada y redondeada. Planta se ramifica desde la base o en la parte media-superior.</notas>
     <imagenes>
       <imagen>
         <ruta>Yucca_gigantea/YG_Hoja.jpg</ruta>
@@ -13038,8 +13039,8 @@
         <pie_de_foto>Corteza escamosa sobre el tallo suculento</pie_de_foto>
       </imagen>
       <imagen>
-        <ruta>Yucca_gigantea/YG_Flor.jpg</ruta>
-        <pie_de_foto>Flores blancas, campanuladas</pie_de_foto>
+        <ruta>Yucca_gigantea/YG_Inflorescencia.jpg</ruta>
+        <pie_de_foto>Panícula terminal erecta de flores blancas</pie_de_foto>
       </imagen>
       <imagen>
         <ruta>Yucca_gigantea/YG_Habito.jpg</ruta>
