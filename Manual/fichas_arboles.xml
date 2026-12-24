@@ -196,7 +196,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">Acezintle (es), boxelder maple (en)</nombres_comunes>
       <origen etiqueta_original="Origen">América del Norte (EE.UU., México, Canadá)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–25 m</altura>
       <hojas etiqueta_original="Hojas">compuestas imparipinnadas, con 3 a 7 folíolos, margen aserrado, opuestas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores pequeñas y verdosas en racimos colgantes, frutos en sámaras en pares</estructuras_reproductivas>
@@ -460,7 +460,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">graviola (es), soursop (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCS</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–10 m</altura>
       <hojas etiqueta_original="Hojas">simples, oblongas o elípticas, de margen entero, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores solitarias, grandes, trímeras, de color verde-amarillento, fruto agregado carnoso, su ornamento se asemeja a espinas</estructuras_reproductivas>
@@ -724,7 +724,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">bambú gigante (es), bambú asiatico (es), common bamboo (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sureste de Ásia</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">4-20  m</altura>
       <hojas etiqueta_original="Hojas">simples, lineales a lanceoladas, con nervaduras paralelas, sobre las ramas laterales, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores y frutos no son comunes, flores inconspicuas en pseudoespiculas</estructuras_reproductivas>
@@ -901,7 +901,7 @@
       <origen etiqueta_original="Origen">México (Oaxaca, Veracruz)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">CR (en peligro crítico)</lista_roja_uicn>
       <nom_059_semarnat_2010 etiqueta_original="NOM-059-SEMARNAT-2010">A (amenazada endémica)</nom_059_semarnat_2010>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCSH, CUTonala</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2-6 m</altura>
       <hojas etiqueta_original="Hojas">simples, lineales, en rosetas al final de las ramas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores pequeñas en paniculas, unisexuales, de color blanco cremoso; frutos aladas, triangulares, amarillo paja.</estructuras_reproductivas>
@@ -1077,7 +1077,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">bugambilia (es), papelillo (es), bougainvillea (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica (Brasil, Perú, Argentina)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCSH, CUCS</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCSH, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">de 2–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas, margen entero, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencia dicasio rodeado por brácteas papiráceas de colores brillantes (rosas, magenta, moradas), flores pequeñas tubulares con cinco lobulos en la parte distal</estructuras_reproductivas>
@@ -1430,7 +1430,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">flor de pájaro (es), flamboyán enano (es), dwarf poinciana (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, América Central y Las Antillas</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCSH</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–5 m</altura>
       <hojas etiqueta_original="Hojas">compuestas bipinnadas, con numerosos foliolos pequeños, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores vistosas en racimos terminales, con pétalos amarillos, rojos o anaranjados y estambres largos, fruto vaina plana verde, se vuelve café al madurar</estructuras_reproductivas>
@@ -1519,7 +1519,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">árbol cepillo (es), cepillo rojo (es), weeping bottlebrush (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Australia oriental</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–8 m</altura>
       <hojas etiqueta_original="Hojas">lanceoladas o lineales, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias cilíndricas rojas, con estambres prominentes, cápsulas leñosas persistentes</estructuras_reproductivas>
@@ -1695,7 +1695,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">palma mariposa (es), fishtail palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">sueeste de Asia (Malasia)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">hasta 3–12 m</altura>
       <hojas etiqueta_original="Hojas">bipinnadas, con pinnas con forma triangular, borde irregular, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en forma de espigas colgantes, flores blancas o amarillas, frutos ovoides rojizos al madurar</estructuras_reproductivas>
@@ -2049,7 +2049,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">caña fístula (es), golden shower tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical (India, Sri Lanka, sureste asiático)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">6–15 m</altura>
       <hojas etiqueta_original="Hojas">compuestas paripinnadas con 4–8 pares de foliolos ovados, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">racimos colgantes de flores amarillas brillantes; fruto vaina cilíndrica, larga y leñosa</estructuras_reproductivas>
@@ -2402,7 +2402,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">pochote (es), kapok (es, en)</nombres_comunes>
       <origen etiqueta_original="Origen">América tropical y África occidental</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCS</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">20–40 m, ocasionalemnte hasta 50 m</altura>
       <hojas etiqueta_original="Hojas">palmaticompuestas, con 5–9 folíolos lanceolados, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores grandes, blancas o rosadas, en racimos cortos, fruto cápsula ovoide con fibras</estructuras_reproductivas>
@@ -3641,7 +3641,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">Drácena (es), palo de agua (es), planta de maíz (es), cornstalk dracaena (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África tropical</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH, CUCEI</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1–6 m</altura>
       <hojas etiqueta_original="Hojas">simples lanceoladas, arqueadas, con nervaduras paralelas, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencia panícula compuesta por glomérulos, flores pequeñas blancas o rosas, frutos bayas hasta 2 cm en diametro naranja-rojizas al madurar</estructuras_reproductivas>
@@ -4083,7 +4083,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">pingüico (es), palo prieto (es), ciruelillo (es), beek (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica, Las Antillas</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEI, CUCSH, CUCS</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEI, CUCSH, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–10 m de altura, ocasionalmente más como arbusto grande</altura>
       <hojas etiqueta_original="Hojas">simples, oblongas a ovadas, margen entero, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias paniculas terminales, flores pequeñas blancas, fruto drupa globosa anaranjada o rojiza</estructuras_reproductivas>
@@ -4880,7 +4880,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">árbol de dedos (es), cactus lápiz (es), arbusto de leche (es), finger tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África tropical y Madagascar</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUGuadalajara</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">4-12 m, tallo con suculencia</altura>
       <hojas etiqueta_original="Hojas">simples,  pequeñas, ovadas, alternas, caducas poco despues de formación</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en forma ciatios pequeños, con vistosas brécteas, flores unisexuales reducidas, fruto una cápsula trilobulada pequeña</estructuras_reproductivas>
@@ -4969,7 +4969,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">árbol de costilla (es), African milk tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">África central (Gabón a Malawi)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">DD (datos insuficientes)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA, CUCBA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–3 m (hasta 4 m en cultivo)</altura>
       <hojas etiqueta_original="Hojas">simples, espatuladas a obovadas, de 0.5–3 cm de largo, presentes cerca de los ápices en crecimiento, tempranamente caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">ciatios rojizos, raramente producidos en cultivo.</estructuras_reproductivas>
@@ -5057,7 +5057,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">varaduz (es), kidneywood (en)</nombres_comunes>
       <origen etiqueta_original="Procedencia geográfica">México, EE. UU. (Arizona)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCSH</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCEI, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–8 m</altura>
       <hojas etiqueta_original="Hojas">compuestas pinnadas, con 10–25 pares de folíolos oblongos de tamaño pequeño, margen entero, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores pequeñas, blancas, dispuestas en racimos, fruto en vaina plana corta de una sola semilla</estructuras_reproductivas>
@@ -5677,7 +5677,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">camichín (es), amate blanco (es), strangler fig (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA, CUCSH</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–25 m</altura>
       <hojas etiqueta_original="Hojas">simples, elípticas a ovadas, margen entero, nervaduras prominentes, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores diminutas, inflorescencia en forma de siconos axilares, verdes a rojizos</estructuras_reproductivas>
@@ -5765,7 +5765,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">amate amarillo (es), tescalame (es), rock fig (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–15 m</altura>
       <hojas etiqueta_original="Hojas">simples, suborbiculares, cordadas en la base, con pecíolos rojizos, nervaduras prominentes, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencia en forma de siconos axilares de color verde a púrpura</estructuras_reproductivas>
@@ -5941,7 +5941,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">roble australiano (es), silky oak (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Australia oriental (Queensland y Nueva Gales del Sur)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">12–25 m</altura>
       <hojas etiqueta_original="Hojas">compuestas pinnadas o pinnatífidas, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en racimos axilares o terminales, flores anaranjadas o amarillas, zigomorfas, fruto folículo leñoso</estructuras_reproductivas>
@@ -6208,7 +6208,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">aralia (es), cheflera enana (es), umbrella plant (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Ásia (Taiwán y sur de China)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–5 m</altura>
       <hojas etiqueta_original="Hojas">palmaticompuestas, con 5–9 folíolos brillantes, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias terminales en forma de umbela de racimos, flores verdosas, frutos en drupas anaranjadas</estructuras_reproductivas>
@@ -6385,7 +6385,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">rosa de China (es), tulipan (es), Chinese hibiscus (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia tropical</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–3 m</altura>
       <hojas etiqueta_original="Hojas">simples, ovadas, con margen dentado, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores grandes y solitarias con estambres soldados en una columna central, fruto capsula</estructuras_reproductivas>
@@ -6915,7 +6915,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">lila de las Indias (es), crape myrtle (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Asia oriental (China, Japon, India)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–8 m</altura>
       <hojas etiqueta_original="Hojas">simples, elípticas, de margen entero, opuestas o subopuestas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en panículas terminales, flores con pétalos rizados de color rosa, lila, blanco o rojo, fruto cápsula</estructuras_reproductivas>
@@ -7003,7 +7003,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">guaje colorado (es), white leadtree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUTonala</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">5–15 m</altura>
       <hojas etiqueta_original="Hojas">bipinnadas, 20-40 pares de foliolos primarios, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias globosas de flores blancas, fruto vaina plana, delgada, lineal, de color rojizo</estructuras_reproductivas>
@@ -7092,7 +7092,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">tepeguaje dormilón (es), huaxim (es), white leadtree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica y Antillas</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">6–12 m</altura>
       <hojas etiqueta_original="Hojas">bipinnadas, 3–8 pares de pinnas, 11–24 pares de folíolos elípticos por pinna, con glandula en haz, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">cabezuelas globosas de flores blancas o crema en fascículos axilares; fruto vaina plana, linear-oblonga, de 11–20 cm de largo</estructuras_reproductivas>
@@ -7268,7 +7268,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">liquidámbar americana (es), sweetgum (en)</nombres_comunes>
       <origen etiqueta_original="Origen">sureste de EE.UU., México, Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">15–25 m, hasta 40 m en hábitat natural</altura>
       <hojas etiqueta_original="Hojas">simples, palmadamente lobuladas (5–7 lóbulos), alternas, con coloración otoñal, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias unisexuales pequeñas sin perianto; las de flores pistiladas dan lugar a cápsulas agrupadas en las cabezuelas globosas espinosas</estructuras_reproductivas>
@@ -7357,7 +7357,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">tepeguaje (es, en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUGuadalajara</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">5–12 m</altura>
       <hojas etiqueta_original="Hojas">bipinnadas de 15-25 cm de largo, con 8-17 pares de pinnas y 25-50 pares de folíolos, pecíolo con un nectario en ház, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores pequeñas de color crema, en espigas, fruto vaina de hasta 25 cm de largo, papirácea, con margenes persistentes</estructuras_reproductivas>
@@ -8857,7 +8857,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">palma datilera pigmea (es), pygmy date palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudeste de Asia (Laos, Vietnam, sur de China)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUTonala</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">1.5–3 m</altura>
       <hojas etiqueta_original="Hojas">pinnadas, arqueadas, con foliolos delgados, pinnadas, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias axilares ramificadas, flores unisexuales, pequeñas, amarillentas, fruto drupa ovalada, negra al madurar</estructuras_reproductivas>
@@ -9654,7 +9654,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">palo de oído (es), frangipani (es, en), temple tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y América Central</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCSH, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–10 m, ocasionalmente hasta 20 m</altura>
       <hojas etiqueta_original="Hojas">simples, elípticas o lanceoladas, con margen entero, nervaduras prominentes, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en forma de paniculas, flores con 5 pétalos de disposición helicoidal de colora blanca, amarilla o rosa, fruto un par de folículos</estructuras_reproductivas>
@@ -9918,7 +9918,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">guayaba fresa (es), guayabita (es), strawberry guava (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica tropical (Brasil)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–10 m</altura>
       <hojas etiqueta_original="Hojas">simples, ligeramente obovadas, con margen entero, coriáceas, opuestas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores blancas con numerosas estambres, fruto tipo baya globosa, rojo o amarillo</estructuras_reproductivas>
@@ -10095,7 +10095,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">arrayán (es), little guava (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCS</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–10 m</altura>
       <hojas etiqueta_original="Hojas">simples, lanceoladas o elípticas, con margen entero, opuestas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores blancas, solitarias o en pares, con numerosos estambres, fruto tipo baya globosa, amarilla o anaranjada, hasta 2 cm en diametro</estructuras_reproductivas>
@@ -10183,7 +10183,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">granado (es), pomegranate (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Eurasia meridional (Irán, Turquía, norte de India)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–7 m</altura>
       <hojas etiqueta_original="Hojas">simples, lanceoladas, brillantes, opuestas o fasciculadas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores solitarias o agrupadas de dos a cinco, de color rojo intenso, cáliz carnoso, fruto tipo baya, globoso</estructuras_reproductivas>
@@ -10716,7 +10716,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">amapa (es), golden trumpet tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–20 m de altura</altura>
       <hojas etiqueta_original="Hojas">palmaticompuestas, con 5 folíolos, de borde entero, opuestas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores amarillas, grandes, en racimos terminales, cápsulas cilíndricas leñosas colgantes</estructuras_reproductivas>
@@ -10805,7 +10805,7 @@
       <origen etiqueta_original="Origen">Las Antillas, México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
       <nom_059_semarnat_2010 etiqueta_original="NOM-059-SEMARNAT-2010">Pr (sujeta a protección especial no endémica)</nom_059_semarnat_2010>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10-25 m</altura>
       <hojas etiqueta_original="Hojas">pinnadas, con foliolos colgantes, vaina foliar forma un capitel verde brillante, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias ampliamente ramificadas, flores unisexuales blancas o amarillas, frutos drupaceos ligeramente alargados, oscuras púrpuras al madurar</estructuras_reproductivas>
@@ -10893,7 +10893,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">Sauce blanco (es), Bonpland’s willow (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Guatemala</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCSH, CUTonala</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEI, CUCSH, CUTonala</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–25 m</altura>
       <hojas etiqueta_original="Hojas">lanceoladas, margen finamente aserrado, verdes por el haz y glaucas por el envés, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">amentos cilíndricos, flores estaminadas y pistiladas en en infloresecencias separadas</estructuras_reproductivas>
@@ -11069,7 +11069,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">falsa pimienta rosa (es), Brazilian pepper tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">América del Sur (Brasil, Paraguay, Argentina)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">NE (no evaluada)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">6–12 m</altura>
       <hojas etiqueta_original="Hojas">compuestas imparipinnadas, con foliolos ovalados, bordes enteros, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias paniculas axilares, flores pequeñas, blanco-cremosas, fruto drupa esférica, roja</estructuras_reproductivas>
@@ -11158,7 +11158,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">simaruba (es), marupa (es), paradisetree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–25 m</altura>
       <hojas etiqueta_original="Hojas">compuestas imparipinnadas, con 9–19 folíolos lanceolados, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">panículas con numerosas flores pequeñas, blancas o verdosas, fruto en forma de drupa alargada</estructuras_reproductivas>
@@ -11511,7 +11511,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">caoba (es, en), cóbano (es)</nombres_comunes>
       <origen etiqueta_original="Origen">México y Centroamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10-25 m</altura>
       <hojas etiqueta_original="Hojas">compuestas paripinnadas, folíolos ovados, margen entero, opuestas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores pequeñas, amarillentas, en panículas terminales, fruto cápsula leñosa, ovoide, con semillas aladas</estructuras_reproductivas>
@@ -11600,7 +11600,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">palma plumosa (es), coco plumoso (es), queen palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Sudamérica (Brasil, Argentina, Paraguay, Uruguay)</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">todos</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCSH, CUCS, CUGuadalajara, CUTonala</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–18 m</altura>
       <hojas etiqueta_original="Hojas">pinnadas, arqueadas, con foliolos insertados en varios planos, de gran tamaño, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias ramificadas con flores amarillentas unisexuales, fruto drupa globosa-anaranjada</estructuras_reproductivas>
@@ -11866,7 +11866,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">palo de rosa (es), pink trumpet tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica y norte de Sudamérica</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS, CUCSH</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCS, CUCSH</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">10–25 m de altura</altura>
       <hojas etiqueta_original="Hojas">palmaticompuestas, con 5–7 folíolos ovados-lanceolados, opuestas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores grandes, campanuladas, rosadas o lilas, fruto cápsula linear, leñosa</estructuras_reproductivas>
@@ -12044,7 +12044,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">hibisco de playa (es), coast cottonwood (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Regiones tropicales costeras del Indo-Pacífico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEI, CUCS</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–10 m</altura>
       <hojas etiqueta_original="Hojas">simples, orbiculares, margen entero, con ápice acuminado, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores grandes, amarillas, anaranjadas o rojas con centro púrpura, fruto cápsula</estructuras_reproductivas>
@@ -12398,7 +12398,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">cacho de toro (es), geometry tree (en), bullet tree (en)</nombres_comunes>
       <origen etiqueta_original="Origen">México, Centroamérica y Las Antillas</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">EN (en peligro)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCEA, CUCEI</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">3–25 m</altura>
       <hojas etiqueta_original="Hojas">simples, obovadas a elípticas, margen entero, alternas, subopuestas o pseudoverticiladas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias en forma de espigas, flores pequeñas, blanquecinas, pueden ser perfectas o estaminadas, fruto pequeño aquenio leñoso de 4-7 mm de largo</estructuras_reproductivas>
@@ -12487,7 +12487,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">huisache (es), aromo (es), sweet acacia (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCSH, CUCEI, CUTonala</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCSH, CUCEI, CUTonala</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–6 m</altura>
       <hojas etiqueta_original="Hojas">bipinnadas, con 2-7 pares de foliolos primarios, alternas, caducas</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">capitulos con flores pequeñas amarillas, fruto vaina leñosa cilíndrica</estructuras_reproductivas>
@@ -12843,7 +12843,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">palma de California (es), fan palm (en)</nombres_comunes>
       <origen etiqueta_original="Origen">noroeste de México</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUAAD, CUCBA, CUCEA, CUCEI, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUCEA, CUCEI, CUCS, CUGuadalajara</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">20–30 m</altura>
       <hojas etiqueta_original="Hojas">simples, palmado partidas, con escasas fibras marginales, peciolo con base pardo-rojiza fuertemente armada con espinas, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">inflorescencias paniculas colgantes, flores blancas; fruto drupa negra al madurar, pequeña</estructuras_reproductivas>
@@ -13036,7 +13036,7 @@
       </imagen>
       <imagen>
         <ruta>Yucca_gigantea/YG_Corteza.jpg</ruta>
-        <pie_de_foto>Corteza escamosa sobre el tallo suculento</pie_de_foto>
+        <pie_de_foto>Corteza escamosa</pie_de_foto>
       </imagen>
       <imagen>
         <ruta>Yucca_gigantea/YG_Inflorescencia.jpg</ruta>
