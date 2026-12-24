@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<fichas_arboles total_fichas="148">
+<fichas_arboles total_fichas="149">
   <ficha archivo="Acacia_baileyana.html">
     <metadata_archivo>
       <nombre_archivo>Acacia_baileyana.html</nombre_archivo>
@@ -1784,7 +1784,7 @@
       <nombres_comunes etiqueta_original="Nombres comunes">codo de fraile (es), trompetilla (es), yellow oleander (en)</nombres_comunes>
       <origen etiqueta_original="Origen">Neotrópico</origen>
       <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
-      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA</presencia_en_cus_metropolitanos>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCBA, CUTonala</presencia_en_cus_metropolitanos>
       <altura etiqueta_original="Altura">2–6 m</altura>
       <hojas etiqueta_original="Hojas">simples, lineares-lanceoladas, brillantes, con nervadura central prominente, alternas, perennes</hojas>
       <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores amarillas o anaranjadas, grandes, tubulares, en forma de embudo, fruto drupáceo, verde a negro de hasta 3.5 cm de largo</estructuras_reproductivas>
@@ -5290,7 +5290,7 @@
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias aéreas</particularidades_vegetativas>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales) cortas (hasta 15 mm); raíces adventicias aéreas</particularidades_vegetativas>
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>glabra</textura_enves>
       <base_hoja>cuneada a redondeada</base_hoja>
@@ -5378,7 +5378,7 @@
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); cicatrices nodales anulares</particularidades_vegetativas>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales) cortas (hasta 15 mm); cicatrices nodales anulares</particularidades_vegetativas>
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>pubescente</textura_enves>
       <base_hoja>cordada</base_hoja>
@@ -5387,6 +5387,95 @@
       <espinas_pareadas>NA</espinas_pareadas>
       <espinas_solitarias>NA</espinas_solitarias>
       <raices_adventicias>no</raices_adventicias>
+      <madera_tallo>si</madera_tallo>
+    </datos_adicionales>
+  </ficha>
+  <ficha archivo="Ficus_crocata.html">
+    <metadata_archivo>
+      <nombre_archivo>Ficus_crocata.html</nombre_archivo>
+      <titulo_documento>Ficus crocata</titulo_documento>
+    </metadata_archivo>
+    <etiquetas_superiores>
+      <frecuencia_abundancia>Especie escasa</frecuencia_abundancia>
+      <tipo_hojas>Hojas simples alternas</tipo_hojas>
+    </etiquetas_superiores>
+    <taxonomia>
+      <nombre_comun>Chalate</nombre_comun>
+      <nombre_cientifico>Ficus crocata</nombre_cientifico>
+      <autor_taxonomico>(Miq.) Mart. ex Miq.</autor_taxonomico>
+      <nombre_completo>Ficus crocata (Miq.) Mart. ex Miq.</nombre_completo>
+    </taxonomia>
+    <datos_caracteristicas>
+      <familia etiqueta_original="Familia">Moraceae</familia>
+      <sinonimos etiqueta_original="Sinónimos"><i>Urostigma crocatum</i> Miq.; <i>Ficus goldmanii</i> Standl.</sinonimos>
+      <nombres_comunes etiqueta_original="Nombres comunes">amate prieto (es), saiba prieta (es), higuerón (es), strangler fig (en)</nombres_comunes>
+      <origen etiqueta_original="Origen">Neotrópico</origen>
+      <lista_roja_uicn etiqueta_original="Lista Roja UICN">LC (preocupación menor)</lista_roja_uicn>
+      <presencia_en_cus_metropolitanos etiqueta_original="Presencia en CUs metropolitanos">CUCEI, CUTonala</presencia_en_cus_metropolitanos>
+      <altura etiqueta_original="Altura">4–30 m</altura>
+      <hojas etiqueta_original="Hojas">simples, elíptico-oblongas, coriáceas, margen entero, haz verde oscuro lustroso, alternas, perennes</hojas>
+      <estructuras_reproductivas etiqueta_original="Estructuras reproductivas">flores diminutas unisexuales encerradas en siconos axilares geminados, pedunculados, globosos a obloides, verdes con máculas amarillas o rojas</estructuras_reproductivas>
+      <floracion etiqueta_original="Floración">todo el año</floracion>
+      <fructificacion etiqueta_original="Fructificación">todo el año</fructificacion>
+    </datos_caracteristicas>
+    <notas>Árbol hemiepífito o estrangulador con raíces adventicias aéreas y contrafuertes definidos. Presenta látex. Sus siconos son consumidos por fauna frugívora.</notas>
+    <imagenes>
+      <imagen>
+        <ruta>Ficus_crocata/FC_Hoja.jpg</ruta>
+        <pie_de_foto>Hojas coriáceas con haz lustroso</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Ficus_crocata/FC_Corteza.jpg</ruta>
+        <pie_de_foto>Corteza lisa pardo-grisácea con raíces adventicias aéreas</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Ficus_crocata/FC_Sicono.jpg</ruta>
+        <pie_de_foto>Siconos axilares geminados, pedunculados, con máculas claras</pie_de_foto>
+      </imagen>
+      <imagen>
+        <ruta>Ficus_crocata/FC_Contrafuertes.jpg</ruta>
+        <pie_de_foto>Contrafuertes en la parte inferior del tallo</pie_de_foto>
+      </imagen>
+    </imagenes>
+    <referencias>
+      <referencia>Ibarra-Manríquez, G., et al. (2012). El género <i>Ficus</i> L. (Moraceae) en México. <i>Botanical Sciences</i>, 90(4), 389–452.</referencia>
+      <referencia>González Elizondo, M. et al. (2008). <i>Árboles y arbustos de los parques y jardines del norte-centro de México: Guia de identificación.</i> Instituto Politécnico Nacional, México.</referencia>
+    </referencias>
+    <datos_adicionales>
+      <supergrupo>Eudicotiledóneas rósidas</supergrupo>
+      <ruderal>no</ruderal>
+      <medicinal>si</medicinal>
+      <tipo_hoja>simple</tipo_hoja>
+      <subtipo_hoja>NA</subtipo_hoja>
+      <persistencia_hoja>perenne</persistencia_hoja>
+      <forma_hoja>elíptico-oblonga</forma_hoja>
+      <peciolo>si</peciolo>
+      <margen_hoja>entero</margen_hoja>
+      <foliolos_prim_numero>NA</foliolos_prim_numero>
+      <largo_hoja>[4-18.4]</largo_hoja>
+      <largo_foliolo>NA</largo_foliolo>
+      <sistema_sexual>monoica</sistema_sexual>
+      <inflorescencia>sicono</inflorescencia>
+      <simetria_floral>actinomorfa</simetria_floral>
+      <perianto>reducido</perianto>
+      <sexualidad_floral>unisexuales</sexualidad_floral>
+      <fruto>aquenios o drupeolas en sicono</fruto>
+      <largo_estrobilos_fem>NA</largo_estrobilos_fem>
+      <espinas>no</espinas>
+      <latex>si</latex>
+      <ramificacion_tallo>ramifica en parte media o superior</ramificacion_tallo>
+      <filotaxis>alternas</filotaxis>
+      <roseta_apical>no</roseta_apical>
+      <suculencia>no</suculencia>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales) cortas (hasta 15 mm); raíces adventicias aéreas</particularidades_vegetativas>
+      <forma_foliolo>NA</forma_foliolo>
+      <textura_enves>glabra</textura_enves>
+      <base_hoja>cuneada a redondeada</base_hoja>
+      <apice_hoja>obtusa a redondeada</apice_hoja>
+      <largo_peciolo>[0.9-4.2]</largo_peciolo>
+      <espinas_pareadas>NA</espinas_pareadas>
+      <espinas_solitarias>NA</espinas_solitarias>
+      <raices_adventicias>si</raices_adventicias>
       <madera_tallo>si</madera_tallo>
     </datos_adicionales>
   </ficha>
@@ -5466,7 +5555,7 @@
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias aéreas</particularidades_vegetativas>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales) largas (exceden 30 mm); raíces adventicias aéreas</particularidades_vegetativas>
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>glabra</textura_enves>
       <base_hoja>cuneada a redondeada</base_hoja>
@@ -5555,7 +5644,7 @@
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales)</particularidades_vegetativas>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales) largas (exceden 30 mm)</particularidades_vegetativas>
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>glabra</textura_enves>
       <base_hoja>cordada a auriculada</base_hoja>
@@ -5644,7 +5733,7 @@
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias aéreas</particularidades_vegetativas>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales) cortas (hasta 15 mm); raíces adventicias aéreas</particularidades_vegetativas>
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>glabra</textura_enves>
       <base_hoja>cuneada</base_hoja>
@@ -5733,7 +5822,7 @@
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales)</particularidades_vegetativas>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales) cortas (hasta 15 mm)</particularidades_vegetativas>
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>glabra</textura_enves>
       <base_hoja>cuneada a redondeada</base_hoja>
@@ -5821,7 +5910,7 @@
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales); raíces adventicias sobre rocas; tallo engrosado basal</particularidades_vegetativas>
+      <particularidades_vegetativas>yemas apicales cónicas (estípulas terminales) largas (exceden 30 mm); raíces adventicias sobre rocas; tallo engrosado basal</particularidades_vegetativas>
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>glabra</textura_enves>
       <base_hoja>cordada</base_hoja>
@@ -7678,7 +7767,7 @@
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>yemas apicales cónicas con estípulas envolventes; cicatriz anular nodal</particularidades_vegetativas>
+      <particularidades_vegetativas>yemas apicales cónicas con estípulas envolventes de hasta 30 mm; cicatriz anular nodal</particularidades_vegetativas>
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>tomentosa</textura_enves>
       <base_hoja>cuneada</base_hoja>
@@ -7766,7 +7855,7 @@
       <filotaxis>alternas</filotaxis>
       <roseta_apical>no</roseta_apical>
       <suculencia>no</suculencia>
-      <particularidades_vegetativas>yemas apicales cónicas con estípulas envolventes; cicatriz anular nodal</particularidades_vegetativas>
+      <particularidades_vegetativas>yemas apicales cónicas con estípulas envolventes largas (exceden 30 mm); cicatriz anular nodal</particularidades_vegetativas>
       <forma_foliolo>NA</forma_foliolo>
       <textura_enves>glabra</textura_enves>
       <base_hoja>cuneada</base_hoja>
@@ -12168,7 +12257,7 @@
       <medicinal>no</medicinal>
       <tipo_hoja>compuesta</tipo_hoja>
       <subtipo_hoja>paripinnada</subtipo_hoja>
-      <persistencia_hoja>perenne</persistencia_hoja>
+      <persistencia_hoja>parcialmente caduca</persistencia_hoja>
       <forma_hoja>alargada</forma_hoja>
       <peciolo>si</peciolo>
       <margen_hoja>entero</margen_hoja>

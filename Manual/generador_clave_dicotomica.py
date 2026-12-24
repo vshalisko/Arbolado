@@ -380,8 +380,14 @@ def construir_matriz_desde_xml(xml_path):
 
         if "yemas apicales conicas" in part_norm or "yema apical conica" in part_norm:
             fila["yemas_conicas"] = "si"
+            if ("estipulas envolventes largas (exceden 30 mm)" in part_norm
+                or "(estipulas terminales) largas (exceden 30 mm)" in part_norm):
+              fila["yemas_conicas_largas"] = "si"
+            else:
+              fila["yemas_conicas_largas"] = "no"
         else:
             fila["yemas_conicas"] = "no"
+            fila["yemas_conicas_largas"] = "NA"
 
         if ("aguijones conicos densos en el tronco" in part_norm 
               or "aguijones conicos en tronco" in part_norm):
@@ -534,9 +540,9 @@ def exportar_matriz_csv(matriz, ruta_csv):
         "tipo_hoja", "subtipo_hoja", "ramificacion_tallo", "tallo_monocaule",
         "suculencia", "filotaxis", "roseta_apical", "costillas_tallo",
         "forma_hoja", "forma_foliolo", "margen_hoja", "persistencia_hoja", 
-        "peciolo", "peciolo_alado",
-        "espinas", "espinas_pareadas", "espinas_solitarias", "hoja_lobulada", "lamina_ancha",
-        "yemas_conicas", "latex", "corteza_exfoliante", 
+        "peciolo", "peciolo_alado", "espinas", "espinas_pareadas", "espinas_solitarias", 
+        "hoja_lobulada", "lamina_ancha",
+        "yemas_conicas", "yemas_conicas_largas", "latex", "corteza_exfoliante", 
         "corteza_fotosintetica", "culmos_huecos",
         "glandulas_oliferas", "hojas_diminutas", "hojas_gigantes",
         "foliolos_diminutos", "particularidades_vegetativas",
@@ -617,6 +623,7 @@ CRITERIOS_PRIORIDAD = [
     (14, "cat", "latex", "Presencia de látex"),
     (14, "cat", "tricomas_urticantes", "Presencia de tricomas urticantes"),
     (10, "cat", "textura_enves", "Textura del envés foliar"),
+    (10, "cat", "yemas_conicas_largas", "Yemas conicas largas (> 3 cm)"),
     (12, "num_cm", "largo_peciolo", "Largo del pecíolo"),
     (11, "multi", "apice_hoja", "Ápice de la hoja o folíolo"),
     (11, "multi", "base_hoja", "Base de la hoja o folíolo"),
@@ -758,6 +765,10 @@ def _describir_estado_cat(campo, estado):
         return "Espinas o aguijones solitarios presentes en el tallo" if estado == "si" else "Sin espinas ni aguijones solitarios en el tallo"
     if campo == "yemas_conicas":
         return "Con yemas apicales cónicas (estípulas terminales)" if estado == "si" else "Sin yemas apicales cónicas"
+    if campo == "yemas_conicas_largas":
+        if estado == "NA":
+            return "No presenta yemas apicales cónicas"
+        return "Yemas apicales cónicas largas (> 3 cm)" if estado == "si" else "Yemas apicales cónicas cortas (< 3 cm)"
     if campo == "latex":
         return "Planta con látex presente" if estado == "si" else "Planta sin látex"
     if campo == "particularidades_vegetativas":
